@@ -4,7 +4,9 @@ set -euo pipefail
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$PROJECT_DIR"
 
-PYTHON_BIN="${PYTHON_BIN:-python3.11}"
+# Prefer python3.11 (what the repo targets), but fall back to the system python3
+# (>=3.11 required). e.g. Ubuntu 24.04 ships 3.12 and has no python3.11 package.
+PYTHON_BIN="${PYTHON_BIN:-$(command -v python3.11 || command -v python3.12 || command -v python3 || true)}"
 CUSTOM_TOOLS_REPO="${CUSTOM_TOOLS_REPO:-https://github.com/Franri3008/Custom-Tools.git}"
 CUSTOM_TOOLS_DIR="${CUSTOM_TOOLS_DIR:-$PROJECT_DIR/../Custom-Tools}"
 VLLM_MODEL="${VLLM_MODEL:-google/gemma-4-E2B-it}"
@@ -22,14 +24,17 @@ die() { printf "\n\033[1;31merror:\033[0m %s\n" "$*" >&2; exit 1; }
 say "[1/5] OS packages"
 if command -v apt-get >/dev/null 2>&1; then
   sudo apt-get update -qq
-  sudo apt-get install -y -qq \
-    python3.11 python3.11-venv python3.11-dev \
-    git build-essential curl jq
+  sudo apt-get install -y -qq git build-essential curl jq || true
+  # Install venv/dev headers for whichever python3 we'll use. python3.11 isn't in
+  # every distro's repos, so detect the version and fall back to the generic names.
+  pyver="$("${PYTHON_BIN:-python3}" -c 'import sys; print("%d.%d" % sys.version_info[:2])' 2>/dev/null || echo 3)"
+  sudo apt-get install -y -qq "python${pyver}" "python${pyver}-venv" "python${pyver}-dev" \
+    || sudo apt-get install -y -qq python3 python3-venv python3-dev || true
 else
-  echo "(non-apt system — assuming python3.11 + git + curl are already present)"
+  echo "(non-apt system — assuming python3 + git + curl are already present)"
 fi
 
-command -v "$PYTHON_BIN" >/dev/null 2>&1 || die "$PYTHON_BIN not found on PATH"
+command -v "$PYTHON_BIN" >/dev/null 2>&1 || die "no usable python3 found on PATH (set PYTHON_BIN=…)"
 
 say "[2/5] Custom-Tools sibling checkout"
 if [[ ! -d "$CUSTOM_TOOLS_DIR" ]]; then
@@ -50,15 +55,23 @@ pip install -q -r requirements-dev.txt
 pip install -q -e "$CUSTOM_TOOLS_DIR"
 pip install -q -e .
 
-say "[5/5] vLLM nightly + transformers-from-source (required for gemma4)"
-pip install -q -U vllm --pre --extra-index-url https://wheels.vllm.ai/nightly
-pip install -q --upgrade --force-reinstall --no-deps git+https://github.com/huggingface/transformers.git
-pip install -q --upgrade 'huggingface_hub>=1.0'
-pip install -q --no-deps 'compressed-tensors==0.14.0.1'
-
+# Load .env early so we can tell which LLM backend you actually use.
 if [[ -f .env ]]; then
   set -a; source .env; set +a
 fi
+
+# vLLM is only needed for the local gemma4 backend. With the OpenAI backend it is
+# a large, GPU-oriented install that goes unused — skip it unless explicitly asked.
+if [[ "${LLM__BACKEND:-openai}" == "vllm" || -n "${INSTALL_VLLM:-}" ]]; then
+  say "[5/5] vLLM nightly + transformers-from-source (required for gemma4)"
+  pip install -q -U vllm --pre --extra-index-url https://wheels.vllm.ai/nightly
+  pip install -q --upgrade --force-reinstall --no-deps git+https://github.com/huggingface/transformers.git
+  pip install -q --upgrade 'huggingface_hub>=1.0'
+  pip install -q --no-deps 'compressed-tensors==0.14.0.1'
+else
+  say "[5/5] skipping vLLM (LLM__BACKEND=${LLM__BACKEND:-openai}); set INSTALL_VLLM=1 to install it"
+fi
+
 if [[ -n "${HF_TOKEN:-}" ]]; then
   echo "(logging into huggingface)"
   huggingface-cli login --token "$HF_TOKEN" --add-to-git-credential >/dev/null 2>&1 || true
@@ -67,19 +80,17 @@ fi
 say "done"
 cat <<EOF
 
-  Setup complete. The vLLM server is NOT started automatically — launch it
-  yourself when you want it (see README "Running vLLM" for the copy-paste command).
+  Setup complete (LLM backend: ${LLM__BACKEND:-openai}, taxonomy: ${TAXONOMY:-nace}).
 
   Next steps:
 
-  1.  Edit .env (already copied from .env.example?) and fill in:
-         DROPBOX_TOKEN, OPENAI_API_KEY, HF_TOKEN,
-         LLM__BACKEND=vllm
-         LLM__VLLM_BASE_URL=http://localhost:${VLLM_PORT}/v1
-         LLM__VLLM_MODEL=${VLLM_SERVED_NAME}
+  1.  Make sure .env has DROPBOX_TOKEN and OPENAI_API_KEY set (OpenAI is used for
+      embeddings, and for the LLM when LLM__BACKEND=openai). Pick the taxonomy with
+      TAXONOMY=nace|nvidia.
 
-  2.  Start vLLM in a separate tmux window — see README.
+  2.  (Only for LLM__BACKEND=vllm) re-run with INSTALL_VLLM=1 to install vLLM, then
+      start the gemma4 server in a separate tmux window — see README "Running vLLM".
 
-  3.  Run the pipeline:
+  3.  Run the pipeline (use the venv: source .venv/bin/activate):
          python main.py sync && python main.py run-all
 EOF

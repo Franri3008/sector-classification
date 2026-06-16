@@ -17,6 +17,7 @@ def top_candidates(
         top_n = settings.ranking.top_n
     if min_similarity is None:
         min_similarity = settings.ranking.min_similarity
+    has_sections = "section_code" in sector_meta.columns
     sims = tag_embeddings @ sector_embeddings.T
     out: list[list[dict]] = []
     for row in sims:
@@ -29,14 +30,14 @@ def top_candidates(
             if score < min_similarity:
                 continue
             meta = sector_meta.iloc[int(i)]
-            picks.append(
-                {
-                    "division_code": meta["division_code"],
-                    "division_name": meta["division_name"],
-                    "section_code": meta["section_code"],
-                    "section_name": meta["section_name"],
-                    "similarity": score,
-                }
-            )
+            cand = {
+                "division_code": meta["division_code"],
+                "division_name": meta["division_name"],
+                "similarity": score,
+            }
+            if has_sections:
+                cand["section_code"] = meta["section_code"]
+                cand["section_name"] = meta["section_name"]
+            picks.append(cand)
         out.append(picks)
     return out

@@ -7,11 +7,11 @@ from pydantic import BaseModel, ValidationError
 from src.config import settings
 from src.llm.base import LLMClient
 from src.llm.prompts import (
-    CLASSIFY_SYSTEM,
     DESCRIBE_SYSTEM,
-    ENRICH_SECTORS_SYSTEM,
+    classify_system,
     classify_user,
     describe_user,
+    enrich_sectors_system,
     enrich_sectors_user,
 )
 from src.llm.schemas import ClassificationResult, DescriptionResult, SectorEnrichmentResult
@@ -74,7 +74,7 @@ class OpenAIClient(LLMClient):
     ) -> ClassificationResult:
         user = classify_user(tag_name, tag_description, candidates)
         try:
-            return self._parse(CLASSIFY_SYSTEM, user, ClassificationResult)
+            return self._parse(classify_system(), user, ClassificationResult)
         except ValidationError as e:
             logger.warning("classify schema failed for %r (returning empty picks): %s", tag_name, e)
             return ClassificationResult(tag_name=tag_name, picks=[])
@@ -84,7 +84,7 @@ class OpenAIClient(LLMClient):
     ) -> SectorEnrichmentResult:
         user = enrich_sectors_user(section_code, section_name, divisions)
         try:
-            return self._parse(ENRICH_SECTORS_SYSTEM, user, SectorEnrichmentResult)
+            return self._parse(enrich_sectors_system(), user, SectorEnrichmentResult)
         except ValidationError as e:
             logger.warning(
                 "enrich_sectors schema failed for section %s (returning empty): %s",

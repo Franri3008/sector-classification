@@ -74,8 +74,17 @@ def enrich_sectors(llm: LLMClient, force: bool = False) -> pd.DataFrame:
             logger.info("enrich_sectors cache hit: %s", cache_path.name)
             return cached
 
-    logger.info("enriching %d sectors via %s (per-section batches)", len(sectors), llm.model_id)
-    groups = list(sectors.groupby("section_code", sort=True))
+    # Hierarchical taxonomies (NACE) enrich one section at a time so distinctive
+    # keywords are computed against in-section siblings. Flat taxonomies (NVIDIA)
+    # have no sections, so the whole list goes in a single batch and distinctiveness
+    # is judged across every sector.
+    has_sections = "section_code" in sectors.columns
+    if has_sections:
+        logger.info("enriching %d sectors via %s (per-section batches)", len(sectors), llm.model_id)
+        groups = list(sectors.groupby("section_code", sort=True))
+    else:
+        logger.info("enriching %d sectors via %s (flat, single batch)", len(sectors), llm.model_id)
+        groups = [("ALL", sectors)]
 
     concurrency = max(1, settings.llm.max_concurrency)
     rows: list[dict] = []
@@ -86,7 +95,9 @@ def enrich_sectors(llm: LLMClient, force: bool = False) -> pd.DataFrame:
                 {"division_code": d, "division_name": n}
                 for d, n in zip(group["division_code"], group["division_name"], strict=True)
             ]
-            section_name = str(group["section_name"].iloc[0])
+            section_name = (
+                str(group["section_name"].iloc[0]) if has_sections else settings.tax.label
+            )
             futures[
                 pool.submit(llm.enrich_sectors, str(section_code), section_name, divisions)
             ] = (section_code, group)
@@ -129,7 +140,20 @@ def enrich_sectors(llm: LLMClient, force: bool = False) -> pd.DataFrame:
 
 
 def _build_embed_text(row: pd.Series) -> str:
-    parts = [str(row["division_name"]), f"(section {row['section_code']}: {row['section_name']})"]
+    parts = [str(row["division_name"])]
+    section_code = row.get("section_code")
+    section_name = row.get("section_name")
+    if (
+        section_code is not None
+        and section_name is not None
+        and not pd.isna(section_code)
+        and not pd.isna(section_name)
+    ):
+        parts.append(f"(section {section_code}: {section_name})")
+    description = row.get("description")
+    if isinstance(description, str) and description.strip():
+        desc = description.strip()
+        parts.append(desc if desc.endswith(".") else f"{desc}.")
     broad = row.get("broad_keywords") or ""
     distinctive = row.get("distinctive_keywords") or ""
     if broad:

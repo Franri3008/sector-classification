@@ -16,7 +16,10 @@ class Source(StrEnum):
     openalex = "openalex"
 
 
-app = typer.Typer(add_completion=False, help="NACE sector classification pipeline.")
+app = typer.Typer(
+    add_completion=False,
+    help="Sector classification pipeline. Target taxonomy set via TAXONOMY (nace | nvidia).",
+)
 
 
 @app.callback()
@@ -154,6 +157,23 @@ def build_dashboard_cmd() -> None:
     typer.echo("open dashboard/index.html with LiveServer to view.")
 
 
+@app.command("build-3d")
+def build_3d_cmd(
+    source: Source | None = typer.Argument(None, help="Source to plot (all if omitted)."),  # noqa: B008
+    method: str = typer.Option("umap", "--method", help="Reduction: umap (better separation) or pca."),
+    max_points: int | None = typer.Option(
+        None, "--max-points", help="Subsample to N tags per source (default: all)."
+    ),
+) -> None:
+    """Write a 3D embedding scatter (tags coloured by predicted sector) to figures/<taxonomy>/."""
+    from src.pipeline.scatter3d import build_scatter
+
+    sources = [source.value] if source else list_sources()
+    for s in sources:
+        path = build_scatter(s, method=method, max_points=max_points)
+        typer.echo(f"wrote {path}")
+
+
 @app.command("trace")
 def trace_cmd(
     source: Source,
@@ -211,6 +231,7 @@ def judge_cmd(
 def cache_info_cmd() -> None:
     from src.pipeline.sectors import sectors_hash
 
+    typer.echo(f"taxonomy: {settings.taxonomy} ({settings.tax.label})")
     typer.echo(f"sectors.csv: {settings.paths.sectors_csv}")
     if settings.paths.sectors_csv.exists():
         typer.echo(f"sectors_hash: {sectors_hash()}")

@@ -4,7 +4,9 @@ from pydantic import BaseModel, Field
 
 
 class SectorPick(BaseModel):
-    division_code: str = Field(description="Two-digit NACE division code (e.g. '01', '62').")
+    division_code: str = Field(
+        description="Code of the matched sector — must be one of the candidate codes shown."
+    )
     reason: str = Field(description="One-sentence justification for this pick.")
     confidence: float = Field(
         description=(
@@ -31,7 +33,7 @@ class DescriptionResult(BaseModel):
 
 
 class SectorKeywords(BaseModel):
-    division_code: str = Field(description="Two-digit NACE division code of this entry.")
+    division_code: str = Field(description="Code of the sector this entry describes.")
     broad_keywords: list[str] = Field(
         description="8-12 keywords describing what this sector broadly encompasses."
     )

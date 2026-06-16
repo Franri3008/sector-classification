@@ -11,7 +11,7 @@ import pandas as pd
 
 from src.config import settings
 from src.io.local_cache import read_npz, read_parquet
-from src.llm.prompts import CLASSIFY_SYSTEM, DESCRIBE_SYSTEM, classify_user, describe_user
+from src.llm.prompts import DESCRIBE_SYSTEM, classify_system, classify_user, describe_user
 from src.pipeline.classify import classification_cache_path
 from src.pipeline.descriptions import _cache_path as desc_cache_path
 from src.pipeline.embed_tags import cache_paths as tag_emb_cache_paths
@@ -195,7 +195,7 @@ def build_trace(source: str, tag: str | None = None, *, seed: int | None = None)
         "model": settings.llm.openai_model
         if settings.llm.backend == "openai"
         else settings.llm.vllm_model,
-        "system_prompt": CLASSIFY_SYSTEM,
+        "system_prompt": classify_system(),
         "user_prompt": classify_user(tag_name, description or "", candidates)
         if candidates
         else "(no candidates — LLM was not called)",
