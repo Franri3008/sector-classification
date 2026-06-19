@@ -1,0 +1,181 @@
+source,id,name,gold,topic_keywords
+crunchbase,Prepaid Cards,Prepaid Cards,NV04,finance cards payments transactions
+crunchbase,RFID,RFID,NONE,hardware rfid sensors tracking
+crunchbase,Elder Care,Elder Care,NV06,healthcare elderly caregiving assistance
+crunchbase,Content Creators,Content Creators,NV10,media creators content production
+crunchbase,Social Shopping,Social Shopping,NV12,retail shopping commerce social
+crunchbase,Intrusion Detection,Intrusion Detection,NONE,telecom intrusion detection security
+crunchbase,Peer to Peer,Peer to Peer,NONE,sociology community networking interaction
+crunchbase,Children,Children,NONE,sociology development education psychology
+crunchbase,Freight Service,Freight Service,NONE,transportation freight logistics shipping
+crunchbase,Confectionery,Confectionery,NONE,food confectionery sweets snacks
+crunchbase,Architecture,Architecture,NV01,construction design building urbanism
+crunchbase,Skiing,Skiing,NONE,sports skiing snow winter
+crunchbase,File Sharing,File Sharing,NONE,software sharing files cloud
+crunchbase,Geospatial,Geospatial,NONE,geography mapping navigation analytics
+crunchbase,Web Browsers,Web Browsers,NONE,media internet software browsers
+crunchbase,Sponsorship,Sponsorship,NONE,marketing sponsorship advertising promotion
+crunchbase,Music Education,Music Education,NONE,education music pedagogy performance
+crunchbase,Archiving Service,Archiving Service,NONE,administrative archiving records storage
+crunchbase,Business Development,Business Development,NONE,finance consulting strategy sales
+crunchbase,Video Editing,Video Editing,NV10,media video editing production
+crunchbase,Solar,Solar,NV03,energy solar renewable photovoltaic
+crunchbase,Cosmetics,Cosmetics,NONE,retail cosmetics beauty skincare
+crunchbase,Affiliate Marketing,Affiliate Marketing,NONE,media advertising marketing sales
+crunchbase,Casino,Casino,NONE,travel tourism gambling entertainment
+crunchbase,Industrial Manufacturing,Industrial Manufacturing,NV09,manufacturing production assembly fabrication
+crunchbase,Wearables,Wearables,NONE,retail electronics gadgets devices
+crunchbase,Fantasy Sports,Fantasy Sports,NONE,sports gaming competition strategy
+crunchbase,Chemical,Chemical,NV08,science chemistry engineering materials
+crunchbase,Agriculture,Agriculture,NONE,agriculture farming crops livestock
+crunchbase,Water Purification,Water Purification,NONE,energy filtration treatment pollution
+crunchbase,Interior Design,Interior Design,NONE,construction interior design architecture
+crunchbase,Government,Government,NV05,government military policy administration
+crunchbase,Biometrics,Biometrics,NONE,biotechnology genetics analytics engineering
+crunchbase,Smart Contracts,Smart Contracts,NONE,finance blockchain cryptocurrency contracts
+crunchbase,Ticketing,Ticketing,NONE,media events entertainment tickets
+crunchbase,Twitter,Twitter,NONE,media social platforms communication
+crunchbase,Mobile Apps,Mobile Apps,NONE,software mobile applications development
+crunchbase,Machine Learning,Machine Learning,NONE,software algorithms models training
+crunchbase,Mining,Mining,NONE,energy mining resources geology
+crunchbase,Laundry and Dry-cleaning,Laundry and Dry-cleaning,NONE,retail laundry drycleaning apparel
+crunchbase,Corrections Facilities,Corrections Facilities,NV05,government corrections facilities security
+crunchbase,Mobile,Mobile,NONE,telecom smartphone application device
+crunchbase,Navigation,Navigation,NONE,media mapping navigation geography
+crunchbase,Wired Telecommunications,Wired Telecommunications,NV15,telecom messaging networking infrastructure
+crunchbase,Audio Recording and Production,Audio Recording and Production,NV10,media audio recording production
+crunchbase,Billing,Billing,NV04,finance billing payments software
+crunchbase,Health Insurance,Health Insurance,NV04,finance insurance health claims
+crunchbase,Wireless,Wireless,NV15,telecom wireless network signal
+crunchbase,Nursing and Residential Care,Nursing and Residential Care,NV06,healthcare nursing residential care
+crunchbase,Guides,Guides,NONE,media entertainment guides content
+crunchbase,E-Commerce,E-Commerce,NV12,retail commerce shopping transactions
+crunchbase,Penetration Testing,Penetration Testing,NONE,technology security testing vulnerability
+crunchbase,Collaborative Consumption,Collaborative Consumption,NONE,sociology economics sharing community
+crunchbase,Women's,Women's,NONE,community lifestyle women support
+crunchbase,Shipping,Shipping,NONE,transportation logistics freight shipping
+crunchbase,Plant-Based Foods,Plant-Based Foods,NONE,food plant nutrition sustainability
+crunchbase,PropTech,PropTech,NONE,realestate property technology investment
+crunchbase,Diving,Diving,NONE,sports diving swimming competition
+crunchbase,SaaS,SaaS,NONE,software cloud application platform
+crunchbase,Analytics,Analytics,NONE,data statistics research metrics
+openalex,13694,Immigration Law and Human Rights,NONE,law human rights migration
+openalex,12979,Cardiovascular Disease and Adiposity,NV06,healthcare cardiovascular obesity inflammation
+openalex,12155,Microwave Dielectric Ceramics Synthesis,NONE,materials ceramics dielectric sintering
+openalex,14174,Artificial Intelligence and Decision Support Systems,NONE,technology iot monitoring vehicles
+openalex,13818,Cultural Studies and Colonialism,NONE,sociology colonialism globalization identity
+openalex,12530,Bioactive Natural Diterpenoids Research,NV06,healthcare plants bioactivity ethnopharmacology
+openalex,11886,Agricultural risk and resilience,NONE,agriculture risk vulnerability resilience
+openalex,11753,Forest Management and Policy,NONE,ecology forestry biodiversity climate
+openalex,12040,International Arbitration and Investment Law,NONE,law arbitration treaties investment
+openalex,11388,"Grief, Bereavement, and Mental Health",NV06,health grief bereavement psychology
+openalex,11224,Electromagnetic wave absorption materials,NONE,materials graphene nanotubes composites
+openalex,13499,Economic Systems and Logistics Management,NONE,finance economics entrepreneurship globalization
+openalex,12315,Older Adults Driving Studies,NONE,health mobility cognition safety
+openalex,10325,Astro and Planetary Science,NONE,astronomy planets meteorites composition
+openalex,12458,Organometallic Compounds Synthesis and Characterization,NV06,chemistry organotin cytotoxicity synthesis
+openalex,10287,Algebraic structures and combinatorial models,NONE,mathematics algebra combinatorics geometry
+openalex,10529,Stress Responses and Cortisol,NV06,healthcare stress cortisol neurobiology
+openalex,12926,Business Strategies and Management Research,NONE,sociology research leadership innovation
+openalex,12364,Archaeological Research and Protection,NONE,archaeology remote sensing heritage
+openalex,13817,"Tannin, Tannase and Anticancer Activities",NV06,healthcare enzyme anticancer biodegradation
+openalex,11954,Energy Efficiency and Management,NV08,energy efficiency manufacturing sustainability
+openalex,10375,Pharmacogenetics and Drug Metabolism,NV06,healthcare pharmacogenetics metabolism enzymes
+openalex,13004,Vitamin K Research Studies,NV06,health vitamin osteoporosis calcification
+openalex,10495,Catalysts for Methane Reforming,NV03,energy catalytic hydrogenation renewable
+openalex,10359,Dental Implant Techniques and Outcomes,NONE,healthcare dentistry implants regeneration
+openalex,11899,"Brucella: diagnosis, epidemiology, treatment",NV06,healthcare brucellosis epidemiology vaccines
+openalex,14309,Employee Performance and Management,NONE,sociology psychology management humanresources
+openalex,13365,Medical and Biological Ozone Research,NV06,healthcare ozone dentistry wound
+openalex,11511,Dyeing and Modifying Textile Fibers,NONE,textiles dyeing fibers biomedical
+openalex,10743,Software Testing and Debugging Techniques,NONE,software testing debugging automation
+openalex,12949,South Asian Studies and Diaspora,NONE,sociology history identity nationalism
+openalex,10062,MicroRNA in disease regulation,NV06,healthcare cancer biomarkers therapeutics
+openalex,13992,Cynara cardunculus studies,NONE,agriculture artichoke phenolics health
+openalex,10894,Groundwater flow and contamination studies,NONE,geology hydrology contamination modeling
+openalex,11849,Intellectual Capital and Performance Analysis,NONE,business performance capital assets
+openalex,13600,Science Education and Perceptions,NV07,education perceptions children science
+openalex,11240,Luminescence and Fluorescent Materials,NONE,chemistry fluorescence nanoparticles bioimaging
+openalex,13472,Brazilian History and Foreign Policy,NONE,history economics latin policy
+openalex,11639,Mental Health and Patient Involvement,NV06,healthcare mental patient engagement
+openalex,11090,Dark Matter and Cosmic Phenomena,NONE,physics cosmology particles astrophysics
+openalex,13105,Synthesis and pharmacology of benzodiazepine derivatives,NV06,medicine pharmacology synthesis cytotoxicity
+openalex,11545,Advanced Banach Space Theory,NONE,mathematics banach functional topology
+openalex,10483,Nerve injury and regeneration,NV06,healthcare neurotrophins regeneration plasticity
+openalex,11326,Stock Market Forecasting Methods,NV04,finance forecasting neural sentiment
+openalex,10001,Geological and Geochemical Analysis,NONE,geology zircon tectonics isotopes
+openalex,10695,Parasites and Host Interactions,NV06,healthcare parasites immunomodulation epidemiology
+openalex,13691,"Energy, Environment, Agriculture Analysis",NONE,energy agriculture environment management
+openalex,13970,Pharmacy and Medical Practices,NV06,healthcare pharmacy medication education
+openalex,12638,Pomegranate: compositions and health benefits,NONE,health antioxidant phenolic metabolism
+openalex,11947,Molten salt chemistry and electrochemical processes,NONE,energy electrolysis batteries extraction
+openalex,10368,Dental Health and Care Utilization,NONE,health dentistry epidemiology prevention
+openalex,12249,Veterinary Orthopedics and Neurology,NONE,veterinary orthopedics canine neurology
+openalex,14000,"Cultural, Social, and Media Studies",NONE,sociology media culture identity
+openalex,11469,Lymphatic System and Diseases,NV06,healthcare lymphangiogenesis metastasis lymphedema
+openalex,13527,Transportation Systems and Logistics,NONE,transportation safety infrastructure logistics
+openalex,12611,Neural Networks and Reservoir Computing,NONE,semiconductor photonic neural optics
+openalex,10383,"Language, Discourse, Communication Strategies",NONE,linguistics discourse pragmatics interaction
+openalex,10885,Gene expression and cancer classification,NV06,healthcare bioinformatics expression cancer
+openalex,13378,Agricultural Development and Policies,NONE,agriculture development food climate
+openalex,14452,Mexican Socioeconomic and Environmental Dynamics,NONE,sociology environment policy community
+regpat,H04N23/611,H04N23/611,NV10,media video subtitles graphics
+regpat,A61B5/0002,A61B5/0002,NV06,healthcare diagnostics measurement calibration
+regpat,G05B19/042,G05B19/042,NV09,manufacturing cnc programming control
+regpat,C12N15/11,C12N15/11,NV06,healthcare genetics vectors cloning
+regpat,B22F1,B22F1,NONE,manufacturing powder metallurgy atomization
+regpat,F25D,F25D,NONE,manufacturing refrigeration insulation appliances
+regpat,Y02B90/20,Y02B90/20,NONE,energy storage buildings efficiency
+regpat,E04B2001,E04B2001,NV01,construction building materials elements
+regpat,D06F39/14,D06F39/14,NONE,manufacturing washing sensors vibration
+regpat,ZA61G06N,ZA61G06N,NV14,semiconductor device switching automation
+regpat,H01M4/386,H01M4/386,NONE,energy batteries supercapacitors nanocarbon
+regpat,A61K8/585,A61K8/585,NONE,healthcare pharmaceuticals cosmetics formulations
+regpat,G02B6,G02B6,NV15,telecom optics waveguides fibres
+regpat,C08J3,C08J3,NONE,manufacturing polymers compounding devolatilization
+regpat,B32B2307/518,B32B2307/518,NONE,manufacturing laminates fibre properties
+regpat,F16K15,F16K15,NONE,manufacturing valves backflow construction
+regpat,Y02A40/25,Y02A40/25,NONE,agriculture irrigation water drought
+regpat,E05Y,E05Y,NONE,manufacturing locks fittings design
+regpat,D07B1,D07B1,NONE,manufacturing cables ropes materials
+regpat,H04W84/042,H04W84/042,NV15,telecom wireless coverage deployment
+regpat,A62C3,A62C3,NONE,manufacturing extinguisher fire safety
+regpat,G01N2500/04,G01N2500/04,NV06,semiconductor measurement testing devices
+regpat,C23C16/56,C23C16/56,NV14,semiconductor deposition silicon coatings
+regpat,B32B15/013,B32B15/013,NONE,manufacturing laminates foil bonding
+regpat,F16H2059,F16H2059,NONE,automotive transmissions control algorithms
+regpat,Y10T137,Y10T137,NONE,manufacturing fluid valves piping
+regpat,E04F13,E04F13,NV01,construction building insulation finishes
+regpat,D21H11,D21H11,NONE,manufacturing pulp additives chemicals
+regpat,H05B47/18,H05B47/18,NONE,semiconductor lighting chromaticity drivers
+regpat,A61K31/551,A61K31/551,NV06,medicine pharmaceuticals quinazoline benzodiazine
+regpat,G06F30/15,G06F30/15,NV09,engineering design geometry constraints
+regpat,C21D9,C21D9,NONE,manufacturing ferrous heat treatment
+regpat,B29K2995,B29K2995,NONE,manufacturing recycling plastics materials
+regpat,F24F1,F24F1,NONE,energy air-conditioning ventilation filtration
+regpat,Y10T29,Y10T29,NV09,manufacturing metal assembly techniques
+regpat,E21B47/12,E21B47/12,NV03,engineering survey borehole sensors
+regpat,D03J,D03J,NONE,manufacturing weaving processes devices
+regpat,H05K7,H05K7,NONE,construction enclosures packaging shielding
+regpat,A23B7,A23B7,NONE,food preservation curing smoking
+regpat,G06V40/23,G06V40/23,NONE,robotics vision algorithms interaction
+regpat,C08L53/025,C08L53/025,NONE,manufacturing elastomers copolymers adhesives
+regpat,B60T13/662,B60T13/662,NV02,automotive brake friction control
+regpat,F24F11,F24F11,NONE,energy ventilation humidity sensors
+regpat,Y10T407,Y10T407,NV09,manufacturing cutting drilling boring
+regpat,E21B47/13,E21B47/13,NV03,energy drilling telemetry signals
+regpat,D03D,D03D,NONE,manufacturing fabrics weaving textiles
+regpat,H04L2463/101,H04L2463/101,NONE,telecom authentication credentials verification
+regpat,A61B2017/00893,A61B2017/00893,NV06,healthcare surgery instruments minimally
+regpat,G01L5,G01L5,NONE,manufacturing measurement sensors calibration
+regpat,C12Y304,C12Y304,NV06,biotechnology nucleic dna rna
+regpat,B67D7,B67D7,NONE,manufacturing beverages dispensing equipment
+regpat,F25D11/02,F25D11/02,NONE,manufacturing insulation refrigeration containers
+regpat,Y10T428/13,Y10T428/13,NONE,manufacturing composite laminate structure
+regpat,E21B19,E21B19,NV03,manufacturing equipment tubulars transport
+regpat,D03C,D03C,NONE,manufacturing weaving loom fabric
+regpat,H10K50/18,H10K50/18,NV14,semiconductor transistor circuit device
+regpat,A61Q5/006,A61Q5/006,NONE,healthcare cosmetics formulation dermatology
+regpat,G06V40/16,G06V40/16,NONE,media vision recognition ontology
+regpat,C09K2211/1044,C09K2211/1044,NV03,manufacturing nanoparticles rheology silica
+regpat,B32B5/245,B32B5/245,NONE,manufacturing laminate embossing decorative

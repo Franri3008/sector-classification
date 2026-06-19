@@ -19,9 +19,32 @@ def _cache_path(source: str) -> Path:
     return settings.paths.processed_dir / source / "descriptions" / "descriptions.parquet"
 
 
+def normalize_keywords(text: str, n: int = 4) -> str:
+    """Coerce the LLM output to <=n single lowercase tokens, space-joined.
+
+    The describe prompt asks for space-separated single-word keywords; this guards
+    against commas / extra tokens / casing so the embedded string is consistent.
+    """
+    raw = text.replace(";", " ").replace(",", " ").split()
+    out: list[str] = []
+    for tok in raw:
+        w = tok.strip().lower().strip(".,;:'\"()")
+        if w and w not in out:
+            out.append(w)
+        if len(out) >= n:
+            break
+    return " ".join(out)
+
+
 def ensure_descriptions(
     source: str, tags: pd.DataFrame, llm: LLMClient, force: bool = False
 ) -> pd.DataFrame:
+    """Generate the keyword 'description' for each tag via the LLM.
+
+    Any dataset-provided ``description`` column (OpenAlex keywords, Regpat IPC text,
+    Crunchbase parent) is passed to the LLM as *context* — the LLM still distils it
+    into the anchored single-word keywords that get embedded.
+    """
     cache_path = _cache_path(source)
     existing = (
         read_parquet(cache_path)
@@ -29,18 +52,17 @@ def ensure_descriptions(
         else pd.DataFrame(columns=["tag_id", "tag_name", "description", "llm_model"])
     )
 
-    has_provided = "description" in tags.columns
-    unique_cols = ["tag_id", "tag_name"] + (["description"] if has_provided else [])
+    has_context = "description" in tags.columns
+    unique_cols = ["tag_id", "tag_name"] + (["description"] if has_context else [])
     unique_tags = tags.drop_duplicates("tag_id")[unique_cols]
+    context_by_id = (
+        dict(zip(unique_tags["tag_id"], unique_tags["description"].fillna(""))) if has_context else {}
+    )
 
     missing = unique_tags[~unique_tags["tag_id"].isin(existing["tag_id"])]
     logger.info(
-        "descriptions[%s]: %d total, %d cached, %d to %s",
-        source,
-        len(unique_tags),
-        len(existing),
-        len(missing),
-        "seed from source" if has_provided else "generate via LLM",
+        "descriptions[%s]: %d total, %d cached, %d to generate via LLM (context=%s)",
+        source, len(unique_tags), len(existing), len(missing), has_context,
     )
 
     new_rows: list[dict] = []
@@ -53,35 +75,16 @@ def ensure_descriptions(
         write_parquet(existing, cache_path)
         new_rows = []
 
-    if has_provided:
-        for row in missing.itertuples(index=False):
-            new_rows.append(
-                {
-                    "tag_id": row.tag_id,
-                    "tag_name": row.tag_name,
-                    "description": row.description,
-                    "llm_model": "<provided>",
-                }
-            )
-    elif len(missing) > 0:
+    if len(missing) > 0:
         concurrency = max(1, settings.llm.max_concurrency)
-        logger.info(
-            "describe[%s]: %d tags to call LLM (concurrency=%d)",
-            source,
-            len(missing),
-            concurrency,
-        )
         with ThreadPoolExecutor(max_workers=concurrency) as pool:
             futures = {
-                pool.submit(llm.describe, row.tag_name, source): row
+                pool.submit(llm.describe, row.tag_name, source, context_by_id.get(row.tag_id, "")): row
                 for row in missing.itertuples(index=False)
             }
             bar = tqdm(
-                as_completed(futures),
-                total=len(futures),
-                desc=f"describe[{source}]",
-                unit="tag",
-                leave=False,
+                as_completed(futures), total=len(futures),
+                desc=f"describe[{source}]", unit="tag", leave=False,
             )
             for fut in bar:
                 row = futures[fut]
@@ -94,7 +97,7 @@ def ensure_descriptions(
                     {
                         "tag_id": row.tag_id,
                         "tag_name": row.tag_name,
-                        "description": result.description,
+                        "description": normalize_keywords(result.description),
                         "llm_model": llm.model_id,
                     }
                 )

@@ -42,13 +42,13 @@ def test_nvidia_taxonomy_is_flat_with_descriptions(nvidia_project):
 
 
 def test_flat_embed_text_drops_section_keeps_description(nvidia_project):
+    # Without enrichment, the embed text falls back to name + sectors.csv description
+    # (no section clause). With enrichment it is the 8 broad keywords only.
     swt = sectors_with_embed_text(None)
     row = swt.iloc[0]
     text = row["text"]
     assert "(section" not in text
     assert str(row["division_name"]) in text
-    # the description column is folded into the embedded text
-    assert text.rstrip().endswith(".")
     assert len(text) > len(str(row["division_name"]))
 
 
@@ -77,8 +77,13 @@ def test_flat_end_to_end_produces_csv(nvidia_project, fake_embedder, fake_llm):
     assert summary.output_path.exists()
     assert summary.output_rows > 0
     df = pd.read_csv(summary.output_path)
-    assert list(df.columns) == ["source", "key", "score"]
-    # postprocess lists every NVIDIA industry in the 'source' column
-    assert df["source"].nunique() == 15
-    # at least one tag got classified into some industry
-    assert df["key"].notna().any()
+    assert list(df.columns) == [
+        "source", "id", "tag", "division_code", "division_name", "cos", "rank"
+    ]
+    # tag-centric: one row per tag, source is the dataset name
+    assert len(df) == 3
+    assert (df["source"] == "openalex").all()
+    assert set(df["tag"]) == {"Autonomous vehicles", "Drug discovery", "Wireless networks"}
+    # every assigned division is a real NVIDIA code (or NONE)
+    valid = set(load_sectors()["division_code"]) | {"NONE"}
+    assert set(df["division_code"]) <= valid

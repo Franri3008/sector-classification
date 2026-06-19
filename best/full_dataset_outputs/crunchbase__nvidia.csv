@@ -1,0 +1,799 @@
+source,tag,division_code,division_name,confidence,decided_by,keywords,top_cos,shortlist,reason
+crunchbase,3D Printing,NV09,Manufacturing,0.9,mini,manufacturing printing additive fabrication,0.5914,NV09 NV14 NV10 NV08 NV01,3D printing is a key manufacturing process.
+crunchbase,3D Technology,NONE,,0.8,gpt-4o,hardware software modeling printing,0.4962,NV09 NV10 NV14 NV13 NV01,"3D tech spans multiple fields, no single core industry."
+crunchbase,A/B Testing,NONE,,0.9,gpt-4o,data analytics experimentation statistics,0.3434,NV12 NV04 NV06 NV10 NV09,"A/B testing is general data analytics, not industry-specific."
+crunchbase,Accounting,NV04,Financial Services,0.9,mini,finance accounting auditing taxation,0.4509,NV04 NV05 NV10 NV01 NV03,Accounting is a core function in financial services.
+crunchbase,Ad Exchange,NV10,Media and Entertainment,0.9,mini,media advertising exchange platform,0.4256,NV10 NV12 NV04 NV02 NV08,Ad exchange is part of media advertising.
+crunchbase,Ad Network,NV10,Media and Entertainment,0.9,mini,media advertising network campaign,0.4466,NV10 NV12 NV15 NV08 NV11,Ad networks are integral to media advertising.
+crunchbase,Ad Retargeting,NV10,Media and Entertainment,0.9,mini,media advertising retargeting campaigns,0.4213,NV10 NV12 NV04 NV11 NV03,Ad retargeting is part of media advertising.
+crunchbase,Ad Server,NV10,Media and Entertainment,0.9,mini,media advertising campaigns analytics,0.4873,NV10 NV12 NV04 NV06 NV11,Directly related to media advertising and analytics.
+crunchbase,Ad Targeting,NV10,Media and Entertainment,0.9,mini,media advertising targeting campaigns,0.4423,NV10 NV12 NV04 NV11 NV15,Ad targeting is integral to media advertising.
+crunchbase,Addiction Treatment,NV06,Healthcare and Life Sciences,1.0,mini,healthcare addiction treatment rehabilitation,0.3869,NV06 NV03 NV08 NV09 NV04,Directly related to healthcare and addiction treatment.
+crunchbase,Adult,NONE,,0.9,gpt-4o,lifestyle community relationships wellness,0.3438,NV06 NV12 NV07 NV03 NV04,Lifestyle/community not core to any candidate industry.
+crunchbase,Advanced Materials,NV09,Manufacturing,0.9,mini,manufacturing materials science engineering,0.5364,NV09 NV14 NV03 NV01 NV07,Focus on materials science in manufacturing context.
+crunchbase,Adventure Travel,NONE,,1.0,gpt-4o,travel adventure tourism exploration,0.2932,NV07 NV03 NV10 NV06 NV01,Adventure travel is not covered by any listed industry.
+crunchbase,Advertising,NV10,Media and Entertainment,1.0,mini,media advertising marketing promotion,0.5232,NV10 NV12 NV09 NV06 NV04,Advertising is a core part of media and entertainment.
+crunchbase,Advertising Platforms,NV10,Media and Entertainment,0.9,mini,media advertising platforms marketing,0.4533,NV10 NV12 NV04 NV08 NV09,Advertising platforms are part of media and entertainment.
+crunchbase,Advice,NV10,Media and Entertainment,0.9,mini,media entertainment advice content,0.5198,NV10 NV12 NV02 NV07 NV06,Advice relates to content creation in media.
+crunchbase,Advocacy,NV05,Government,0.8,mini,government advocacy nonprofit activism,0.3527,NV05 NV07 NV06 NV10 NV03,Advocacy relates to public policy and government engagement.
+crunchbase,Aerospace,NONE,,0.9,gpt-4o,engineering aeronautics propulsion avionics,0.437,NV02 NV03 NV09 NV01 NV08,Aerospace not covered by listed industries.
+crunchbase,Affiliate Marketing,NV10,Media and Entertainment,0.8,mini,media advertising marketing sales,0.5278,NV10 NV12 NV09 NV04 NV06,Affiliate marketing is closely related to media advertising.
+crunchbase,AgTech,NONE,,1.0,gpt-4o,agriculture farming crops sustainability,0.3321,NV03 NV08 NV07 NV12 NV01,"AgTech is agriculture, not listed verticals"
+crunchbase,Agriculture,NONE,,1.0,gpt-4o,agriculture farming crops livestock,0.3182,NV05 NV10 NV06 NV07 NV08,Agriculture is not covered by any NV industry.
+crunchbase,Air Transportation,NONE,,0.9,gpt-4o,transportation aviation aircraft logistics,0.386,NV03 NV08 NV02 NV09 NV01,Air transportation not core to any candidate industry.
+crunchbase,Alternative Medicine,NV06,Healthcare and Life Sciences,0.9,mini,healthcare alternative medicine therapy,0.4187,NV06 NV03 NV04 NV02 NV11,Alternative medicine is a healthcare practice.
+crunchbase,Alternative Protein,NONE,,0.9,gpt-4o,food protein sustainability nutrition,0.308,NV03 NV06 NV11 NV07 NV12,Food sustainability not covered by listed industries.
+crunchbase,Alumni,NV07,Higher Education and Research,0.9,mini,education alumni networking community,0.488,NV07 NV10 NV01 NV06 NV03,Alumni networking relates to higher education community.
+crunchbase,American Football,NONE,,1.0,gpt-4o,sports football athletics competition,0.2172,NV03 NV04 NV10 NV07 NV01,"American Football is a sports topic, not listed."
+crunchbase,Amusement Park and Arcade,NONE,,1.0,gpt-4o,travel amusement arcade entertainment,0.2912,NV11 NV10 NV02 NV09 NV08,"Amusement parks are travel/tourism, not listed industries."
+crunchbase,Analytics,NONE,,0.9,gpt-4o,data statistics research metrics,0.3479,NV07 NV05 NV12 NV06 NV04,General analytics lacks specific industry context.
+crunchbase,Android,NONE,,1.0,gpt-4o,software mobile platforms applications,0.3463,NV11 NV09 NV04 NV10 NV13,"General-purpose tech, not specific to any vertical."
+crunchbase,Angel Investment,NV04,Financial Services,0.9,mini,finance investment angel capital,0.4052,NV04 NV02 NV10 NV03 NV01,Angel investment clearly relates to financial services.
+crunchbase,Animal Feed,NONE,,1.0,gpt-4o,agriculture feed livestock nutrition,0.2904,NV03 NV06 NV11 NV08 NV07,"Animal feed is agriculture, not listed."
+crunchbase,Animation,NV10,Media and Entertainment,1.0,mini,media animation video entertainment,0.6638,NV10 NV09 NV02 NV13 NV06,Animation is a core aspect of media and entertainment.
+crunchbase,App Discovery,NONE,,0.9,gpt-4o,software apps marketing sales,0.4309,NV10 NV12 NV09 NV04 NV11,"App discovery is general tech, not specific to any vertical."
+crunchbase,App Marketing,NV10,Media and Entertainment,0.9,gpt-4o,media advertising promotion analytics,0.5279,NV10 NV12 NV06 NV04 NV11,App marketing aligns with media advertising
+crunchbase,Apparel,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail clothing fashion textiles,0.4823,NV12 NV04 NV06 NV11 NV10,Apparel fits under retail and consumer packaged goods.
+crunchbase,Application Performance Management,NONE,,0.9,gpt-4o,software performance management analytics,0.3369,NV12 NV11 NV02 NV09 NV04,"General software topic, not specific to any vertical."
+crunchbase,Application Specific Integrated Circuit (ASIC),NV14,Semiconductor,0.9,mini,semiconductor circuit design hardware,0.5971,NV14 NV09 NV08 NV15 NV02,ASICs are integral to semiconductor design and manufacturing.
+crunchbase,Apps,NONE,,0.9,gpt-4o,software application platform development,0.3322,NV11 NV09 NV08 NV02 NV13,"General software development, not specific to any vertical."
+crunchbase,Aquaculture,NONE,,1.0,gpt-4o,agriculture farming aquaculture mariculture,0.3224,NV10 NV06 NV05 NV09 NV03,"Aquaculture is agriculture, not listed vertical."
+crunchbase,Architecture,NV01,"Architecture, Engineering, Construction, and Operations",0.9,mini,construction design building urbanism,0.5305,NV01 NV03 NV09 NV07 NV08,Architecture directly relates to construction and design.
+crunchbase,Archiving Service,NV05,Government,0.8,mini,administrative archiving records storage,0.3764,NV05 NV01 NV11 NV08 NV03,Related to public sector record management.
+crunchbase,Art,NV10,Media and Entertainment,0.9,mini,media art design creativity,0.5424,NV10 NV09 NV07 NV01 NV12,Art relates closely to media and entertainment.
+crunchbase,Artificial Intelligence (AI),NONE,,0.9,gpt-4o,software intelligence analytics engineering,0.37,NV08 NV09 NV02 NV04 NV01,"AI is general-purpose tech, not specific to one vertical."
+crunchbase,Asset Management,NV04,Financial Services,1.0,mini,finance assets investment portfolio,0.381,NV04 NV03 NV02 NV10 NV12,Directly relates to finance and investment management.
+crunchbase,Assisted Living,NV06,Healthcare and Life Sciences,0.9,mini,healthcare assisted living elderly,0.3785,NV06 NV05 NV04 NV11 NV08,Assisted living is a healthcare service for the elderly.
+crunchbase,Assistive Technology,NV06,Healthcare and Life Sciences,0.9,mini,healthcare assistive devices mobility,0.3691,NV06 NV13 NV02 NV09 NV08,Assistive technology is a healthcare device.
+crunchbase,Association,NONE,,0.9,gpt-4o,sociology community networking membership,0.307,NV07 NV05 NV10 NV15 NV06,Sociology/community not core to any candidate industry.
+crunchbase,Auctions,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail auctions bidding commerce,0.4454,NV12 NV04 NV11 NV10 NV03,Auctions relate to retail and consumer commerce.
+crunchbase,Audio,NV10,Media and Entertainment,0.9,mini,media audio music entertainment,0.4926,NV10 NV02 NV06 NV12 NV11,Audio is integral to media and entertainment.
+crunchbase,Audio Recording and Production,NV10,Media and Entertainment,0.9,mini,media audio recording production,0.5728,NV10 NV09 NV08 NV14 NV06,Audio production is part of media and entertainment.
+crunchbase,Audio/Visual Equipment,NV10,Media and Entertainment,0.9,mini,media audio equipment hardware,0.4007,NV10 NV02 NV14 NV09 NV08,Audio/Visual Equipment relates to media and content creation.
+crunchbase,Audiobooks,NV10,Media and Entertainment,0.9,mini,media audiobooks narration storytelling,0.4281,NV10 NV12 NV07 NV06 NV02,Audiobooks are a form of media and entertainment.
+crunchbase,Augmented Reality,NV10,Media and Entertainment,0.9,mini,media reality virtual interaction,0.3514,NV10 NV13 NV09 NV15 NV12,Augmented reality is closely related to media and entertainment.
+crunchbase,Auto Insurance,NV04,Financial Services,0.9,mini,finance insurance automobile risk,0.5905,NV04 NV02 NV03 NV09 NV06,Auto insurance clearly fits within financial services.
+crunchbase,Automotive,NV02,Automotive,1.0,mini,automotive vehicles transportation mobility,0.5504,NV02 NV03 NV09 NV13 NV08,Directly relates to automotive vehicles and transportation.
+crunchbase,Autonomous Vehicles,NV02,Automotive,0.9,mini,automotive vehicles autonomy transportation,0.5755,NV02 NV13 NV03 NV11 NV09,Directly relates to automotive and autonomous driving.
+crunchbase,B2B,NONE,,0.9,gpt-4o,business commerce trade networking,0.4195,NV12 NV04 NV10 NV06 NV09,"B2B is general commerce, not specific to any vertical."
+crunchbase,B2C,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail consumer goods services,0.4977,NV12 NV04 NV11 NV05 NV03,B2C relates to retail and consumer goods.
+crunchbase,Baby,NONE,,0.9,gpt-4o,lifestyle parenting children family,0.2581,NV07 NV12 NV10 NV06 NV02,"Topic is lifestyle/parenting, not a listed industry."
+crunchbase,Bakery,NV12,Retail and Consumer Packaged Goods,0.8,mini,food bakery pastry bread,0.3288,NV11 NV12 NV10 NV04 NV09,Bakery fits under retail and consumer packaged goods.
+crunchbase,Banking,NV04,Financial Services,1.0,mini,finance banking lending investments,0.6348,NV04 NV10 NV03 NV07 NV06,Directly relates to banking and financial services.
+crunchbase,Baseball,NONE,,1.0,gpt-4o,sports baseball athletics competition,0.2336,NV06 NV07 NV13 NV10 NV03,"Baseball is a sport, not an industry vertical."
+crunchbase,Basketball,NONE,,1.0,gpt-4o,sports basketball athletics competition,0.2172,NV06 NV07 NV10 NV03 NV01,"Basketball is a sport, not in any listed industry."
+crunchbase,Battery,NV03,Energy,0.9,mini,energy battery storage renewable,0.5829,NV03 NV02 NV08 NV01 NV15,Battery storage is a key part of energy solutions.
+crunchbase,Beauty,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail cosmetics skincare fragrance,0.4681,NV12 NV06 NV04 NV03 NV11,Beauty retail fits under consumer packaged goods.
+crunchbase,Big Data,NONE,,0.9,gpt-4o,data analytics statistics information,0.3551,NV04 NV12 NV06 NV05 NV10,"Big Data is general-purpose tech, not industry-specific."
+crunchbase,Billing,NV04,Financial Services,0.9,mini,finance billing payments software,0.4899,NV04 NV11 NV10 NV09 NV01,Billing relates directly to financial services and payments.
+crunchbase,Biofuel,NV03,Energy,0.9,mini,energy biofuel sustainability resources,0.5507,NV03 NV02 NV06 NV07 NV08,Biofuels are a renewable energy source.
+crunchbase,Bioinformatics,NV06,Healthcare and Life Sciences,0.9,mini,healthcare genomics proteomics informatics,0.7881,NV06 NV07 NV12 NV04 NV09,Core subject is healthcare genomics and proteomics.
+crunchbase,Biomass Energy,NV03,Energy,0.9,mini,energy biomass renewable sustainability,0.5504,NV03 NV06 NV02 NV07 NV01,Biomass energy is a renewable energy source.
+crunchbase,Biometrics,NV06,Healthcare and Life Sciences,0.8,mini,biotechnology genetics analytics engineering,0.615,NV06 NV09 NV03 NV01 NV08,Biometrics relates to healthcare and life sciences applications.
+crunchbase,Biopharma,NV06,Healthcare and Life Sciences,1.0,mini,healthcare biotechnology pharmaceuticals research,0.7893,NV06 NV07 NV04 NV09 NV03,Biopharma directly relates to healthcare biotechnology and pharmaceuticals.
+crunchbase,Biotechnology,NV06,Healthcare and Life Sciences,1.0,mini,healthcare genetics microbiology pharmaceuticals,0.7739,NV06 NV07 NV04 NV09 NV03,Biotechnology directly relates to healthcare and life sciences.
+crunchbase,Bitcoin,NV04,Financial Services,0.9,mini,finance bitcoin cryptocurrency blockchain,0.4452,NV04 NV10 NV03 NV12 NV15,Bitcoin is a cryptocurrency related to financial services.
+crunchbase,Blockchain,NV04,Financial Services,0.9,mini,finance cryptocurrency ledger decentralization,0.3687,NV04 NV15 NV12 NV03 NV14,Blockchain is primarily used in financial services.
+crunchbase,Blogging Platforms,NV10,Media and Entertainment,0.9,mini,media blogging content publishing,0.4988,NV10 NV07 NV12 NV06 NV01,Directly related to content creation and publishing.
+crunchbase,Boating,NONE,,1.0,gpt-4o,sports boating yachting sailing,0.2672,NV10 NV03 NV04 NV01 NV02,"Boating is a sport, not a listed industry."
+crunchbase,Bookkeeping and Payroll,NV04,Financial Services,0.9,mini,finance bookkeeping payroll accounting,0.3798,NV04 NV10 NV11 NV12 NV01,Bookkeeping and payroll are financial services functions.
+crunchbase,Books,NV10,Media and Entertainment,0.9,mini,media publishing literature authors,0.3688,NV07 NV10 NV14 NV03 NV12,Books relate to media publishing and content creation.
+crunchbase,Brand Marketing,NV10,Media and Entertainment,0.9,mini,media advertising branding promotion,0.55,NV10 NV12 NV06 NV09 NV04,Brand marketing directly relates to media and advertising.
+crunchbase,Brewing,NONE,,0.9,gpt-4o,food beverage brewing fermentation,0.3573,NV09 NV10 NV08 NV06 NV11,"Brewing is food/beverage, not listed industries."
+crunchbase,Broadcasting,NV10,Media and Entertainment,1.0,mini,media broadcasting video entertainment,0.7335,NV10 NV15 NV02 NV06 NV04,Broadcasting is a core aspect of media and entertainment.
+crunchbase,Browser Extensions,NONE,,0.9,gpt-4o,software extension browser plugin,0.1958,NV10 NV12 NV11 NV02 NV07,"Browser extensions are general-purpose software, not industry-specific."
+crunchbase,Building Maintenance,NV01,"Architecture, Engineering, Construction, and Operations",0.9,mini,construction maintenance repair facilities,0.4124,NV08 NV01 NV09 NV03 NV11,Building maintenance relates to construction and facility management.
+crunchbase,Building Material,NV01,"Architecture, Engineering, Construction, and Operations",0.9,mini,construction material building supply,0.3757,NV01 NV09 NV03 NV12 NV11,Building materials are essential in construction and architecture.
+crunchbase,Business Development,NONE,,0.9,gpt-4o,finance consulting strategy sales,0.4677,NV04 NV12 NV03 NV10 NV01,Business development is general professional services.
+crunchbase,Business Information Systems,NONE,,0.9,gpt-4o,technology information systems software,0.3387,NV11 NV09 NV08 NV01 NV02,"General IT/software, not specific to any vertical."
+crunchbase,Business Intelligence,NV04,Financial Services,0.8,mini,finance analytics insights metrics,0.5068,NV04 NV12 NV02 NV03 NV06,Business intelligence applies to finance analytics and insights.
+crunchbase,Business Process Automation (BPA),NONE,,0.9,gpt-4o,software automation process efficiency,0.5075,NV09 NV08 NV11 NV13 NV03,"BPA is general software, not industry-specific."
+crunchbase,Business Travel,NONE,,1.0,gpt-4o,travel tourism business hospitality,0.3801,NV10 NV11 NV06 NV04 NV12,Business travel is not core to any listed industry.
+crunchbase,CAD,NV01,"Architecture, Engineering, Construction, and Operations",0.9,mini,design software drafting modeling,0.481,NV09 NV10 NV01 NV14 NV08,CAD is primarily used in architecture and engineering.
+crunchbase,CMS,NONE,,0.9,gpt-4o,software content management system,0.3126,NV11 NV12 NV09 NV10 NV08,"CMS is general IT/software, not specific to any vertical."
+crunchbase,CRM,NONE,,1.0,gpt-4o,software sales marketing information,0.3403,NV12 NV10 NV09 NV11 NV04,"CRM is general-purpose software, not specific to any vertical."
+crunchbase,Call Center,NV05,Government,0.8,mini,government services support communication,0.5158,NV05 NV15 NV10 NV07 NV06,Call centers support government services and public administration.
+crunchbase,Cannabis,NV06,Healthcare and Life Sciences,0.8,mini,healthcare cannabis wellness nutrition,0.474,NV06 NV12 NV03 NV04 NV02,Cannabis is linked to healthcare and wellness.
+crunchbase,Car Sharing,NV02,Automotive,0.9,mini,automotive sharing transportation mobility,0.5135,NV02 NV11 NV03 NV09 NV13,Car sharing directly relates to automotive transportation.
+crunchbase,Carbon Capture,NV03,Energy,0.9,mini,energy capture carbon sustainability,0.4724,NV03 NV02 NV01 NV14 NV08,Carbon capture relates to energy sustainability and emissions reduction.
+crunchbase,Card and Board Games,NV12,Retail and Consumer Packaged Goods,0.8,mini,retail games cards board,0.3733,NV12 NV04 NV11 NV10 NV14,Retail games fit under consumer packaged goods.
+crunchbase,Career Planning,NONE,,0.9,gpt-4o,career guidance consulting development,0.3989,NV07 NV06 NV11 NV01 NV09,Career planning is not specific to any listed industry.
+crunchbase,Casino,NV10,Media and Entertainment,0.8,mini,travel tourism gambling entertainment,0.3694,NV10 NV04 NV06 NV03 NV05,Casino relates to entertainment and gambling.
+crunchbase,Casual Games,NV10,Media and Entertainment,0.9,mini,media gaming entertainment leisure,0.5617,NV10 NV06 NV02 NV09 NV04,Casual games are part of media and entertainment.
+crunchbase,Catering,NV11,Restaurants and Quick-Service,0.9,mini,food catering service beverage,0.4678,NV11 NV10 NV08 NV09 NV04,Catering directly relates to food service industry.
+crunchbase,Cause Marketing,NV10,Media and Entertainment,0.9,mini,media advertising branding campaigns,0.5137,NV10 NV12 NV04 NV06 NV09,Related to advertising and branding campaigns.
+crunchbase,Celebrity,NV10,Media and Entertainment,1.0,mini,media celebrity entertainment fame,0.3576,NV10 NV06 NV02 NV12 NV14,Celebrity relates directly to media and entertainment.
+crunchbase,Charging Infrastructure,NV03,Energy,0.9,mini,transportation charging infrastructure electricity,0.4731,NV03 NV02 NV15 NV08 NV04,Charging infrastructure relates to energy distribution and storage.
+crunchbase,Charity,NONE,,0.9,gpt-4o,sociology philanthropy volunteering nonprofit,0.411,NV07 NV05 NV06 NV12 NV13,"Charity is social impact, not a listed industry."
+crunchbase,Charter Schools,NV07,Higher Education and Research,0.9,mini,education charter school learning,0.4337,NV07 NV12 NV02 NV01 NV03,Charter schools are part of the education sector.
+crunchbase,Chatbot,NONE,,0.9,gpt-4o,software chatbot ai automation,0.3998,NV09 NV11 NV08 NV13 NV04,"General-purpose tech, not specific to any vertical."
+crunchbase,Chemical,NONE,,0.9,gpt-4o,science chemistry engineering materials,0.3899,NV07 NV03 NV06 NV09 NV01,Basic chemistry/materials science lacks industry-specific context.
+crunchbase,Chemical Engineering,NONE,,0.9,gpt-4o,engineering chemistry process materials,0.4063,NV03 NV09 NV08 NV01 NV14,Chemical engineering is broader than listed industries.
+crunchbase,Child Care,NV06,Healthcare and Life Sciences,0.8,mini,healthcare child care development,0.4084,NV06 NV05 NV07 NV04 NV11,Child care relates to healthcare and child development.
+crunchbase,Children,NONE,,0.9,gpt-4o,sociology development education psychology,0.4178,NV07 NV06 NV05 NV13 NV10,"Topic is sociology/psychology, not a listed industry."
+crunchbase,CivicTech,NV05,Government,0.9,mini,government civic technology innovation,0.5026,NV05 NV02 NV03 NV07 NV15,CivicTech relates to government innovation and public services.
+crunchbase,Civil Engineering,NV01,"Architecture, Engineering, Construction, and Operations",1.0,mini,construction engineering infrastructure design,0.6377,NV01 NV03 NV08 NV09 NV15,Civil engineering directly relates to construction and infrastructure.
+crunchbase,Classifieds,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail commerce shopping marketplace,0.6007,NV12 NV04 NV11 NV10 NV03,Classifieds relate to retail and e-commerce marketplaces.
+crunchbase,Clean Energy,NV03,Energy,0.9,mini,energy sustainability renewables efficiency,0.6563,NV03 NV02 NV07 NV08 NV01,Focus on energy sustainability and renewables aligns with NV03.
+crunchbase,CleanTech,NV03,Energy,0.9,mini,energy sustainability renewables efficiency,0.6563,NV03 NV02 NV07 NV08 NV01,Focus on energy sustainability and renewables aligns with Energy.
+crunchbase,Cleaning Products,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail cleaning products household,0.3484,NV12 NV06 NV11 NV08 NV03,Cleaning products are consumer packaged goods.
+crunchbase,Clinical Trials,NV06,Healthcare and Life Sciences,1.0,mini,healthcare trials research patients,0.4935,NV06 NV07 NV04 NV03 NV05,Directly related to healthcare and clinical trials.
+crunchbase,Cloud Computing,NONE,,0.9,gpt-4o,software cloud services infrastructure,0.3981,NV15 NV04 NV01 NV10 NV12,"Cloud computing is general tech, not specific to any vertical."
+crunchbase,Cloud Data Services,NV15,Telecommunications,0.8,mini,telecom cloud data services,0.5179,NV15 NV05 NV04 NV10 NV12,Telecom cloud data services relate to telecommunications infrastructure.
+crunchbase,Cloud Infrastructure,NV15,Telecommunications,0.9,mini,telecom infrastructure cloud services,0.6144,NV15 NV01 NV04 NV03 NV10,Cloud infrastructure relates to telecom services and networks.
+crunchbase,Cloud Management,NONE,,0.9,gpt-4o,software cloud services infrastructure,0.3981,NV15 NV04 NV01 NV10 NV12,"Cloud management is general IT, not specific to any vertical."
+crunchbase,Cloud Security,NONE,,0.9,gpt-4o,telecom cloud security privacy,0.4894,NV15 NV05 NV04 NV12 NV06,"Cloud security is general IT, not specific to a vertical."
+crunchbase,Cloud Storage,NONE,,0.9,gpt-4o,internet storage cloud services,0.3195,NV10 NV12 NV04 NV15 NV05,"Cloud storage is general tech, not specific to any vertical."
+crunchbase,Coffee,NV12,Retail and Consumer Packaged Goods,0.9,mini,food beverage coffee caffeine,0.3263,NV11 NV10 NV06 NV12 NV03,Coffee is a consumer packaged good.
+crunchbase,Collaboration,NONE,,0.9,gpt-4o,sociology communication teamwork interaction,0.2986,NV07 NV10 NV15 NV13 NV01,"Topic is general social science, not industry-specific."
+crunchbase,Collaborative Consumption,NONE,,0.9,gpt-4o,sociology economics sharing community,0.3388,NV07 NV05 NV04 NV03 NV12,"Topic is sociology/economics, not a listed industry."
+crunchbase,Collectibles,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail collectibles antiques memorabilia,0.3722,NV12 NV04 NV06 NV10 NV07,Collectibles relate to retail and consumer goods.
+crunchbase,Collection Agency,NV04,Financial Services,0.9,mini,finance debt collection agency,0.3804,NV04 NV05 NV11 NV06 NV03,Debt collection is a financial services activity.
+crunchbase,College Recruiting,NV07,Higher Education and Research,0.9,mini,education recruiting students admissions,0.4939,NV07 NV10 NV06 NV03 NV12,Directly related to education and student recruitment.
+crunchbase,Comics,NV10,Media and Entertainment,0.9,mini,retail comics graphic novels,0.371,NV12 NV10 NV06 NV14 NV07,Comics are part of media and entertainment.
+crunchbase,Commercial,NONE,,0.9,gpt-4o,business entrepreneurship startup investment,0.408,NV04 NV10 NV09 NV12 NV11,"Topic is general business, not specific to any vertical."
+crunchbase,Commercial Insurance,NV04,Financial Services,1.0,mini,finance insurance risk claims,0.6193,NV04 NV06 NV03 NV05 NV01,Commercial insurance clearly fits within financial services.
+crunchbase,Commercial Lending,NV04,Financial Services,0.9,mini,finance lending credit mortgage,0.5327,NV04 NV10 NV09 NV12 NV01,Commercial lending clearly fits within financial services.
+crunchbase,Commercial Real Estate,NONE,,0.9,gpt-4o,realestate commercial property investment,0.2775,NV04 NV10 NV12 NV01 NV03,Real estate investment not core to any candidate
+crunchbase,Communication Hardware,NV15,Telecommunications,0.9,mini,telecom hardware devices infrastructure,0.5577,NV15 NV08 NV14 NV03 NV01,Telecom hardware directly relates to telecommunications infrastructure.
+crunchbase,Communications Infrastructure,NV15,Telecommunications,0.9,mini,telecom infrastructure hardware network,0.5908,NV15 NV01 NV08 NV14 NV03,Telecommunications infrastructure directly relates to NV15.
+crunchbase,Communities,NONE,,0.9,gpt-4o,sociology community lifestyle interaction,0.2624,NV07 NV05 NV06 NV13 NV12,"Topic is sociology, not a listed industry."
+crunchbase,Compliance,NV05,Government,0.9,mini,law regulation audit standards,0.3624,NV05 NV04 NV06 NV07 NV01,Regulatory compliance directly relates to government oversight.
+crunchbase,Computer,NONE,,0.9,gpt-4o,retail electronics hardware devices,0.4261,NV12 NV14 NV02 NV11 NV15,Consumer electronics retail not core to any NV field
+crunchbase,Computer Vision,NV13,Robotics,0.9,mini,robotics vision image processing,0.5816,NV13 NV09 NV08 NV02 NV11,Computer vision is essential for robotics applications.
+crunchbase,Concerts,NV10,Media and Entertainment,0.9,mini,media events performance music,0.4221,NV10 NV02 NV01 NV07 NV12,Concerts are media events in entertainment.
+crunchbase,Confectionery,NONE,,1.0,gpt-4o,food confectionery sweets snacks,0.2713,NV11 NV04 NV09 NV12 NV10,"Confectionery is a consumer food product, not a vertical."
+crunchbase,Console Games,NV10,Media and Entertainment,0.9,mini,media gaming console entertainment,0.472,NV10 NV02 NV09 NV12 NV06,Console games are part of media and entertainment.
+crunchbase,Construction,NV01,"Architecture, Engineering, Construction, and Operations",0.9,mini,construction realestate building infrastructure,0.5324,NV01 NV03 NV04 NV08 NV15,Construction directly relates to architecture and engineering.
+crunchbase,Consulting,NONE,,0.9,gpt-4o,consulting advisory strategy services,0.3255,NV04 NV12 NV05 NV01 NV10,"Consulting is a general professional service, not industry-specific."
+crunchbase,Consumer,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail consumer goods services,0.4977,NV12 NV04 NV11 NV05 NV03,Directly relates to retail consumer goods services.
+crunchbase,Consumer Applications,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail applications software consumer,0.4929,NV12 NV11 NV04 NV10 NV06,Focus on retail applications software for consumers.
+crunchbase,Consumer Electronics,NONE,,1.0,gpt-4o,retail electronics hardware devices,0.4261,NV12 NV14 NV02 NV11 NV15,Consumer electronics not specific to any listed industry
+crunchbase,Consumer Goods,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail products merchandise brands,0.5439,NV12 NV10 NV06 NV11 NV04,Directly relates to retail and consumer products.
+crunchbase,Consumer Lending,NV04,Financial Services,1.0,mini,finance lending credit mortgage,0.5327,NV04 NV10 NV09 NV12 NV01,Consumer lending clearly fits within financial services.
+crunchbase,Consumer Research,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail consumer research behavior,0.466,NV12 NV11 NV07 NV04 NV06,Focus on retail consumer behavior research.
+crunchbase,Consumer Reviews,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail reviews shopping commerce,0.5458,NV12 NV04 NV11 NV03 NV06,Consumer reviews relate to retail and e-commerce.
+crunchbase,Consumer Software,NONE,,1.0,gpt-4o,software application platform interface,0.2962,NV11 NV08 NV09 NV13 NV02,Consumer software is not specific to any listed industry.
+crunchbase,Contact Management,NONE,,0.9,gpt-4o,software contacts database organization,0.3066,NV11 NV08 NV09 NV04 NV12,"Contact management is general-purpose software, not industry-specific."
+crunchbase,Content,NV10,Media and Entertainment,1.0,mini,media entertainment content production,0.6506,NV10 NV09 NV12 NV02 NV07,Directly relates to media and entertainment content production.
+crunchbase,Content Creators,NV10,Media and Entertainment,1.0,mini,media creators content production,0.5845,NV10 NV09 NV07 NV12 NV14,Content creation directly relates to media and entertainment.
+crunchbase,Content Delivery Network,NV10,Media and Entertainment,0.9,mini,media content delivery network,0.4416,NV10 NV15 NV12 NV11 NV01,Directly related to media content delivery.
+crunchbase,Content Discovery,NV10,Media and Entertainment,0.9,mini,media publishing content discovery,0.461,NV10 NV07 NV12 NV03 NV02,Directly related to media publishing and content discovery.
+crunchbase,Content Marketing,NV10,Media and Entertainment,0.9,mini,media content marketing strategy,0.3788,NV10 NV12 NV07 NV15 NV03,Content marketing is closely related to media and advertising.
+crunchbase,Content Syndication,NV10,Media and Entertainment,0.9,mini,media publishing syndication content,0.4661,NV10 NV07 NV12 NV03 NV02,Content syndication directly relates to media publishing.
+crunchbase,Contests,NV10,Media and Entertainment,0.8,mini,media gaming tournaments competitions,0.4426,NV10 NV09 NV04 NV07 NV15,Contests in gaming relate to media and entertainment.
+crunchbase,Continuing Education,NV07,Higher Education and Research,0.9,mini,education learning training courses,0.4324,NV07 NV10 NV06 NV04 NV01,Focus on education and training aligns with NV07.
+crunchbase,Cooking,NONE,,1.0,gpt-4o,food cooking recipes nutrition,0.3448,NV11 NV06 NV07 NV03 NV10,Cooking is not covered by any NVIDIA vertical.
+crunchbase,Copywriting,NV10,Media and Entertainment,0.9,mini,media writing publishing advertising,0.5992,NV10 NV07 NV06 NV12 NV09,Copywriting is closely related to media and advertising.
+crunchbase,Corporate Training,NONE,,0.9,gpt-4o,education training learning development,0.4639,NV07 NV10 NV06 NV03 NV01,Corporate training not specific to NV07 education sector
+crunchbase,Corrections Facilities,NV05,Government,0.9,mini,government corrections facilities security,0.4303,NV05 NV08 NV11 NV03 NV06,Corrections facilities are part of government operations.
+crunchbase,Cosmetic Surgery,NV06,Healthcare and Life Sciences,0.9,mini,healthcare surgery cosmetics aesthetics,0.4909,NV06 NV09 NV10 NV04 NV03,Cosmetic surgery is a healthcare procedure.
+crunchbase,Cosmetics,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail cosmetics beauty skincare,0.4313,NV12 NV06 NV04 NV03 NV11,Cosmetics clearly fits retail and consumer packaged goods.
+crunchbase,Coupons,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail coupons discounts shopping,0.4138,NV12 NV11 NV04 NV03 NV07,Coupons relate to retail and consumer shopping.
+crunchbase,Courier Service,NONE,,0.9,gpt-4o,transportation logistics delivery courier,0.3646,NV11 NV12 NV03 NV08 NV10,"Courier service is logistics, not listed industries."
+crunchbase,Coworking,NONE,,0.9,gpt-4o,realestate workspace collaboration community,0.361,NV01 NV12 NV10 NV03 NV07,"Coworking is primarily real estate, not listed."
+crunchbase,Craft Beer,NONE,,1.0,gpt-4o,food beverage craft beer,0.3299,NV11 NV10 NV09 NV06 NV12,"Craft beer is a consumer product, not manufacturing."
+crunchbase,Creative Agency,NV10,Media and Entertainment,1.0,mini,media content publishing entertainment,0.6117,NV10 NV07 NV12 NV02 NV06,Directly related to media content and entertainment.
+crunchbase,Credit,NV04,Financial Services,1.0,mini,finance credit lending investments,0.5595,NV04 NV10 NV07 NV03 NV12,Credit clearly relates to financial services and lending.
+crunchbase,Credit Bureau,NV04,Financial Services,1.0,mini,finance credit bureau report,0.369,NV04 NV05 NV12 NV02 NV11,Credit bureaus are integral to financial services.
+crunchbase,Credit Cards,NV04,Financial Services,1.0,mini,finance credit payments lending,0.6001,NV04 NV10 NV12 NV03 NV11,Credit cards are a financial service related to payments.
+crunchbase,Cricket,NONE,,1.0,gpt-4o,sports cricket athletics competition,0.2239,NV06 NV04 NV07 NV10 NV01,"Cricket is a sport, not in any vertical."
+crunchbase,Crowdfunding,NV04,Financial Services,0.9,mini,finance fundraising investing platform,0.4031,NV04 NV07 NV02 NV12 NV10,Crowdfunding is a financial services platform for fundraising.
+crunchbase,Crowdsourcing,NONE,,0.9,gpt-4o,sociology community participation collaboration,0.3731,NV07 NV05 NV13 NV06 NV01,"Crowdsourcing is a general social concept, not industry-specific."
+crunchbase,Cryptocurrency,NV04,Financial Services,0.9,mini,finance cryptocurrency blockchain payments,0.5173,NV04 NV12 NV10 NV03 NV06,Cryptocurrency directly relates to financial services and payments.
+crunchbase,Customer Service,NONE,,0.9,gpt-4o,service support communication satisfaction,0.3378,NV11 NV15 NV10 NV12 NV05,"Customer service is general, not specific to any vertical."
+crunchbase,Cyber Security,NONE,,1.0,gpt-4o,technology privacy security information,0.4111,NV05 NV04 NV06 NV12 NV07,Generic cybersecurity not specific to any vertical.
+crunchbase,Cycling,NONE,,1.0,gpt-4o,sports cycling bicycles racing,0.2865,NV03 NV06 NV01 NV04 NV02,"Cycling is a sport, not in any listed industry."
+crunchbase,DIY,NV12,Retail and Consumer Packaged Goods,0.8,mini,retail crafts home improvement,0.4288,NV12 NV09 NV10 NV07 NV03,DIY relates to retail and consumer goods.
+crunchbase,DRM,NV10,Media and Entertainment,0.9,mini,media content publishing privacy,0.4334,NV10 NV07 NV12 NV05 NV02,Directly relates to media content publishing and protection.
+crunchbase,DSP,NV14,Semiconductor,0.9,mini,semiconductor circuit signal processing,0.5074,NV14 NV08 NV02 NV15 NV09,DSP relates to semiconductor signal processing technologies.
+crunchbase,Dairy,NONE,,1.0,gpt-4o,food dairy milk cheese,0.2984,NV06 NV10 NV09 NV08 NV03,"Dairy is food, not a listed industry."
+crunchbase,Darknet,NONE,,0.9,gpt-4o,internet anonymity security illicit,0.3173,NV05 NV04 NV10 NV12 NV15,"Darknet is about internet anonymity, not a listed industry."
+crunchbase,Data Center,NONE,,0.9,gpt-4o,hardware infrastructure servers networking,0.4581,NV15 NV01 NV10 NV08 NV03,"Data centers are general IT infrastructure, not specific to any vertical."
+crunchbase,Data Center Automation,NONE,,0.9,gpt-4o,technology automation hardware software,0.5402,NV09 NV08 NV11 NV02 NV13,Data centers don't fit listed industries.
+crunchbase,Data Collection and Labeling,NONE,,0.9,gpt-4o,data collection labeling analytics,0.356,NV12 NV04 NV06 NV10 NV11,General data collection/labeling not specific to any industry.
+crunchbase,Data Governance,NONE,,0.9,gpt-4o,data governance analytics management,0.3804,NV05 NV12 NV04 NV06 NV03,"Data governance is general-purpose tech, not specific to one vertical."
+crunchbase,Data Integration,NONE,,0.9,gpt-4o,software integration analytics information,0.3804,NV02 NV12 NV08 NV11 NV09,General data integration lacks specific industry focus.
+crunchbase,Data Management,NONE,,0.9,gpt-4o,data analytics information statistics,0.3594,NV04 NV12 NV06 NV05 NV03,General-purpose data management lacks specific industry focus.
+crunchbase,Data Mining,NONE,,0.9,gpt-4o,technology analytics mining information,0.3578,NV06 NV04 NV12 NV03 NV08,"General-purpose tech, not specific to any vertical."
+crunchbase,Data Storage,NV14,Semiconductor,0.8,mini,hardware storage memory devices,0.2805,NV14 NV12 NV03 NV09 NV11,Data storage relates to semiconductor hardware devices.
+crunchbase,Data Visualization,NONE,,0.9,gpt-4o,media visualization graphics design,0.6372,NV10 NV09 NV12 NV14 NV01,"Data visualization is general-purpose tech, not specific to any vertical."
+crunchbase,Database,NONE,,1.0,gpt-4o,software database analytics information,0.3462,NV11 NV06 NV04 NV12 NV05,"General-purpose tech, not specific to any vertical."
+crunchbase,Dating,NONE,,1.0,gpt-4o,lifestyle relationships social dating,0.2486,NV04 NV12 NV11 NV06 NV10,"Dating is a social/lifestyle topic, not a listed industry."
+crunchbase,Debit Cards,NV04,Financial Services,1.0,mini,finance payments debit cards,0.4441,NV04 NV11 NV02 NV12 NV09,Debit cards are part of financial services and payments.
+crunchbase,Debt Collections,NV04,Financial Services,0.9,mini,finance debt collections credit,0.4973,NV04 NV03 NV05 NV12 NV11,Debt collections directly relate to financial services.
+crunchbase,Decentralized Finance (DeFi),NV04,Financial Services,0.9,mini,finance blockchain cryptocurrency decentralization,0.4581,NV04 NV03 NV15 NV12 NV06,DeFi directly relates to financial services and fintech.
+crunchbase,Delivery,NONE,,0.9,gpt-4o,services logistics transportation courier,0.3591,NV11 NV12 NV03 NV10 NV08,Logistics/delivery not core to any candidate industry.
+crunchbase,Delivery Service,NONE,,0.9,gpt-4o,transportation logistics shipping courier,0.3591,NV03 NV12 NV08 NV11 NV10,Delivery logistics not core to any candidate industry
+crunchbase,Dental,NV06,Healthcare and Life Sciences,1.0,mini,healthcare dentistry oral hygiene,0.4411,NV06 NV04 NV03 NV05 NV12,Dental clearly falls under healthcare and life sciences.
+crunchbase,Desktop Apps,NONE,,0.9,gpt-4o,software application interface desktop,0.3366,NV11 NV08 NV09 NV10 NV02,"Desktop apps are general-purpose software, not industry-specific."
+crunchbase,DevOps,NONE,,1.0,gpt-4o,software operations development automation,0.4521,NV11 NV09 NV08 NV13 NV02,"DevOps is general-purpose IT, not specific to any vertical."
+crunchbase,Developer APIs,NONE,,0.9,gpt-4o,software api integration platform,0.3502,NV08 NV09 NV11 NV02 NV12,"General-purpose tech, not specific to any vertical."
+crunchbase,Developer Platform,NONE,,0.9,gpt-4o,software platform development application,0.3266,NV11 NV09 NV04 NV08 NV02,"General software development, not specific to any vertical."
+crunchbase,Developer Tools,NONE,,1.0,gpt-4o,software tools development programming,0.4183,NV09 NV08 NV10 NV13 NV14,"Developer tools are general-purpose tech, not industry-specific."
+crunchbase,Diabetes,NV06,Healthcare and Life Sciences,1.0,mini,healthcare diabetes insulin glucose,0.4322,NV06 NV04 NV08 NV03 NV11,Diabetes is a healthcare-related topic.
+crunchbase,Dietary Supplements,NV06,Healthcare and Life Sciences,0.9,mini,health nutrition vitamins minerals,0.2816,NV06 NV03 NV07 NV11 NV12,Dietary supplements relate to health and nutrition.
+crunchbase,Digital Entertainment,NV10,Media and Entertainment,1.0,mini,media entertainment streaming content,0.621,NV10 NV12 NV02 NV04 NV15,Directly relates to media and entertainment industry.
+crunchbase,Digital Marketing,NV10,Media and Entertainment,0.9,mini,media advertising branding content,0.5611,NV10 NV12 NV04 NV07 NV06,Digital marketing directly relates to media and advertising.
+crunchbase,Digital Media,NV10,Media and Entertainment,1.0,mini,media entertainment content broadcast,0.6486,NV10 NV12 NV15 NV02 NV06,Directly relates to media and entertainment content.
+crunchbase,Digital Signage,NV10,Media and Entertainment,0.9,mini,media advertising display content,0.5215,NV10 NV12 NV11 NV04 NV07,Digital signage is closely related to media advertising.
+crunchbase,Direct Marketing,NONE,,0.9,gpt-4o,marketing advertising promotion campaign,0.4464,NV10 NV12 NV09 NV11 NV06,"Direct marketing is general business, not specific to any vertical."
+crunchbase,Direct Sales,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail sales marketing commerce,0.6126,NV12 NV04 NV10 NV11 NV03,Direct sales relates to retail and consumer goods.
+crunchbase,Distillery,NONE,,0.9,gpt-4o,food beverage distillation spirits,0.3569,NV08 NV03 NV11 NV09 NV10,"Distillery is food/beverage, not industrial/manufacturing."
+crunchbase,Diving,NONE,,1.0,gpt-4o,sports diving swimming competition,0.2093,NV01 NV10 NV06 NV07 NV04,"Diving is a sport, not in shortlist."
+crunchbase,Document Management,NONE,,0.9,gpt-4o,software documents storage organization,0.323,NV11 NV08 NV03 NV09 NV12,"Document management is general IT, not industry-specific."
+crunchbase,Document Preparation,NONE,,0.9,gpt-4o,administration services documentation preparation,0.401,NV05 NV11 NV06 NV09 NV04,"Document preparation is generic, not specific to any vertical."
+crunchbase,Domain Registrar,NONE,,0.9,gpt-4o,internet services domain registrar,0.3265,NV05 NV10 NV15 NV04 NV12,Domain registration is not core to any listed industry.
+crunchbase,Drone Management,NV13,Robotics,0.9,mini,robotics drones hardware software,0.5509,NV13 NV09 NV08 NV02 NV11,Focus on robotics and autonomous drones.
+crunchbase,Drones,NONE,,0.9,gpt-4o,retail electronics hardware drones,0.4077,NV12 NV02 NV14 NV10 NV11,Drones as consumer electronics not in shortlist.
+crunchbase,E-Commerce,NV12,Retail and Consumer Packaged Goods,1.0,mini,retail commerce shopping transactions,0.5588,NV12 NV04 NV11 NV03 NV10,E-commerce directly relates to retail and consumer goods.
+crunchbase,E-Commerce Platforms,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail commerce shopping internet,0.5987,NV12 NV04 NV11 NV10 NV03,E-commerce platforms directly relate to retail and consumer goods.
+crunchbase,E-Learning,NV07,Higher Education and Research,0.9,mini,education learning software platform,0.4314,NV07 NV10 NV12 NV11 NV09,E-Learning directly relates to education and learning.
+crunchbase,E-Signature,NONE,,0.9,gpt-4o,telecom signature privacy security,0.4059,NV15 NV05 NV04 NV02 NV08,"E-signature is general tech, not specific to any vertical."
+crunchbase,EBooks,NV10,Media and Entertainment,0.9,mini,media publishing content ebooks,0.416,NV10 NV07 NV12 NV03 NV01,EBooks are part of media publishing and content creation.
+crunchbase,EdTech,NV07,Higher Education and Research,0.9,mini,education software learning platform,0.411,NV07 NV10 NV11 NV12 NV04,EdTech directly relates to education and learning platforms.
+crunchbase,Ediscovery,NONE,,0.9,gpt-4o,internet discovery evidence litigation,0.268,NV07 NV10 NV12 NV14 NV05,"Ediscovery is legal, not a listed industry."
+crunchbase,Education,NV07,Higher Education and Research,1.0,mini,education learning curriculum teaching,0.6036,NV07 NV10 NV06 NV12 NV01,Directly relates to education and teaching.
+crunchbase,Edutainment,NV10,Media and Entertainment,0.9,mini,media education entertainment learning,0.5165,NV10 NV07 NV15 NV06 NV09,Edutainment combines media and educational content.
+crunchbase,Elder Care,NV06,Healthcare and Life Sciences,0.9,mini,healthcare elderly caregiving assistance,0.373,NV06 NV05 NV04 NV12 NV07,Elder care directly relates to healthcare services for the elderly.
+crunchbase,Elderly,NV06,Healthcare and Life Sciences,0.8,mini,sociology gerontology healthcare community,0.3878,NV06 NV07 NV05 NV12 NV13,Focus on healthcare for the elderly population.
+crunchbase,Electric Vehicle,NV02,Automotive,1.0,mini,automotive electric vehicle transportation,0.5633,NV02 NV03 NV08 NV09 NV11,Electric vehicles are part of the automotive industry.
+crunchbase,Electrical Distribution,NV03,Energy,0.9,mini,energy distribution electrical infrastructure,0.5215,NV03 NV15 NV08 NV01 NV02,Directly relates to energy distribution and infrastructure.
+crunchbase,Electronic Design Automation (EDA),NV14,Semiconductor,1.0,mini,semiconductor design automation hardware,0.6665,NV14 NV09 NV02 NV08 NV15,EDA is directly related to semiconductor design.
+crunchbase,Electronic Health Record (EHR),NV06,Healthcare and Life Sciences,1.0,mini,healthcare record patient data,0.4193,NV06 NV04 NV05 NV11 NV08,EHR directly relates to patient care and healthcare data.
+crunchbase,Electronics,NV12,Retail and Consumer Packaged Goods,0.8,mini,retail electronics hardware gadgets,0.4422,NV12 NV14 NV02 NV10 NV11,Retail electronics fits under consumer packaged goods.
+crunchbase,Email,NV15,Telecommunications,0.9,mini,telecom email messaging services,0.3872,NV15 NV10 NV04 NV12 NV03,Email is a messaging service within telecommunications.
+crunchbase,Email Marketing,NONE,,0.9,gpt-4o,media email advertising campaigns,0.3964,NV10 NV12 NV11 NV04 NV08,"Email marketing is general sales/marketing, not specific to any vertical."
+crunchbase,Embedded Software,NONE,,0.9,gpt-4o,software embedded firmware programming,0.3534,NV14 NV09 NV08 NV10 NV13,"Embedded software is general-purpose tech, not specific to one vertical."
+crunchbase,Embedded Systems,NONE,,0.9,gpt-4o,hardware embedded systems engineering,0.4021,NV14 NV09 NV13 NV02 NV08,"Embedded systems span multiple fields, not one core industry."
+crunchbase,Emergency Medicine,NV06,Healthcare and Life Sciences,1.0,mini,healthcare emergency medicine trauma,0.4042,NV06 NV04 NV01 NV03 NV07,Emergency medicine is a healthcare specialty.
+crunchbase,Emerging Markets,NONE,,0.9,gpt-4o,economics finance investment growth,0.4539,NV04 NV03 NV07 NV12 NV05,Economics/finance not specific to any vertical.
+crunchbase,Employee Benefits,NV06,Healthcare and Life Sciences,0.8,mini,healthcare benefits insurance wellness,0.4438,NV06 NV04 NV05 NV12 NV03,"Employee benefits include healthcare, aligning with NV06."
+crunchbase,Employment,NONE,,0.9,gpt-4o,finance employment consulting recruitment,0.4769,NV04 NV03 NV10 NV01 NV12,Employment/recruitment is not core to any candidate industry.
+crunchbase,Energy,NV03,Energy,1.0,mini,energy renewables sustainability efficiency,0.6934,NV03 NV02 NV07 NV08 NV01,Directly relates to energy renewables and efficiency.
+crunchbase,Energy Efficiency,NV03,Energy,0.9,mini,energy efficiency sustainability conservation,0.5457,NV03 NV07 NV08 NV01 NV02,Energy efficiency directly relates to energy sector practices.
+crunchbase,Energy Management,NV03,Energy,0.9,mini,energy efficiency consumption renewables,0.624,NV03 NV02 NV08 NV10 NV12,Focus on energy efficiency and renewables aligns with Energy.
+crunchbase,Energy Storage,NV03,Energy,1.0,mini,energy storage batteries renewables,0.6382,NV03 NV02 NV08 NV04 NV01,Energy storage is a key aspect of the energy sector.
+crunchbase,Enterprise,NONE,,0.9,gpt-4o,business startup innovation entrepreneurship,0.3684,NV04 NV09 NV10 NV12 NV11,Enterprise is too broad; no specific industry focus.
+crunchbase,Enterprise Applications,NONE,,0.9,gpt-4o,software applications platforms development,0.3461,NV11 NV09 NV04 NV10 NV08,"Enterprise apps span multiple industries, not one core field."
+crunchbase,Enterprise Resource Planning (ERP),NONE,,0.9,gpt-4o,software enterprise resource planning,0.3383,NV11 NV09 NV12 NV08 NV13,"ERP is general-purpose business software, not industry-specific."
+crunchbase,Enterprise Software,NONE,,1.0,gpt-4o,software application platform development,0.3322,NV11 NV09 NV08 NV02 NV13,"Enterprise software is general-purpose tech, not a specific vertical."
+crunchbase,Environmental Consulting,NONE,,0.9,gpt-4o,environment consulting sustainability assessment,0.4115,NV03 NV01 NV08 NV07 NV02,Environmental consulting is not core to any candidate.
+crunchbase,Environmental Engineering,NONE,,0.9,gpt-4o,engineering environment sustainability pollution,0.4354,NV03 NV01 NV08 NV07 NV02,Environmental engineering not specific to listed industries.
+crunchbase,Equestrian,NONE,,1.0,gpt-4o,agriculture equestrian horses farming,0.2721,NV01 NV10 NV06 NV03 NV08,"Equestrian relates to horses, not listed industries."
+crunchbase,Ethereum,NV04,Financial Services,0.9,mini,finance cryptocurrency blockchain decentralization,0.4374,NV04 NV15 NV03 NV12 NV06,Ethereum is primarily related to finance and cryptocurrency.
+crunchbase,Event Management,NV10,Media and Entertainment,0.9,mini,media entertainment events promotion,0.5623,NV10 NV12 NV06 NV02 NV09,Event management aligns with media and entertainment.
+crunchbase,Event Promotion,NV10,Media and Entertainment,0.9,mini,media promotion events entertainment,0.4779,NV10 NV12 NV06 NV09 NV07,Event promotion aligns with media and entertainment.
+crunchbase,Events,NV10,Media and Entertainment,0.9,mini,media entertainment festivals conferences,0.5466,NV10 NV07 NV06 NV02 NV03,Events relate to media entertainment and conferences.
+crunchbase,Extermination Service,NONE,,0.9,gpt-4o,services pest control extermination,0.2924,NV05 NV08 NV11 NV09 NV01,Pest control is not covered by any NV industry.
+crunchbase,Eyewear,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail eyewear glasses sunglasses,0.4338,NV12 NV02 NV14 NV06 NV11,Eyewear is a retail consumer goods category.
+crunchbase,Facebook,NV10,Media and Entertainment,0.9,mini,media social networking platform,0.3718,NV10 NV12 NV04 NV15 NV01,Social networking is part of media and entertainment.
+crunchbase,Facial Recognition,NONE,,0.9,gpt-4o,media recognition software analytics,0.3401,NV10 NV12 NV11 NV02 NV08,"Facial recognition is general-purpose tech, not specific to any vertical."
+crunchbase,Facilities Support Services,NV05,Government,0.9,mini,government services administration support,0.6158,NV05 NV11 NV10 NV07 NV06,Directly relates to government services administration.
+crunchbase,Facility Management,NV01,"Architecture, Engineering, Construction, and Operations",0.9,mini,realestate facility management maintenance,0.3949,NV08 NV01 NV03 NV11 NV09,Facility management relates to building operations and infrastructure.
+crunchbase,Family,NONE,,1.0,gpt-4o,sociology family relationships community,0.3202,NV07 NV05 NV06 NV13 NV03,"Family is a sociology topic, not an industry."
+crunchbase,Fantasy Sports,NONE,,0.9,gpt-4o,sports gaming competition strategy,0.2663,NV10 NV04 NV13 NV11 NV02,Fantasy sports is not core to any candidate industry.
+crunchbase,Farmers Market,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail market produce vendors,0.4021,NV12 NV11 NV10 NV14 NV03,Retail market for produce aligns with NV12.
+crunchbase,Farming,NONE,,1.0,gpt-4o,agriculture farming crops livestock,0.3182,NV05 NV10 NV06 NV07 NV08,Agriculture/farming not covered by any listed industry.
+crunchbase,Fashion,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail fashion apparel design,0.5081,NV12 NV10 NV11 NV14 NV09,Fashion retail fits under consumer packaged goods.
+crunchbase,Fast-Moving Consumer Goods,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail consumer goods packaging,0.4687,NV12 NV09 NV11 NV04 NV03,Directly relates to retail and consumer packaged goods.
+crunchbase,Ferry Service,NONE,,0.9,gpt-4o,transportation ferry service maritime,0.3054,NV03 NV08 NV02 NV01 NV05,"Ferry service is transportation, not listed industry"
+crunchbase,Fertility,NV06,Healthcare and Life Sciences,0.9,mini,health fertility reproduction medicine,0.3457,NV06 NV07 NV03 NV09 NV10,Fertility is a health-related topic in medicine.
+crunchbase,Field Support,NONE,,0.9,gpt-4o,services support consulting advisory,0.3576,NV01 NV10 NV11 NV04 NV09,"General professional services, not specific to any vertical."
+crunchbase,Field-Programmable Gate Array (FPGA),NV14,Semiconductor,0.9,mini,semiconductor fpga circuit design,0.5669,NV14 NV09 NV15 NV02 NV08,FPGA relates directly to semiconductor design and manufacturing.
+crunchbase,File Sharing,NONE,,0.9,gpt-4o,software sharing files cloud,0.3148,NV10 NV15 NV04 NV12 NV07,"File sharing is general-purpose tech, not industry-specific."
+crunchbase,Film,NV10,Media and Entertainment,1.0,mini,media film cinema production,0.632,NV10 NV09 NV06 NV08 NV14,Film production clearly fits within media and entertainment.
+crunchbase,Film Distribution,NV10,Media and Entertainment,1.0,mini,media film distribution cinema,0.4863,NV10 NV06 NV09 NV11 NV08,Film distribution clearly fits within media and entertainment.
+crunchbase,Film Production,NV10,Media and Entertainment,1.0,mini,media film production cinema,0.6022,NV10 NV09 NV06 NV08 NV01,Film production clearly fits under media and entertainment.
+crunchbase,FinTech,NV04,Financial Services,1.0,mini,finance payments blockchain investing,0.5498,NV04 NV02 NV03 NV10 NV12,FinTech directly relates to financial services.
+crunchbase,Finance,NV04,Financial Services,1.0,mini,finance investment banking credit,0.5977,NV04 NV10 NV06 NV03 NV12,Directly relates to financial services and investment banking.
+crunchbase,Financial Exchanges,NV04,Financial Services,0.9,mini,finance exchanges investments lending,0.571,NV04 NV03 NV10 NV07 NV12,Directly relates to financial services and investments.
+crunchbase,Financial Services,NV04,Financial Services,1.0,mini,finance banking investment insurance,0.6873,NV04 NV06 NV05 NV10 NV03,Directly relates to finance and banking services.
+crunchbase,First Aid,NV06,Healthcare and Life Sciences,0.9,mini,healthcare emergency treatment response,0.3589,NV06 NV05 NV04 NV01 NV03,First aid is a healthcare emergency treatment.
+crunchbase,Fitness,NONE,,1.0,gpt-4o,sports exercise wellness nutrition,0.3459,NV06 NV07 NV03 NV12 NV01,Fitness is not core to any listed industry.
+crunchbase,Flash Sale,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail sale discount promotion,0.4277,NV12 NV11 NV10 NV04 NV06,Flash sales are retail promotions for consumer goods.
+crunchbase,Flash Storage,NV14,Semiconductor,0.9,mini,semiconductor storage flash memory,0.4923,NV14 NV09 NV02 NV08 NV03,Flash storage is a semiconductor technology.
+crunchbase,Fleet Management,NONE,,0.9,gpt-4o,transportation fleet logistics vehicles,0.3639,NV02 NV03 NV08 NV11 NV12,"Fleet management is logistics, not a listed vertical."
+crunchbase,Flowers,NONE,,0.9,gpt-4o,retail floristry botany horticulture,0.4071,NV12 NV06 NV04 NV07 NV11,"Flowers relate to botany, not listed industries."
+crunchbase,Food Delivery,NV11,Restaurants and Quick-Service,0.9,mini,food delivery service logistics,0.4769,NV11 NV12 NV04 NV15 NV10,Food delivery relates directly to restaurant services.
+crunchbase,Food Processing,NONE,,0.9,gpt-4o,food processing beverage nutrition,0.4114,NV11 NV06 NV09 NV08 NV03,Food processing is not core to any listed industry.
+crunchbase,Food Trucks,NV11,Restaurants and Quick-Service,0.9,mini,retail food service trucks,0.4693,NV11 NV12 NV02 NV03 NV10,Food trucks are part of the food service industry.
+crunchbase,Food and Beverage,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail beverage snack cuisine,0.4809,NV11 NV12 NV10 NV04 NV06,Food and Beverage fits under Retail and Consumer Packaged Goods.
+crunchbase,Foreign Exchange Trading,NV04,Financial Services,1.0,mini,finance trading currency market,0.4765,NV04 NV12 NV10 NV03 NV09,Directly relates to financial services and trading.
+crunchbase,Forestry,NONE,,1.0,gpt-4o,agriculture forestry silviculture ecosystem,0.3366,NV03 NV05 NV06 NV01 NV12,"Forestry is primary agriculture, not listed."
+crunchbase,Fossil Fuels,NV03,Energy,0.9,mini,energy fossil fuels resources,0.5093,NV03 NV08 NV02 NV07 NV04,Fossil fuels are a key energy resource.
+crunchbase,Foundries,NV09,Manufacturing,0.9,mini,manufacturing foundries casting metals,0.4904,NV09 NV14 NV08 NV10 NV03,Foundries are part of the manufacturing process.
+crunchbase,Franchise,NONE,,0.9,gpt-4o,business franchise entrepreneurship investment,0.362,NV04 NV11 NV10 NV12 NV09,"Franchising spans multiple industries, not one core field."
+crunchbase,Fraud Detection,NV04,Financial Services,1.0,mini,finance fraud detection payments,0.5866,NV04 NV12 NV05 NV09 NV11,Fraud detection is integral to financial services.
+crunchbase,Freelance,NONE,,0.9,gpt-4o,services consulting contracting freelance,0.4112,NV10 NV01 NV04 NV09 NV06,"Freelance spans multiple industries, not one core field."
+crunchbase,Freemium,NONE,,0.9,gpt-4o,economics business model strategy,0.3337,NV12 NV04 NV03 NV10 NV11,"Freemium is a business model, not industry-specific."
+crunchbase,Freight Service,NONE,,0.9,gpt-4o,transportation freight logistics shipping,0.4113,NV03 NV12 NV08 NV04 NV02,"Freight service is core to logistics, not listed."
+crunchbase,Fruit,NONE,,1.0,gpt-4o,food beverage nutrition agriculture,0.436,NV06 NV11 NV10 NV03 NV07,"Fruit is primarily agriculture, not listed."
+crunchbase,Fuel,NV03,Energy,0.9,mini,energy fuel renewables biodiesel,0.5467,NV03 NV02 NV08 NV06 NV10,Fuel relates directly to energy production and renewables.
+crunchbase,Fuel Cell,NV03,Energy,0.9,mini,energy fuel cell hydrogen,0.4305,NV03 NV02 NV08 NV06 NV13,Fuel cells are energy generation technologies.
+crunchbase,Funding Platform,NV04,Financial Services,0.9,mini,finance lending investments capital,0.5575,NV04 NV10 NV03 NV09 NV06,Directly relates to financial services and investments.
+crunchbase,Funerals,NONE,,0.9,gpt-4o,healthcare funeral bereavement grief,0.4031,NV06 NV04 NV05 NV12 NV07,Funerals not core to any listed industry.
+crunchbase,Furniture,NONE,,0.9,gpt-4o,retail furniture design interior,0.4489,NV12 NV11 NV02 NV10 NV01,"Furniture design is consumer goods, not NV12 retail."
+crunchbase,GPS,NONE,,0.9,gpt-4o,hardware navigation mapping geolocation,0.2842,NV02 NV11 NV12 NV08 NV01,"GPS spans multiple fields, none dominate"
+crunchbase,GPU,NV14,Semiconductor,0.9,mini,semiconductor gpu hardware graphics,0.4746,NV14 NV10 NV02 NV09 NV15,GPU is a semiconductor hardware component.
+crunchbase,Gambling,NONE,,0.9,gpt-4o,media gaming betting wagering,0.4885,NV10 NV04 NV06 NV12 NV09,Gambling is not core to any listed industry.
+crunchbase,Gamification,NV10,Media and Entertainment,0.8,mini,media gaming play engagement,0.4809,NV10 NV12 NV02 NV04 NV09,Gamification relates to engagement in media and entertainment.
+crunchbase,Gaming,NV10,Media and Entertainment,0.9,mini,media games entertainment interactive,0.4635,NV10 NV02 NV12 NV09 NV11,Gaming is a form of media and entertainment.
+crunchbase,Generation Y,NONE,,0.9,gpt-4o,sociology demographics culture behavior,0.2919,NV07 NV05 NV06 NV12 NV13,Sociology/demographics not covered by any NV industry
+crunchbase,Generation Z,NONE,,0.9,gpt-4o,sociology youth culture demographics,0.2075,NV05 NV07 NV06 NV15 NV12,"Topic is sociology, not a listed industry."
+crunchbase,Generative AI,NV10,Media and Entertainment,0.9,mini,media creativity content generation,0.5204,NV10 NV12 NV07 NV09 NV03,Generative AI is closely related to media content creation.
+crunchbase,Genetics,NV06,Healthcare and Life Sciences,0.9,mini,healthcare genetics biotechnology research,0.736,NV06 NV07 NV03 NV04 NV09,Genetics is a key area in healthcare and biotechnology.
+crunchbase,Geospatial,NONE,,0.9,gpt-4o,geography mapping navigation analytics,0.4357,NV12 NV10 NV04 NV01 NV02,Geospatial is not core to any listed industry.
+crunchbase,Geothermal Energy,NV03,Energy,0.9,mini,energy geothermal sustainability renewable,0.5542,NV03 NV02 NV01 NV07 NV08,Geothermal energy is a renewable energy source.
+crunchbase,Gift,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail gifts shopping commerce,0.5398,NV12 NV04 NV11 NV06 NV10,Retail gifts align with e-commerce and consumer goods.
+crunchbase,Gift Card,NV04,Financial Services,0.8,mini,finance gift card commerce,0.3999,NV04 NV12 NV11 NV05 NV03,Gift cards relate to financial transactions and payments.
+crunchbase,Gift Exchange,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail gifts exchange commerce,0.4874,NV12 NV04 NV11 NV10 NV06,Gift exchange relates to retail and consumer goods.
+crunchbase,Gift Registry,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail registry gifts shopping,0.4487,NV12 NV11 NV05 NV04 NV06,Gift registry relates to retail and consumer shopping.
+crunchbase,Golf,NONE,,1.0,gpt-4o,sports golf tournament equipment,0.2124,NV09 NV07 NV14 NV01 NV15,"Golf is a sport, not a listed industry."
+crunchbase,Google,NV10,Media and Entertainment,0.9,mini,media platforms internet search,0.3851,NV10 NV12 NV03 NV07 NV04,Google is primarily a media platform for content.
+crunchbase,Google Glass,NONE,,0.9,gpt-4o,consumer electronics hardware mobile,0.3834,NV14 NV02 NV15 NV12 NV10,Consumer electronics not covered by any NV industry.
+crunchbase,GovTech,NV05,Government,0.9,mini,government technology innovation services,0.5074,NV05 NV09 NV03 NV02 NV06,Focus on government technology and innovation services.
+crunchbase,Government,NV05,Government,1.0,mini,government military policy administration,0.7027,NV05 NV07 NV03 NV08 NV09,Directly relates to government and military administration.
+crunchbase,Graphic Design,NV10,Media and Entertainment,0.9,mini,media design graphics illustration,0.5805,NV10 NV14 NV12 NV09 NV01,Graphic design aligns with media and content creation.
+crunchbase,Green Building,NV01,"Architecture, Engineering, Construction, and Operations",0.9,mini,construction sustainability architecture design,0.5107,NV01 NV03 NV09 NV07 NV10,Focus on sustainable construction and architecture.
+crunchbase,Green Consumer Goods,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail sustainability eco-friendly products,0.4577,NV12 NV03 NV11 NV06 NV04,Focus on retail sustainability and eco-friendly products.
+crunchbase,GreenTech,NV03,Energy,0.9,mini,energy sustainability renewables efficiency,0.6563,NV03 NV02 NV07 NV08 NV01,Focus on energy sustainability and renewables aligns with Energy.
+crunchbase,Grocery,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail grocery beverage food,0.4725,NV12 NV11 NV10 NV03 NV04,Grocery retail fits under consumer packaged goods.
+crunchbase,Group Buying,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail commerce shopping bargaining,0.5474,NV12 NV04 NV11 NV10 NV03,Group buying relates to retail and consumer shopping.
+crunchbase,Guides,NV10,Media and Entertainment,0.9,mini,media entertainment guides content,0.4926,NV10 NV07 NV12 NV02 NV15,Guides relate to content creation in media.
+crunchbase,Handmade,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail crafts artisanal products,0.4146,NV12 NV09 NV10 NV06 NV04,Handmade products fit retail and consumer goods.
+crunchbase,Hardware,NV14,Semiconductor,0.9,mini,semiconductor circuit component device,0.5341,NV14 NV09 NV08 NV02 NV15,Focus on semiconductor components aligns with NV14.
+crunchbase,Health Care,NV06,Healthcare and Life Sciences,1.0,mini,healthcare medicine treatment patients,0.4957,NV06 NV04 NV05 NV03 NV07,Directly relates to healthcare and patient treatment.
+crunchbase,Health Diagnostics,NV06,Healthcare and Life Sciences,1.0,mini,healthcare diagnostics testing screening,0.6236,NV06 NV04 NV08 NV09 NV02,Directly related to healthcare diagnostics and testing.
+crunchbase,Health Insurance,NV04,Financial Services,0.9,mini,finance insurance health claims,0.5628,NV04 NV06 NV05 NV03 NV09,Health insurance is a financial service.
+crunchbase,Hedge Funds,NV04,Financial Services,1.0,mini,finance hedge funds investments,0.4257,NV04 NV03 NV02 NV10 NV06,Hedge funds are part of financial services.
+crunchbase,Herbs and Spices,NV12,Retail and Consumer Packaged Goods,0.8,mini,food herbs spices culinary,0.2876,NV06 NV11 NV12 NV04 NV03,Herbs and spices relate to consumer packaged goods.
+crunchbase,Higher Education,NV07,Higher Education and Research,1.0,mini,education university learning curriculum,0.5483,NV07 NV10 NV03 NV06 NV01,Directly relates to universities and academic research.
+crunchbase,Hockey,NONE,,1.0,gpt-4o,sports hockey ice team,0.1934,NV03 NV10 NV06 NV01 NV12,"Hockey is a sport, not an industry vertical."
+crunchbase,Home Appliances,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail appliances electronics kitchen,0.4257,NV12 NV11 NV03 NV02 NV10,Home appliances fit under retail and consumer goods.
+crunchbase,Home Decor,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail furniture accessories design,0.4443,NV12 NV11 NV02 NV10 NV09,Home decor relates to retail and consumer goods.
+crunchbase,Home Health Care,NV06,Healthcare and Life Sciences,1.0,mini,healthcare nursing therapy rehabilitation,0.5137,NV06 NV03 NV07 NV10 NV01,Directly related to healthcare services and patient care.
+crunchbase,Home Improvement,NV01,"Architecture, Engineering, Construction, and Operations",0.9,mini,construction renovation interior design,0.4629,NV01 NV10 NV03 NV08 NV09,Home improvement relates to construction and renovation.
+crunchbase,Home Renovation,NV01,"Architecture, Engineering, Construction, and Operations",0.9,mini,construction renovation interior design,0.4629,NV01 NV10 NV03 NV08 NV09,Home renovation relates to construction and design processes.
+crunchbase,Home Services,NONE,,0.9,gpt-4o,realestate housing renovation maintenance,0.3624,NV01 NV03 NV08 NV10 NV04,Home services not core to any candidate industry
+crunchbase,Home and Garden,NONE,,0.9,gpt-4o,realestate landscaping interior furniture,0.3996,NV01 NV12 NV10 NV04 NV03,Home and garden not core to any candidate
+crunchbase,Homeland Security,NV05,Government,1.0,mini,government security defense intelligence,0.5986,NV05 NV04 NV06 NV08 NV02,Directly relates to government security and defense.
+crunchbase,Homeless Shelter,NV05,Government,0.8,mini,social impact welfare community,0.2724,NV05 NV04 NV06 NV07 NV13,Homeless shelters relate to public welfare services.
+crunchbase,Horticulture,NONE,,1.0,gpt-4o,agriculture horticulture botany cultivation,0.3208,NV06 NV07 NV08 NV03 NV09,"Horticulture is agriculture, not listed vertical."
+crunchbase,Hospital,NV06,Healthcare and Life Sciences,1.0,mini,healthcare hospital medicine patient,0.4861,NV06 NV04 NV07 NV11 NV03,Directly related to healthcare and patient care.
+crunchbase,Hospitality,NONE,,1.0,gpt-4o,retail hospitality tourism service,0.447,NV11 NV12 NV06 NV04 NV10,Hospitality is not covered by any listed industry.
+crunchbase,Hotel,NONE,,1.0,gpt-4o,retail hospitality accommodation tourism,0.4127,NV12 NV11 NV06 NV04 NV10,Tourism/hospitality not covered by any NV industry.
+crunchbase,Housekeeping Service,NONE,,1.0,gpt-4o,services cleaning maintenance hospitality,0.4423,NV11 NV08 NV10 NV09 NV06,Housekeeping is not core to any listed industry.
+crunchbase,Human Computer Interaction,NONE,,0.9,gpt-4o,design interaction usability interface,0.3446,NV10 NV12 NV09 NV11 NV02,"HCI is general tech, not specific to any vertical."
+crunchbase,Human Resources,NV05,Government,0.8,mini,government employment recruitment training,0.4622,NV05 NV07 NV03 NV11 NV10,Human resources relates to government employment and public sector.
+crunchbase,Humanitarian,NONE,,0.9,gpt-4o,sociology charity activism community,0.3817,NV07 NV05 NV06 NV10 NV13,"Humanitarian work is social impact, not listed industries."
+crunchbase,Hunting,NONE,,1.0,gpt-4o,sports hunting wildlife outdoors,0.333,NV10 NV06 NV07 NV03 NV12,"Hunting is a sport, not a listed industry."
+crunchbase,Hydroelectric,NV03,Energy,1.0,mini,energy hydropower renewable sustainability,0.5699,NV03 NV02 NV08 NV01 NV07,Hydroelectric is a renewable energy source.
+crunchbase,Hydroponics,NONE,,1.0,gpt-4o,agriculture hydroponics farming cultivation,0.2949,NV08 NV09 NV03 NV11 NV07,"Hydroponics is agriculture, not listed industries."
+crunchbase,ISP,NV15,Telecommunications,0.9,mini,telecom internet services broadband,0.4432,NV15 NV10 NV05 NV04 NV03,ISP directly relates to telecommunications services.
+crunchbase,IT Infrastructure,NONE,,0.9,gpt-4o,technology infrastructure networking hardware,0.4847,NV15 NV01 NV08 NV03 NV14,General IT infrastructure not specific to any vertical.
+crunchbase,IT Management,NONE,,0.9,gpt-4o,technology information computing software,0.3456,NV09 NV06 NV10 NV15 NV14,"IT Management is general tech, not a specific vertical."
+crunchbase,IaaS,NONE,,0.9,gpt-4o,software cloud infrastructure services,0.3581,NV15 NV01 NV10 NV04 NV12,"IaaS is general tech, not specific to any vertical."
+crunchbase,Identity Management,NONE,,0.9,gpt-4o,technology identity management privacy,0.3146,NV05 NV04 NV15 NV12 NV02,"Identity management is general tech, not specific to a vertical."
+crunchbase,Image Recognition,NONE,,0.9,gpt-4o,software vision learning algorithms,0.375,NV13 NV02 NV09 NV08 NV11,"General-purpose tech, not specific to any vertical."
+crunchbase,Impact Investing,NV04,Financial Services,0.9,mini,finance investing impact capital,0.4182,NV04 NV03 NV02 NV06 NV12,Directly relates to finance and investment strategies.
+crunchbase,In-Flight Entertainment,NV10,Media and Entertainment,0.9,mini,media entertainment aviation content,0.5391,NV10 NV02 NV01 NV03 NV08,In-flight entertainment is part of media and entertainment.
+crunchbase,Incubators,NV04,Financial Services,0.9,mini,finance investments lending startups,0.5765,NV04 NV10 NV03 NV12 NV06,Incubators relate to financial services for startups.
+crunchbase,Independent Music,NV10,Media and Entertainment,0.9,mini,media music audio entertainment,0.5221,NV10 NV02 NV06 NV09 NV07,Directly relates to media and entertainment industry.
+crunchbase,Indoor Positioning,NONE,,0.9,gpt-4o,telecom navigation mapping location,0.4096,NV15 NV02 NV01 NV11 NV03,Indoor positioning not core to any listed industry
+crunchbase,Industrial,NV09,Manufacturing,1.0,mini,manufacturing production assembly fabrication,0.7191,NV09 NV14 NV08 NV10 NV02,Directly relates to manufacturing processes and assembly.
+crunchbase,Industrial Automation,NV09,Manufacturing,0.9,mini,manufacturing automation robotics engineering,0.7326,NV09 NV08 NV13 NV02 NV11,Core subject is manufacturing automation.
+crunchbase,Industrial Design,NV09,Manufacturing,0.9,mini,manufacturing product ergonomics aesthetics,0.5276,NV09 NV02 NV12 NV08 NV13,Focus on product design in manufacturing context.
+crunchbase,Industrial Engineering,NV09,Manufacturing,0.9,mini,manufacturing engineering optimization process,0.5906,NV09 NV03 NV08 NV14 NV01,Focus on manufacturing engineering optimization processes.
+crunchbase,Industrial Manufacturing,NV09,Manufacturing,1.0,mini,manufacturing production assembly fabrication,0.7191,NV09 NV14 NV08 NV10 NV02,Directly relates to manufacturing processes and assembly.
+crunchbase,Information Services,NONE,,0.9,gpt-4o,media content communication information,0.5125,NV10 NV07 NV15 NV12 NV06,Information services too broad; not specific to any vertical.
+crunchbase,Information Technology,NONE,,0.9,gpt-4o,media software internet computing,0.5521,NV10 NV12 NV09 NV06 NV11,General IT not specific to any vertical
+crunchbase,Information and Communications Technology (ICT),NV15,Telecommunications,0.9,mini,telecom internet software hardware,0.5062,NV15 NV10 NV11 NV03 NV08,Focus on telecom and internet technologies.
+crunchbase,Infrastructure,NV01,"Architecture, Engineering, Construction, and Operations",0.9,mini,construction infrastructure engineering transportation,0.5902,NV01 NV03 NV15 NV08 NV02,Infrastructure relates to construction and engineering projects.
+crunchbase,Innovation Management,NONE,,0.9,gpt-4o,management consulting strategy entrepreneurship,0.3618,NV03 NV12 NV04 NV01 NV09,"Innovation management is general business, not industry-specific."
+crunchbase,InsurTech,NV04,Financial Services,1.0,mini,finance insurance technology startup,0.6642,NV04 NV02 NV06 NV09 NV03,InsurTech is a subset of financial services.
+crunchbase,Insurance,NV04,Financial Services,1.0,mini,finance insurance risk claims,0.6193,NV04 NV06 NV03 NV05 NV01,Insurance is a core part of financial services.
+crunchbase,Intellectual Property,NONE,,1.0,gpt-4o,law patent trademark copyright,0.315,NV07 NV05 NV06 NV10 NV14,"Intellectual property is a legal field, not industry-specific."
+crunchbase,Intelligent Systems,NV13,Robotics,0.9,mini,robotics automation algorithms cognition,0.6458,NV13 NV09 NV08 NV02 NV11,Focus on robotics and automation aligns with NV13.
+crunchbase,Interior Design,NONE,,0.9,gpt-4o,construction interior design architecture,0.5069,NV01 NV09 NV10 NV08 NV02,Interior design is not core to any listed industry.
+crunchbase,Internet,NV10,Media and Entertainment,0.8,gpt-4o,media services web platforms,0.5436,NV10 NV12 NV15 NV04 NV11,Internet services align with media platforms
+crunchbase,Internet Radio,NV10,Media and Entertainment,0.9,mini,media audio streaming broadcast,0.611,NV10 NV02 NV15 NV11 NV08,Internet radio is a form of media streaming.
+crunchbase,Internet of Things,NONE,,0.9,gpt-4o,media internet services connectivity,0.4287,NV10 NV15 NV05 NV12 NV02,"IoT is general-purpose tech, not specific to one vertical."
+crunchbase,Intrusion Detection,NV15,Telecommunications,0.9,mini,telecom intrusion detection security,0.4144,NV15 NV05 NV08 NV04 NV11,Intrusion detection relates to telecom network security.
+crunchbase,Janitorial Service,NONE,,0.9,gpt-4o,realestate cleaning maintenance services,0.341,NV08 NV01 NV03 NV05 NV11,Janitorial service is not core to any listed industry.
+crunchbase,Jewelry,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail jewelry accessories fashion,0.4381,NV12 NV04 NV06 NV10 NV02,Jewelry is a retail consumer goods category.
+crunchbase,Journalism,NV10,Media and Entertainment,0.9,mini,media journalism reporting broadcasting,0.5453,NV10 NV07 NV06 NV09 NV04,Journalism is a key aspect of media and entertainment.
+crunchbase,Knowledge Management,NONE,,0.9,gpt-4o,administration services organization information,0.3914,NV05 NV06 NV04 NV11 NV01,"Knowledge management is general-purpose, not specific to any vertical."
+crunchbase,LGBT,NONE,,1.0,gpt-4o,sociology identity culture activism,0.3332,NV07 NV06 NV05 NV13 NV10,"LGBT is a social/cultural topic, not industry-specific."
+crunchbase,Landscaping,NONE,,0.9,gpt-4o,construction landscape design horticulture,0.4489,NV01 NV10 NV03 NV07 NV06,Landscaping is not core to any candidate industry.
+crunchbase,Language Learning,NV07,Higher Education and Research,0.9,mini,education linguistics acquisition communication,0.451,NV07 NV10 NV03 NV01 NV15,Language learning is part of education and research.
+crunchbase,Laser,NONE,,0.9,gpt-4o,hardware optics engineering photonics,0.4456,NV14 NV09 NV06 NV03 NV15,Laser topic lacks clear industry-specific context.
+crunchbase,Last Mile Transportation,NONE,,0.9,gpt-4o,transportation logistics delivery mobility,0.4217,NV03 NV02 NV12 NV11 NV15,Last mile logistics not core to any candidate
+crunchbase,Laundry and Dry-cleaning,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail laundry drycleaning apparel,0.394,NV12 NV11 NV06 NV03 NV14,Retail laundry services fit under consumer goods.
+crunchbase,Law Enforcement,NV05,Government,0.9,mini,government law enforcement justice,0.5575,NV05 NV06 NV04 NV07 NV10,Directly relates to public sector law enforcement activities.
+crunchbase,Lead Generation,NONE,,1.0,gpt-4o,marketing leads sales prospecting,0.3566,NV12 NV04 NV10 NV09 NV06,"Lead generation is core to sales/marketing, not listed industries."
+crunchbase,Lead Management,NONE,,0.9,gpt-4o,sales leads marketing conversion,0.3231,NV12 NV10 NV03 NV04 NV09,"Lead management is core to sales/marketing, not listed industries."
+crunchbase,Leasing,NV04,Financial Services,0.9,mini,finance leasing credit assets,0.372,NV04 NV03 NV10 NV01 NV15,Leasing is a financial service related to credit and assets.
+crunchbase,Legal,NONE,,1.0,gpt-4o,law litigation contract advocacy,0.2862,NV07 NV10 NV05 NV01 NV06,Legal topics don't fit any NVIDIA vertical.
+crunchbase,Legal Tech,NONE,,0.9,gpt-4o,law technology services innovation,0.3387,NV04 NV05 NV06 NV07 NV14,Legal tech is not covered by any candidate industry.
+crunchbase,Leisure,NV10,Media and Entertainment,0.9,mini,media entertainment lifestyle hobbies,0.5007,NV10 NV06 NV02 NV04 NV12,Leisure relates closely to media and entertainment.
+crunchbase,Lending,NV04,Financial Services,1.0,mini,finance lending credit mortgage,0.5327,NV04 NV10 NV09 NV12 NV01,Lending is a core aspect of financial services.
+crunchbase,Life Insurance,NV04,Financial Services,1.0,mini,finance insurance risk policy,0.5696,NV04 NV05 NV03 NV06 NV12,Life insurance clearly fits within financial services.
+crunchbase,Life Science,NV06,Healthcare and Life Sciences,0.9,mini,healthcare biotechnology genetics research,0.7579,NV06 NV07 NV04 NV09 NV03,Focus on healthcare biotechnology and genetics research.
+crunchbase,Lifestyle,NONE,,0.9,gpt-4o,lifestyle community wellness leisure,0.3414,NV06 NV12 NV07 NV10 NV02,Lifestyle lacks clear industry alignment.
+crunchbase,Lighting,NONE,,0.9,gpt-4o,manufacturing lighting hardware electronics,0.5132,NV09 NV14 NV10 NV08 NV02,Lighting hardware not core to any listed industry.
+crunchbase,Limousine Service,NONE,,0.9,gpt-4o,transportation limousine service chauffeur,0.2911,NV02 NV11 NV10 NV03 NV01,Limousine service is not core to any listed industry.
+crunchbase,Lingerie,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail lingerie apparel fashion,0.4968,NV12 NV04 NV11 NV10 NV09,Lingerie is retail apparel in consumer goods.
+crunchbase,Linux,NONE,,1.0,gpt-4o,software operating kernel open-source,0.2738,NV11 NV14 NV15 NV13 NV10,"Linux is general-purpose software, not specific to any vertical."
+crunchbase,Livestock,NONE,,1.0,gpt-4o,agriculture livestock farming husbandry,0.2881,NV10 NV06 NV08 NV11 NV09,"Livestock is agriculture, not listed industry."
+crunchbase,Local,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail commerce advertising promotion,0.6052,NV12 NV10 NV11 NV04 NV06,Retail commerce aligns with NV12: Retail and Consumer Packaged Goods.
+crunchbase,Local Advertising,NV10,Media and Entertainment,0.9,mini,media advertising marketing promotion,0.5232,NV10 NV12 NV09 NV06 NV04,Local advertising fits within media and marketing.
+crunchbase,Local Business,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail commerce advertising branding,0.6251,NV12 NV10 NV04 NV11 NV06,Retail commerce aligns with NV12's focus on retail.
+crunchbase,Local Shopping,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail shopping commerce local,0.553,NV12 NV11 NV04 NV10 NV03,Local shopping directly relates to retail commerce.
+crunchbase,Location Based Services,NONE,,0.9,gpt-4o,media navigation mapping analytics,0.4292,NV10 NV12 NV02 NV11 NV01,Location services don't fit listed industries
+crunchbase,Logistics,NONE,,0.9,gpt-4o,transportation shipping freight supply,0.3585,NV03 NV12 NV08 NV09 NV11,Logistics doesn't fit any candidate industry directly.
+crunchbase,Loyalty Programs,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail loyalty customers rewards,0.4225,NV12 NV11 NV04 NV03 NV06,Loyalty programs are integral to retail and consumer engagement.
+crunchbase,MMO Games,NV10,Media and Entertainment,0.9,mini,media gaming multiplayer online,0.4066,NV10 NV12 NV11 NV13 NV09,MMO games are part of media and entertainment.
+crunchbase,MOOC,NV07,Higher Education and Research,0.9,mini,education online course learning,0.3786,NV07 NV10 NV12 NV06 NV11,MOOCs are part of online education and learning.
+crunchbase,Machine Learning,NONE,,1.0,gpt-4o,software algorithms models training,0.3632,NV04 NV13 NV09 NV11 NV12,"General-purpose ML/AI methods, not specific to any vertical."
+crunchbase,Machinery Manufacturing,NV09,Manufacturing,1.0,mini,manufacturing machinery production engineering,0.6787,NV09 NV08 NV10 NV01 NV14,Directly relates to manufacturing machinery production.
+crunchbase,Made to Order,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail commerce shopping customization,0.6215,NV12 NV11 NV04 NV10 NV09,Customization in retail aligns with NV12's focus.
+crunchbase,Management Consulting,NONE,,1.0,gpt-4o,consulting strategy advisory business,0.3042,NV12 NV04 NV01 NV03 NV10,Management consulting is not specific to any listed industry.
+crunchbase,Management Information Systems,NONE,,0.9,gpt-4o,technology information systems management,0.3321,NV11 NV06 NV08 NV09 NV03,"MIS is general IT, not specific to any vertical"
+crunchbase,Manufacturing,NV09,Manufacturing,1.0,mini,manufacturing production assembly fabrication,0.7191,NV09 NV14 NV08 NV10 NV02,Directly relates to manufacturing processes and assembly.
+crunchbase,Mapping Services,NV15,Telecommunications,0.8,mini,telecom navigation mapping geolocation,0.4279,NV15 NV02 NV11 NV04 NV12,Telecom mapping services relate to geolocation and navigation.
+crunchbase,Marine Technology,NONE,,0.9,gpt-4o,science engineering oceanography navigation,0.3831,NV07 NV03 NV01 NV08 NV02,Marine technology not covered by listed industries.
+crunchbase,Marine Transportation,NONE,,0.9,gpt-4o,transportation marine shipping logistics,0.3812,NV03 NV08 NV12 NV01 NV09,Marine transportation not covered by any candidate industry.
+crunchbase,Market Research,NONE,,0.9,gpt-4o,media research analytics design,0.4355,NV10 NV07 NV12 NV06 NV09,Market research is not specific to any listed industry.
+crunchbase,Marketing,NV10,Media and Entertainment,0.9,mini,media advertising branding promotion,0.55,NV10 NV12 NV06 NV09 NV04,Marketing directly relates to media and advertising.
+crunchbase,Marketing Automation,NONE,,0.9,gpt-4o,media advertising software analytics,0.4844,NV10 NV12 NV11 NV09 NV04,"Marketing automation is general-purpose tech, not specific to any vertical."
+crunchbase,Marketplace,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail commerce shopping marketplace,0.6007,NV12 NV04 NV11 NV10 NV03,Marketplace directly relates to retail and e-commerce.
+crunchbase,Meat and Poultry,NONE,,1.0,gpt-4o,food meat poultry beverage,0.3849,NV11 NV10 NV08 NV09 NV06,Food production not covered by any NV industry.
+crunchbase,Mechanical Design,NV09,Manufacturing,0.9,mini,manufacturing mechanics engineering design,0.6207,NV09 NV08 NV02 NV01 NV14,Mechanical design directly relates to manufacturing processes.
+crunchbase,Mechanical Engineering,NONE,,0.9,gpt-4o,engineering mechanics thermodynamics dynamics,0.4283,NV03 NV02 NV01 NV08 NV13,"Mechanical engineering is a broad field, not specific to one industry."
+crunchbase,Media and Entertainment,NV10,Media and Entertainment,1.0,mini,media entertainment broadcasting film,0.6683,NV10 NV06 NV04 NV09 NV07,Directly relates to media and entertainment industry.
+crunchbase,Medical,NV06,Healthcare and Life Sciences,1.0,mini,healthcare medicine treatment patients,0.4957,NV06 NV04 NV05 NV03 NV07,Directly relates to healthcare and medical treatment.
+crunchbase,Medical Device,NV06,Healthcare and Life Sciences,1.0,mini,medicine device surgery diagnostics,0.5323,NV06 NV09 NV08 NV02 NV03,Medical devices clearly belong to healthcare.
+crunchbase,Meeting Software,NV15,Telecommunications,0.9,mini,telecom messaging software communication,0.4031,NV15 NV10 NV11 NV08 NV04,Telecom messaging software fits telecommunications industry.
+crunchbase,Men's,NONE,,0.9,gpt-4o,lifestyle community fashion wellness,0.3444,NV12 NV06 NV10 NV04 NV02,"Focus on lifestyle/fashion, not a listed industry."
+crunchbase,Mental Health,NV06,Healthcare and Life Sciences,1.0,mini,healthcare psychology therapy wellness,0.4969,NV06 NV04 NV03 NV07 NV12,Mental health is a healthcare service.
+crunchbase,Messaging,NV15,Telecommunications,0.9,mini,telecom messaging communication networking,0.5076,NV15 NV10 NV04 NV08 NV03,Messaging relates directly to telecommunications communication.
+crunchbase,Metaverse,NV10,Media and Entertainment,0.9,mini,media virtual reality gaming,0.4534,NV10 NV13 NV09 NV02 NV12,"Metaverse relates to media, virtual reality, and gaming."
+crunchbase,Micro Lending,NV04,Financial Services,0.9,mini,finance lending microfinance credit,0.5557,NV04 NV06 NV07 NV15 NV09,Micro lending is a financial service.
+crunchbase,Military,NV05,Government,0.9,mini,government military defense strategy,0.4693,NV05 NV15 NV09 NV02 NV03,Military relates directly to government and defense.
+crunchbase,Millennials,NONE,,0.9,gpt-4o,sociology demographics culture behavior,0.2919,NV07 NV05 NV06 NV12 NV13,Sociology/demographics not covered by any NV industry.
+crunchbase,Mineral,NONE,,0.9,gpt-4o,energy mineral resources geology,0.4471,NV03 NV07 NV01 NV08 NV15,Geology/mineral resources not covered by listed industries
+crunchbase,Mining,NONE,,0.9,gpt-4o,energy mining resources geology,0.5265,NV03 NV01 NV08 NV07 NV02,Mining is not covered by listed industries.
+crunchbase,Mining Technology,NONE,,0.9,gpt-4o,energy mining resources geology,0.5265,NV03 NV01 NV08 NV07 NV02,Mining not covered by listed industries.
+crunchbase,Mobile,NV15,Telecommunications,0.9,mini,telecom smartphone application device,0.4326,NV15 NV11 NV04 NV02 NV08,Mobile relates directly to telecommunications and devices.
+crunchbase,Mobile Advertising,NV10,Media and Entertainment,0.9,mini,media advertising mobile marketing,0.4513,NV10 NV12 NV04 NV11 NV15,Mobile advertising is part of media and entertainment.
+crunchbase,Mobile Apps,NONE,,0.9,gpt-4o,software mobile applications development,0.3466,NV11 NV09 NV10 NV04 NV08,"Mobile apps span multiple industries, not one core field."
+crunchbase,Mobile Devices,NONE,,0.9,gpt-4o,retail electronics hardware mobile,0.4446,NV12 NV14 NV02 NV11 NV15,"Consumer electronics, not specific to any vertical."
+crunchbase,Mobile Payments,NV04,Financial Services,1.0,mini,finance payments mobile software,0.5014,NV04 NV11 NV02 NV09 NV10,Mobile payments are a key part of financial services.
+crunchbase,Mortgage,NV04,Financial Services,0.9,mini,finance mortgage property investment,0.4326,NV04 NV01 NV10 NV12 NV09,Mortgage clearly relates to financial services and investment.
+crunchbase,Motion Capture,NV10,Media and Entertainment,1.0,mini,media video animation production,0.7515,NV10 NV09 NV08 NV01 NV11,Motion capture is integral to media and animation production.
+crunchbase,Motorsports,NV02,Automotive,0.8,mini,sports racing competition vehicles,0.3763,NV02 NV09 NV03 NV11 NV01,Motorsports relates to automotive vehicles and technology.
+crunchbase,Multi-level Marketing,NV12,Retail and Consumer Packaged Goods,0.8,mini,retail sales networking commission,0.4209,NV12 NV11 NV04 NV10 NV15,Involves retail sales and consumer networking.
+crunchbase,Museums and Historical Sites,NONE,,1.0,gpt-4o,travel museums history tourism,0.287,NV07 NV01 NV06 NV05 NV10,"Topic is about tourism, not listed industries."
+crunchbase,Music,NV10,Media and Entertainment,0.9,mini,media music audio entertainment,0.5221,NV10 NV02 NV06 NV09 NV07,Music is part of media and entertainment.
+crunchbase,Music Education,NV07,Higher Education and Research,0.9,mini,education music pedagogy performance,0.4622,NV07 NV10 NV06 NV13 NV01,Focus on education and pedagogy in music.
+crunchbase,Music Label,NV10,Media and Entertainment,0.9,mini,media music label audio,0.4543,NV10 NV14 NV02 NV06 NV12,Music labels are part of media and entertainment.
+crunchbase,Music Streaming,NV10,Media and Entertainment,1.0,mini,media music streaming audio,0.523,NV10 NV02 NV04 NV12 NV06,Directly relates to media and streaming services.
+crunchbase,Music Venues,NV10,Media and Entertainment,0.9,mini,media music venues performance,0.4251,NV10 NV07 NV02 NV06 NV12,Music venues relate to media and entertainment industry.
+crunchbase,Musical Instruments,NONE,,0.9,gpt-4o,media music audio instruments,0.4577,NV10 NV02 NV09 NV06 NV07,"Musical instruments are consumer goods, not NV10 core."
+crunchbase,NFC,NONE,,0.9,gpt-4o,hardware nfc communication devices,0.2555,NV15 NV14 NV02 NV04 NV11,"NFC is general tech, not specific to any vertical."
+crunchbase,Nanotechnology,NONE,,0.9,gpt-4o,science engineering nanomaterials fabrication,0.4848,NV14 NV09 NV07 NV06 NV03,"Nanotechnology spans multiple fields, no single core industry."
+crunchbase,National Security,NV05,Government,1.0,mini,government defense intelligence strategy,0.4214,NV05 NV15 NV02 NV08 NV06,Directly relates to government defense and national security.
+crunchbase,Native Advertising,NV10,Media and Entertainment,0.9,mini,media advertising content marketing,0.5221,NV10 NV12 NV07 NV04 NV06,Directly related to advertising and content marketing.
+crunchbase,Natural Language Processing,NONE,,1.0,gpt-4o,software linguistics computing language,0.2568,NV07 NV13 NV09 NV11 NV04,"NLP is general tech, not specific to any vertical."
+crunchbase,Natural Resources,NONE,,0.9,gpt-4o,ecology sustainability conservation environment,0.386,NV03 NV07 NV06 NV01 NV12,Ecology/conservation not covered by listed industries.
+crunchbase,Navigation,NONE,,0.9,gpt-4o,media mapping navigation geography,0.382,NV10 NV01 NV12 NV07 NV02,Navigation lacks clear industry alignment
+crunchbase,Network Hardware,NV15,Telecommunications,0.9,mini,telecom networking hardware infrastructure,0.5795,NV15 NV08 NV14 NV03 NV01,Telecom networking hardware directly relates to telecommunications.
+crunchbase,Network Security,NONE,,0.9,gpt-4o,telecom security privacy network,0.4659,NV15 NV05 NV04 NV08 NV03,"Generic network security, not specific to telecom"
+crunchbase,Neuroscience,NV06,Healthcare and Life Sciences,0.9,mini,healthcare neuroscience biology cognition,0.6058,NV06 NV07 NV13 NV04 NV03,Neuroscience relates to healthcare and life sciences.
+crunchbase,News,NV10,Media and Entertainment,1.0,mini,media news publishing journalism,0.4946,NV10 NV07 NV06 NV03 NV04,Directly relates to media news publishing and journalism.
+crunchbase,Nightclubs,NV10,Media and Entertainment,0.9,mini,media entertainment events nightlife,0.4672,NV10 NV06 NV02 NV12 NV11,Nightclubs are part of media and entertainment events.
+crunchbase,Nightlife,NV10,Media and Entertainment,0.9,mini,media entertainment events culture,0.5052,NV10 NV06 NV07 NV02 NV12,Directly relates to media and entertainment events.
+crunchbase,Nintendo,NONE,,0.9,gpt-4o,retail gaming hardware platforms,0.3453,NV12 NV11 NV10 NV02 NV14,"Topic is consumer electronics, not listed industries."
+crunchbase,Non Profit,NONE,,0.9,gpt-4o,sociology charity activism community,0.3817,NV07 NV05 NV06 NV10 NV13,Non-profit/social impact doesn't fit listed industries.
+crunchbase,Non-Fungible Token (NFT),NV04,Financial Services,0.8,mini,finance blockchain cryptocurrency digital,0.5114,NV04 NV08 NV12 NV10 NV03,NFTs are financial assets in blockchain.
+crunchbase,Nuclear,NV03,Energy,0.9,mini,energy nuclear reactor radiation,0.4478,NV03 NV08 NV02 NV10 NV06,Nuclear energy relates directly to power generation.
+crunchbase,Nursing and Residential Care,NV06,Healthcare and Life Sciences,1.0,mini,healthcare nursing residential care,0.4813,NV06 NV04 NV05 NV07 NV01,Directly related to healthcare and nursing care services.
+crunchbase,Nutraceutical,NV06,Healthcare and Life Sciences,0.9,mini,healthcare nutrition supplements wellness,0.5051,NV06 NV12 NV03 NV11 NV04,Nutraceuticals relate to healthcare nutrition and wellness.
+crunchbase,Nutrition,NV06,Healthcare and Life Sciences,0.8,mini,food diet wellness vitamins,0.3573,NV06 NV03 NV12 NV11 NV04,Nutrition relates to health and wellness in healthcare.
+crunchbase,Office Administration,NV05,Government,0.9,mini,government administration services organization,0.6579,NV05 NV11 NV06 NV03 NV04,Directly relates to government administration services.
+crunchbase,Office Supplies,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail supplies stationery products,0.3774,NV12 NV11 NV10 NV03 NV04,Office supplies fit retail and consumer goods.
+crunchbase,Oil and Gas,NV03,Energy,1.0,mini,energy oil gas resources,0.5588,NV03 NV08 NV02 NV06 NV07,Directly relates to oil and gas energy sector.
+crunchbase,Oncology,NV06,Healthcare and Life Sciences,1.0,mini,healthcare oncology cancer treatment,0.4713,NV06 NV03 NV04 NV12 NV07,Oncology is a healthcare specialty focused on cancer treatment.
+crunchbase,Online Auctions,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail auctions bidding marketplace,0.4279,NV12 NV04 NV11 NV10 NV03,Online auctions relate to retail and e-commerce.
+crunchbase,Online Forums,NV10,Media and Entertainment,0.8,gpt-4o,media community discussion platform,0.3608,NV10 NV07 NV12 NV06 NV01,Online forums align with media community platforms
+crunchbase,Online Games,NV10,Media and Entertainment,0.9,mini,media gaming entertainment interactive,0.5723,NV10 NV02 NV12 NV09 NV06,Online games are part of media and entertainment.
+crunchbase,Online Portals,NV10,Media and Entertainment,0.8,gpt-4o,media internet services platforms,0.483,NV10 NV12 NV04 NV15 NV02,Online portals align with media platforms
+crunchbase,Open Source,NONE,,1.0,gpt-4o,software collaboration licensing community,0.3221,NV10 NV07 NV09 NV14 NV06,"Open source is general software, not specific to any vertical."
+crunchbase,Operating Systems,NONE,,1.0,gpt-4o,software operating platforms systems,0.3621,NV11 NV09 NV10 NV08 NV13,"Operating systems are general-purpose tech, not industry-specific."
+crunchbase,Optical Communication,NV15,Telecommunications,0.9,mini,telecom optics fiber signals,0.5301,NV15 NV14 NV03 NV10 NV08,Optical communication is integral to telecommunications infrastructure.
+crunchbase,Organic,NONE,,1.0,gpt-4o,agriculture ecology environment botany,0.3111,NV03 NV06 NV07 NV08 NV05,"Focus on agriculture/ecology, not listed industries."
+crunchbase,Organic Food,NV12,Retail and Consumer Packaged Goods,0.9,mini,food organic nutrition sustainability,0.3663,NV03 NV06 NV12 NV11 NV07,Organic food relates to consumer packaged goods.
+crunchbase,Outdoor Advertising,NV10,Media and Entertainment,0.9,mini,media advertising billboards promotion,0.4727,NV10 NV12 NV11 NV04 NV06,Outdoor advertising is part of media and advertising.
+crunchbase,Outdoors,NONE,,1.0,gpt-4o,sports outdoor recreation fitness,0.277,NV03 NV06 NV07 NV10 NV12,"Topic is outdoor sports, not a listed industry."
+crunchbase,Outpatient Care,NV06,Healthcare and Life Sciences,1.0,mini,healthcare outpatient treatment clinic,0.3757,NV06 NV11 NV04 NV12 NV05,Directly related to healthcare outpatient treatment.
+crunchbase,Outsourcing,NONE,,0.9,gpt-4o,services consulting contracting business,0.3691,NV01 NV10 NV04 NV06 NV09,"Outsourcing is general business, not specific to any vertical."
+crunchbase,PC Games,NV10,Media and Entertainment,0.9,mini,media gaming entertainment interactive,0.5723,NV10 NV02 NV12 NV09 NV06,PC games are part of media and entertainment.
+crunchbase,PaaS,NONE,,1.0,gpt-4o,software platform as service,0.2745,NV11 NV12 NV04 NV15 NV09,"PaaS is general-purpose tech, not specific to any vertical."
+crunchbase,Packaging Services,NONE,,0.9,gpt-4o,services packaging logistics supply,0.4302,NV12 NV11 NV09 NV03 NV08,Packaging services not core to any listed industry
+crunchbase,Paper Manufacturing,NV09,Manufacturing,0.9,mini,manufacturing paper pulp recycling,0.3707,NV09 NV03 NV08 NV07 NV14,Directly relates to manufacturing processes in paper production.
+crunchbase,Parenting,NONE,,0.9,gpt-4o,sociology family development education,0.389,NV07 NV05 NV06 NV01 NV13,Parenting is not core to any listed industry.
+crunchbase,Parking,NONE,,0.9,gpt-4o,transportation parking mobility infrastructure,0.3912,NV03 NV01 NV02 NV15 NV11,Parking not core to any candidate industry
+crunchbase,Parks,NONE,,1.0,gpt-4o,travel tourism recreation nature,0.3022,NV03 NV07 NV10 NV06 NV01,"Topic is about tourism, not listed industries."
+crunchbase,Payments,NV04,Financial Services,1.0,mini,finance payments transactions currency,0.5602,NV04 NV03 NV10 NV12 NV02,Payments clearly fall under financial services.
+crunchbase,Peer to Peer,NONE,,0.9,gpt-4o,sociology community networking interaction,0.2947,NV07 NV10 NV15 NV05 NV13,"Focus on sociology/community, not a listed industry."
+crunchbase,Penetration Testing,NONE,,0.9,gpt-4o,technology security testing vulnerability,0.3182,NV05 NV04 NV08 NV09 NV15,"Generic cybersecurity, not specific to any vertical."
+crunchbase,Performing Arts,NV10,Media and Entertainment,0.9,mini,media theater dance music,0.4397,NV10 NV06 NV07 NV09 NV01,Directly relates to media and entertainment industry.
+crunchbase,Personal Branding,NONE,,0.9,gpt-4o,marketing branding identity reputation,0.3596,NV12 NV10 NV04 NV06 NV09,"Personal branding is marketing, not a specific industry."
+crunchbase,Personal Care and Hygiene,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail hygiene grooming cosmetics,0.4414,NV12 NV06 NV04 NV11 NV08,Relates to retail and consumer packaged goods.
+crunchbase,Personal Development,NV07,Higher Education and Research,0.8,mini,education growth skills learning,0.4701,NV07 NV03 NV10 NV06 NV01,Focus on education and personal growth aligns with NV07.
+crunchbase,Personal Finance,NV04,Financial Services,0.9,mini,finance budgeting savings investing,0.4664,NV04 NV10 NV12 NV03 NV07,Personal finance directly relates to financial services.
+crunchbase,Personal Health,NV06,Healthcare and Life Sciences,0.9,mini,healthcare wellness nutrition fitness,0.5333,NV06 NV03 NV12 NV04 NV11,Focus on health and wellness aligns with healthcare.
+crunchbase,Personalization,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail commerce shopping customization,0.6215,NV12 NV11 NV04 NV10 NV09,Personalization directly relates to retail and consumer shopping.
+crunchbase,Pet,NONE,,0.9,gpt-4o,lifestyle pets animals community,0.2635,NV10 NV06 NV12 NV07 NV02,Pet lifestyle/community not core to any candidate industry.
+crunchbase,Pharmaceutical,NV06,Healthcare and Life Sciences,1.0,mini,healthcare pharmaceutical medication clinical,0.6798,NV06 NV04 NV12 NV09 NV07,Pharmaceuticals are a core part of healthcare and life sciences.
+crunchbase,Photo Editing,NV10,Media and Entertainment,0.9,mini,media photography editing graphics,0.6132,NV10 NV09 NV12 NV14 NV01,Photo editing relates to media and content creation.
+crunchbase,Photo Sharing,NV10,Media and Entertainment,0.9,mini,media photography sharing content,0.484,NV10 NV12 NV07 NV01 NV06,Photo sharing relates to media content creation.
+crunchbase,Photography,NV10,Media and Entertainment,0.9,mini,media photography visuals imaging,0.5193,NV10 NV06 NV09 NV12 NV01,Photography is a key aspect of media and content creation.
+crunchbase,Physical Security,NV05,Government,0.9,mini,government security protection surveillance,0.5859,NV05 NV04 NV08 NV06 NV10,Focus on security aligns with government operations.
+crunchbase,Plant-Based Foods,NONE,,1.0,gpt-4o,food plant nutrition sustainability,0.3191,NV03 NV11 NV07 NV06 NV12,"Plant-based foods are consumer goods, not a listed vertical."
+crunchbase,Plastics and Rubber Manufacturing,NV09,Manufacturing,0.9,mini,manufacturing plastics rubber composites,0.5342,NV09 NV08 NV03 NV02 NV10,Directly relates to manufacturing processes of plastics and rubber.
+crunchbase,Playstation,NONE,,1.0,gpt-4o,retail gaming console hardware,0.3117,NV12 NV10 NV02 NV14 NV11,"Playstation is a gaming console, not a vertical industry."
+crunchbase,Podcast,NV10,Media and Entertainment,1.0,mini,media audio broadcast entertainment,0.6147,NV10 NV02 NV06 NV12 NV01,Podcast clearly fits within media and entertainment.
+crunchbase,Point of Sale,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail commerce checkout transactions,0.5148,NV12 NV04 NV11 NV03 NV06,Point of Sale directly relates to retail commerce.
+crunchbase,Politics,NV05,Government,0.9,mini,government politics policy elections,0.5103,NV05 NV03 NV07 NV04 NV06,Directly relates to government and public policy.
+crunchbase,Pollution Control,NONE,,0.9,gpt-4o,environment pollution control sustainability,0.4275,NV03 NV08 NV07 NV01 NV05,"Pollution control is environmental, not a listed industry."
+crunchbase,Ports and Harbors,NONE,,0.9,gpt-4o,transportation ports harbors shipping,0.3761,NV03 NV08 NV01 NV10 NV12,"Ports/harbors are transport/logistics, not listed industries."
+crunchbase,Power Grid,NV03,Energy,1.0,mini,energy grid power infrastructure,0.5651,NV03 NV15 NV08 NV01 NV02,Power grid directly relates to energy infrastructure.
+crunchbase,Precious Metals,NONE,,0.9,gpt-4o,energy metals gold silver,0.4018,NV03 NV02 NV04 NV14 NV01,Precious metals not core to any candidate industry.
+crunchbase,Precision Medicine,NV06,Healthcare and Life Sciences,1.0,mini,healthcare genomics biomarkers therapeutics,0.7525,NV06 NV03 NV04 NV12 NV07,Directly relates to healthcare genomics and therapeutics.
+crunchbase,Prediction Markets,NV04,Financial Services,0.9,mini,finance markets prediction trading,0.5265,NV04 NV12 NV03 NV10 NV15,Directly relates to financial markets and trading.
+crunchbase,Predictive Analytics,NONE,,0.9,gpt-4o,software analytics prediction modeling,0.3493,NV04 NV12 NV02 NV09 NV08,"Predictive analytics is general-purpose tech, not industry-specific."
+crunchbase,Prepaid Cards,NV04,Financial Services,1.0,mini,finance cards payments transactions,0.5544,NV04 NV03 NV11 NV12 NV10,Prepaid cards are financial payment instruments.
+crunchbase,Presentation Software,NONE,,1.0,gpt-4o,software presentation tools design,0.363,NV10 NV09 NV11 NV14 NV08,"Presentation software is general-purpose tech, not industry-specific."
+crunchbase,Presentations,NONE,,0.9,gpt-4o,software slides visuals communication,0.4365,NV10 NV11 NV09 NV07 NV01,"General-purpose software, not specific to any vertical."
+crunchbase,Price Comparison,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail comparison shopping prices,0.4423,NV12 NV04 NV11 NV06 NV03,Directly relates to retail and consumer shopping.
+crunchbase,Primary Education,NV07,Higher Education and Research,0.9,mini,education learning curriculum teaching,0.6036,NV07 NV10 NV06 NV12 NV01,Focus on education aligns with NV07.
+crunchbase,Primary and Urgent Care,NV06,Healthcare and Life Sciences,1.0,mini,healthcare primary urgent medicine,0.3991,NV06 NV04 NV05 NV07 NV12,Directly related to healthcare services and patient care.
+crunchbase,Printing,NV10,Media and Entertainment,0.9,mini,media publishing printing content,0.5264,NV10 NV07 NV12 NV09 NV03,Printing relates to media publishing and content creation.
+crunchbase,Privacy,NONE,,0.9,gpt-4o,law confidentiality surveillance data,0.4118,NV05 NV06 NV04 NV07 NV01,"Privacy is a legal/social issue, not a specific industry."
+crunchbase,Private Cloud,NV15,Telecommunications,0.9,mini,telecom cloud infrastructure virtualization,0.6003,NV15 NV14 NV03 NV01 NV10,Telecom cloud infrastructure relates to telecommunications.
+crunchbase,Private Social Networking,NV10,Media and Entertainment,0.8,gpt-4o,media social networking community,0.3975,NV10 NV12 NV04 NV06 NV07,Social networking aligns with media content creation
+crunchbase,Procurement,NV12,Retail and Consumer Packaged Goods,0.8,mini,transportation logistics supply chain,0.3974,NV03 NV12 NV11 NV08 NV09,Procurement relates to supply chain in retail.
+crunchbase,Product Design,NONE,,0.9,gpt-4o,design product innovation creativity,0.3998,NV09 NV10 NV12 NV02 NV07,Product design lacks specific industry context.
+crunchbase,Product Management,NONE,,0.9,gpt-4o,sociology marketing economics design,0.4006,NV12 NV07 NV10 NV04 NV09,"Product management spans multiple fields, lacks single industry focus."
+crunchbase,Product Research,NONE,,0.9,gpt-4o,media research design analytics,0.3843,NV10 NV07 NV12 NV06 NV03,"General data/analytics, not specific to any vertical."
+crunchbase,Product Search,NONE,,0.9,gpt-4o,media search internet services,0.4741,NV10 NV12 NV05 NV07 NV02,"Product search is general internet service, not specific industry."
+crunchbase,Productivity Tools,NONE,,0.9,gpt-4o,software tools productivity applications,0.4279,NV09 NV11 NV10 NV08 NV03,"Productivity tools are general-purpose software, not industry-specific."
+crunchbase,Professional Networking,NONE,,0.9,gpt-4o,community networking services lifestyle,0.3229,NV10 NV05 NV06 NV15 NV04,Professional networking is not core to any listed industry.
+crunchbase,Professional Services,NONE,,0.9,gpt-4o,services consulting advisory support,0.3433,NV04 NV01 NV05 NV11 NV10,"Professional services span multiple industries, not one core field."
+crunchbase,Project Management,NONE,,0.9,gpt-4o,administration services organization planning,0.3922,NV05 NV12 NV06 NV04 NV11,"Project management is general-purpose, not industry-specific."
+crunchbase,PropTech,NONE,,0.9,gpt-4o,realestate property technology investment,0.3677,NV04 NV01 NV12 NV03 NV06,"PropTech is real estate, not a listed vertical."
+crunchbase,Property Development,NV01,"Architecture, Engineering, Construction, and Operations",0.9,mini,realestate property development investment,0.3201,NV01 NV04 NV03 NV10 NV12,Property development relates to construction and built environment.
+crunchbase,Property Insurance,NV04,Financial Services,1.0,mini,finance insurance property risk,0.5968,NV04 NV03 NV06 NV01 NV05,Property insurance clearly falls under financial services.
+crunchbase,Property Management,NONE,,1.0,gpt-4o,realestate property leasing tenants,0.274,NV01 NV03 NV04 NV10 NV11,Property management is not covered by any listed industry.
+crunchbase,Psychology,NV06,Healthcare and Life Sciences,0.9,mini,healthcare psychology therapy cognition,0.4539,NV06 NV04 NV03 NV13 NV07,Psychology is a key aspect of healthcare and therapy.
+crunchbase,Public Relations,NONE,,0.9,gpt-4o,media communication branding strategy,0.4111,NV10 NV12 NV15 NV11 NV01,Public relations is not core to any candidate.
+crunchbase,Public Safety,NV05,Government,0.9,mini,government safety emergency response,0.4269,NV05 NV03 NV08 NV06 NV04,Public safety relates to government emergency response services.
+crunchbase,Public Transportation,NONE,,0.9,gpt-4o,transportation commuting infrastructure mobility,0.4071,NV03 NV01 NV15 NV02 NV08,Public transportation not core to any candidate industry.
+crunchbase,Publishing,NV10,Media and Entertainment,0.9,mini,media publishing content journalism,0.4937,NV10 NV07 NV12 NV06 NV03,Publishing relates to media content creation and journalism.
+crunchbase,Q&A,NONE,,0.9,gpt-4o,media community lifestyle interaction,0.428,NV10 NV12 NV06 NV07 NV02,Community/lifestyle not core to any candidate industry.
+crunchbase,QR Codes,NONE,,0.9,gpt-4o,software coding design interface,0.3263,NV10 NV09 NV08 NV11 NV04,"QR codes are general-purpose tech, not industry-specific."
+crunchbase,Quality Assurance,NONE,,0.9,gpt-4o,services quality assurance testing,0.3081,NV09 NV05 NV11 NV04 NV01,Quality assurance in services isn't tied to listed industries.
+crunchbase,Quantified Self,NV06,Healthcare and Life Sciences,0.9,mini,healthcare biotechnology analytics wearables,0.6958,NV06 NV04 NV12 NV02 NV03,Focus on healthcare analytics and wearables.
+crunchbase,Quantum Computing,NONE,,1.0,gpt-4o,science quantum computing physics,0.3303,NV14 NV06 NV07 NV03 NV13,"Quantum computing is general-purpose tech, not specific to any vertical."
+crunchbase,RFID,NONE,,0.9,gpt-4o,hardware rfid sensors tracking,0.3368,NV02 NV08 NV11 NV13 NV14,"RFID is general hardware, not specific to any vertical."
+crunchbase,RISC,NV14,Semiconductor,0.9,mini,semiconductor architecture design processor,0.5616,NV14 NV09 NV15 NV01 NV08,RISC relates to semiconductor architecture and design.
+crunchbase,Racing,NONE,,1.0,gpt-4o,sports racing motorsport competition,0.351,NV02 NV03 NV09 NV11 NV10,"Racing is a sports topic, not an industry vertical."
+crunchbase,Railroad,NONE,,0.9,gpt-4o,transportation railroad trains infrastructure,0.4001,NV03 NV01 NV15 NV08 NV05,"Railroads are transportation, not listed industries."
+crunchbase,Reading Apps,NV10,Media and Entertainment,0.9,mini,media reading software apps,0.3289,NV10 NV11 NV08 NV03 NV04,Reading apps relate to media consumption and content.
+crunchbase,Real Estate,NONE,,0.9,gpt-4o,realestate property housing investment,0.3293,NV04 NV01 NV03 NV10 NV12,Real estate not core to any candidate industry.
+crunchbase,Real Estate Brokerage,NONE,,1.0,gpt-4o,realestate brokerage property listing,0.3002,NV12 NV10 NV01 NV04 NV03,Real estate brokerage doesn't fit any listed industry.
+crunchbase,Real Estate Investment,NONE,,0.9,gpt-4o,finance realestate investment property,0.3625,NV04 NV03 NV01 NV12 NV10,Real estate investment is not core to any candidate.
+crunchbase,Real Time,NONE,,0.9,gpt-4o,sociology communication psychology media,0.3534,NV10 NV07 NV06 NV15 NV03,"Sociology/psychology focus, not core to any candidate industry."
+crunchbase,Recipes,NV11,Restaurants and Quick-Service,0.9,mini,food cooking ingredients meals,0.3374,NV11 NV10 NV04 NV03 NV06,Recipes relate to food preparation in restaurants.
+crunchbase,Recreation,NONE,,1.0,gpt-4o,sports fitness leisure exercise,0.2913,NV06 NV10 NV07 NV03 NV02,Recreation is not core to any listed industry.
+crunchbase,Recreational Vehicles,NV02,Automotive,0.8,mini,automotive vehicles camping trailer,0.4067,NV02 NV09 NV08 NV11 NV03,Recreational vehicles are automotive vehicles.
+crunchbase,Recruiting,NONE,,1.0,gpt-4o,services employment talent staffing,0.3235,NV01 NV10 NV04 NV09 NV05,Recruiting is not core to any listed industry.
+crunchbase,Recycling,NONE,,0.9,gpt-4o,environment waste materials circular,0.3403,NV03 NV01 NV05 NV09 NV08,"Recycling is environmental, not core to listed industries."
+crunchbase,Rehabilitation,NV06,Healthcare and Life Sciences,0.9,mini,healthcare therapy physiotherapy recovery,0.4125,NV06 NV03 NV13 NV04 NV10,Rehabilitation is a healthcare therapy for recovery.
+crunchbase,Religion,NONE,,1.0,gpt-4o,sociology beliefs spirituality rituals,0.2553,NV07 NV13 NV05 NV06 NV03,Religion is not covered by any NVIDIA vertical.
+crunchbase,Remote Sensing,NONE,,0.8,gpt-4o,hardware sensing remote imaging,0.34,NV08 NV02 NV13 NV10 NV06,"Remote sensing is general-purpose tech, not specific to one vertical."
+crunchbase,Renewable Energy,NV03,Energy,1.0,mini,energy renewable sustainability solar,0.588,NV03 NV02 NV07 NV01 NV08,Directly relates to renewable energy sources and sustainability.
+crunchbase,Rental,NV12,Retail and Consumer Packaged Goods,0.8,mini,retail leasing property transactions,0.3898,NV12 NV04 NV11 NV03 NV01,Retail leasing relates to retail and consumer goods.
+crunchbase,Rental Property,NONE,,1.0,gpt-4o,realestate rental property leasing,0.2638,NV10 NV03 NV12 NV01 NV11,Real estate not covered by any NV industry
+crunchbase,Reputation,NONE,,0.9,gpt-4o,media trust perception branding,0.3336,NV10 NV12 NV07 NV02 NV04,"Reputation spans multiple fields, not one core industry."
+crunchbase,Reservations,NV10,Media and Entertainment,0.9,mini,media events entertainment booking,0.433,NV10 NV02 NV12 NV04 NV14,Reservations relate to media events and entertainment booking.
+crunchbase,Residential,NONE,,0.9,gpt-4o,realestate housing property residential,0.3019,NV01 NV04 NV12 NV03 NV10,Real estate not covered by any NV industry
+crunchbase,Resorts,NONE,,1.0,gpt-4o,travel tourism hospitality vacation,0.3371,NV11 NV06 NV10 NV12 NV03,"Resorts align with tourism, not listed industries."
+crunchbase,Restaurants,NV11,Restaurants and Quick-Service,0.9,mini,food beverage cuisine dining,0.4902,NV11 NV06 NV10 NV12 NV09,Directly relates to restaurants and food service.
+crunchbase,Retail,NV12,Retail and Consumer Packaged Goods,1.0,mini,retail commerce shopping consumer,0.5933,NV12 NV04 NV11 NV10 NV06,Retail directly aligns with NV12's focus.
+crunchbase,Retail Technology,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail commerce hardware software,0.5481,NV12 NV11 NV04 NV06 NV10,Retail technology directly relates to retail and e-commerce.
+crunchbase,Retirement,NONE,,0.9,gpt-4o,lifestyle community wellness finance,0.3948,NV04 NV06 NV12 NV03 NV10,"Retirement spans lifestyle, wellness, finance; no single industry fits."
+crunchbase,Ride Sharing,NONE,,0.9,gpt-4o,transportation rides carpooling mobility,0.3465,NV02 NV03 NV11 NV04 NV15,Ride sharing is not core to any listed industry.
+crunchbase,Risk Management,NV04,Financial Services,0.9,mini,finance risk assessment consulting,0.5368,NV04 NV03 NV01 NV12 NV09,Risk management is central to financial services.
+crunchbase,Robotic Process Automation (RPA),NONE,,0.9,gpt-4o,robotics automation software intelligence,0.5996,NV13 NV09 NV08 NV11 NV02,"RPA is general automation, not specific to listed industries."
+crunchbase,Robotics,NV13,Robotics,0.9,mini,robotics automation mechanics programming,0.6009,NV13 NV09 NV08 NV02 NV11,Core subject is robotics and automation.
+crunchbase,Rugby,NONE,,1.0,gpt-4o,sports rugby athletics competition,0.2132,NV07 NV03 NV10 NV06 NV01,"Rugby is a sport, not an industry vertical."
+crunchbase,SEM,NV10,Media and Entertainment,0.9,mini,media advertising marketing sales,0.5278,NV10 NV12 NV09 NV04 NV06,Advertising is a core aspect of media and entertainment.
+crunchbase,SEO,NONE,,0.9,gpt-4o,media marketing search optimization,0.3947,NV10 NV12 NV03 NV09 NV04,"SEO is general marketing, not specific to any vertical."
+crunchbase,SMS,NV15,Telecommunications,0.9,mini,telecom messaging services internet,0.414,NV15 NV10 NV04 NV11 NV05,SMS is a telecom messaging service.
+crunchbase,SNS,NONE,,0.9,gpt-4o,software platform network service,0.3787,NV15 NV10 NV11 NV08 NV04,"Generic software platform, not specific to any vertical."
+crunchbase,STEM Education,NV07,Higher Education and Research,0.9,mini,education science engineering mathematics,0.5018,NV07 NV01 NV06 NV09 NV03,Focus on education and research in STEM fields.
+crunchbase,SaaS,NONE,,1.0,gpt-4o,software cloud application platform,0.2972,NV11 NV04 NV12 NV09 NV15,"SaaS is general software, not specific to any vertical."
+crunchbase,Sailing,NONE,,1.0,gpt-4o,sports sailing regatta yachting,0.2487,NV03 NV01 NV07 NV04 NV10,"Sailing is a sport, not a listed industry."
+crunchbase,Sales,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail commerce transactions promotion,0.548,NV12 NV04 NV11 NV10 NV03,Sales directly relates to retail and consumer goods.
+crunchbase,Sales Automation,NONE,,0.9,gpt-4o,software sales automation marketing,0.4596,NV09 NV11 NV12 NV08 NV10,"Sales automation is general IT, not specific to any vertical."
+crunchbase,Sales Enablement,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail sales marketing strategy,0.5276,NV12 NV11 NV10 NV04 NV03,Sales enablement directly relates to retail marketing strategies.
+crunchbase,Same Day Delivery,NV12,Retail and Consumer Packaged Goods,0.9,mini,transportation logistics shipping courier,0.3591,NV03 NV12 NV08 NV11 NV10,Same day delivery relates to retail and logistics.
+crunchbase,Satellite Communication,NV15,Telecommunications,0.9,mini,telecom satellite communication hardware,0.4441,NV15 NV14 NV08 NV10 NV11,Directly relates to telecommunications and satellite communication.
+crunchbase,Scheduling,NONE,,0.9,gpt-4o,software calendar appointments organization,0.2714,NV12 NV11 NV09 NV10 NV04,General-purpose scheduling software not specific to any vertical.
+crunchbase,Seafood,NONE,,1.0,gpt-4o,food seafood fishing aquaculture,0.3179,NV06 NV10 NV04 NV07 NV03,"Seafood is a food industry topic, not listed."
+crunchbase,Search Engine,NONE,,0.9,gpt-4o,media search engine internet,0.4132,NV10 NV12 NV02 NV08 NV03,"Search engines are general internet services, not specific to any vertical."
+crunchbase,Secondary Education,NV07,Higher Education and Research,0.9,mini,education teaching curriculum students,0.5632,NV07 NV10 NV01 NV03 NV06,Focus on education and curriculum aligns with NV07.
+crunchbase,Secondhand Goods,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail secondhand goods commerce,0.3845,NV12 NV04 NV11 NV10 NV03,Secondhand goods relate to retail and e-commerce.
+crunchbase,Security,NV05,Government,0.9,mini,government privacy protection surveillance,0.5092,NV05 NV06 NV04 NV08 NV12,Focus on government privacy and surveillance issues.
+crunchbase,Self-Storage,NONE,,0.9,gpt-4o,realestate storage facility leasing,0.2889,NV03 NV12 NV05 NV10 NV01,"Self-storage is primarily real estate, not listed."
+crunchbase,Semantic Search,NONE,,0.9,gpt-4o,media search internet services,0.4741,NV10 NV12 NV05 NV07 NV02,"Semantic search is general tech, not specific to any vertical."
+crunchbase,Semantic Web,NONE,,0.9,gpt-4o,media internet web data,0.4351,NV10 NV12 NV04 NV02 NV08,"Semantic Web is general-purpose tech, not specific to any vertical."
+crunchbase,Semiconductor,NV14,Semiconductor,1.0,mini,semiconductor hardware engineering science,0.5895,NV14 NV09 NV08 NV02 NV15,Directly relates to semiconductor design and manufacturing.
+crunchbase,Sensor,NONE,,0.8,gpt-4o,hardware sensor device electronics,0.383,NV08 NV02 NV14 NV09 NV13,"Generic sensor topic, not specific to any industry."
+crunchbase,Serious Games,NV07,Higher Education and Research,0.8,mini,media gaming simulation education,0.5025,NV10 NV13 NV09 NV07 NV01,Serious games are used for educational purposes.
+crunchbase,Service Industry,NONE,,0.9,gpt-4o,service hospitality customer support,0.4621,NV11 NV12 NV10 NV04 NV06,Service industry is broader than listed candidates.
+crunchbase,Sex Industry,NONE,,1.0,gpt-4o,lifestyle community sexuality relationships,0.2637,NV06 NV07 NV12 NV04 NV10,Sex industry not covered by any listed vertical
+crunchbase,Sex Tech,NONE,,0.9,gpt-4o,lifestyle sexuality intimacy wellness,0.3353,NV06 NV12 NV02 NV04 NV07,"Sex Tech is lifestyle, not a listed industry."
+crunchbase,Sharing Economy,NONE,,0.9,gpt-4o,economy collaboration platforms services,0.3455,NV12 NV10 NV04 NV05 NV09,Sharing economy is not core to any listed industry.
+crunchbase,Shipping,NONE,,0.9,gpt-4o,transportation logistics freight shipping,0.3644,NV03 NV12 NV08 NV02 NV11,Shipping logistics not core to any candidate industry.
+crunchbase,Shipping Broker,NONE,,0.9,gpt-4o,transportation shipping broker logistics,0.3628,NV03 NV12 NV10 NV04 NV08,"Shipping broker is logistics, not listed industry."
+crunchbase,Shoes,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail footwear fashion accessories,0.4802,NV12 NV04 NV02 NV11 NV06,Footwear retail fits under consumer packaged goods.
+crunchbase,Shopping,NV12,Retail and Consumer Packaged Goods,1.0,mini,retail consumer goods ecommerce,0.6427,NV12 NV04 NV03 NV11 NV06,Directly relates to retail and e-commerce.
+crunchbase,Shopping Mall,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail shopping commerce mall,0.5082,NV12 NV11 NV04 NV06 NV10,Shopping malls are part of retail commerce.
+crunchbase,Simulation,NONE,,0.9,gpt-4o,software modeling virtualization emulation,0.4042,NV09 NV13 NV14 NV10 NV11,General software modeling not specific to any industry.
+crunchbase,Skiing,NONE,,1.0,gpt-4o,sports skiing snow winter,0.2433,NV10 NV01 NV03 NV04 NV12,"Skiing is a sport, not in listed industries."
+crunchbase,Skill Assessment,NV07,Higher Education and Research,0.9,mini,education assessment learning skills,0.3844,NV07 NV01 NV06 NV04 NV03,Skill assessment directly relates to education and learning.
+crunchbase,Small and Medium Businesses,NONE,,0.9,gpt-4o,business entrepreneurship startup finance,0.4754,NV04 NV12 NV10 NV09 NV11,"Topic is about business, not a specific industry."
+crunchbase,Smart Building,NV01,"Architecture, Engineering, Construction, and Operations",0.9,mini,construction building automation sustainability,0.4884,NV01 NV08 NV09 NV03 NV11,Smart buildings relate to construction and automation.
+crunchbase,Smart Cities,NONE,,1.0,gpt-4o,realestate urban infrastructure sustainability,0.4348,NV01 NV03 NV15 NV07 NV04,Smart Cities not covered by listed industries
+crunchbase,Smart Contracts,NV04,Financial Services,0.9,mini,finance blockchain cryptocurrency contracts,0.447,NV04 NV03 NV06 NV10 NV12,Smart contracts are primarily used in financial services.
+crunchbase,Smart Home,NONE,,0.9,gpt-4o,retail electronics automation security,0.4609,NV12 NV11 NV08 NV02 NV09,"Smart Home is consumer electronics, not listed industries."
+crunchbase,Snack Food,NONE,,1.0,gpt-4o,food snack beverage nutrition,0.3449,NV11 NV06 NV04 NV10 NV12,"Snack food is a consumer product, not a vertical."
+crunchbase,Soccer,NONE,,1.0,gpt-4o,sports soccer football athletics,0.2445,NV03 NV04 NV10 NV07 NV02,"Soccer is a sports topic, not in shortlist."
+crunchbase,Social,NONE,,1.0,gpt-4o,sociology community lifestyle culture,0.2945,NV07 NV05 NV06 NV10 NV12,"Topic is sociology, not a listed industry."
+crunchbase,Social Assistance,NV05,Government,0.9,mini,government welfare support benefits,0.3477,NV05 NV04 NV06 NV03 NV07,Social assistance is a government welfare program.
+crunchbase,Social Bookmarking,NV10,Media and Entertainment,0.8,mini,media publishing content bookmarking,0.4435,NV10 NV07 NV12 NV03 NV04,Social bookmarking relates to media content sharing.
+crunchbase,Social CRM,NONE,,0.9,gpt-4o,software crm sales marketing,0.4091,NV12 NV11 NV04 NV09 NV10,"Social CRM is general-purpose tech, not specific to a vertical."
+crunchbase,Social Entrepreneurship,NONE,,0.9,gpt-4o,sociology entrepreneurship community impact,0.3474,NV07 NV12 NV04 NV05 NV06,Social entrepreneurship is not specific to any listed industry.
+crunchbase,Social Impact,NONE,,0.9,gpt-4o,sociology community activism philanthropy,0.4046,NV07 NV05 NV06 NV13 NV10,Social impact is not specific to any listed industry.
+crunchbase,Social Media,NV10,Media and Entertainment,0.9,mini,media social content platform,0.4196,NV10 NV12 NV02 NV04 NV15,Social media is a content platform in media.
+crunchbase,Social Media Advertising,NV10,Media and Entertainment,0.9,mini,media advertising marketing sales,0.5278,NV10 NV12 NV09 NV04 NV06,Directly related to media advertising and marketing.
+crunchbase,Social Media Management,NV10,Media and Entertainment,0.9,mini,media marketing content engagement,0.4266,NV10 NV12 NV04 NV07 NV03,Social media management relates to media marketing and content.
+crunchbase,Social Media Marketing,NV10,Media and Entertainment,0.9,mini,media marketing advertising content,0.5387,NV10 NV12 NV04 NV07 NV09,Social media marketing is part of media and advertising.
+crunchbase,Social Network,NV10,Media and Entertainment,0.9,mini,media social networking platform,0.3718,NV10 NV12 NV04 NV15 NV01,Social networks are platforms for media and content creation.
+crunchbase,Social News,NV10,Media and Entertainment,0.9,mini,media news journalism reporting,0.4376,NV10 NV07 NV06 NV04 NV03,Social news relates directly to media and journalism.
+crunchbase,Social Recruiting,NONE,,0.9,gpt-4o,sociology recruiting networking employment,0.3669,NV07 NV05 NV10 NV06 NV12,"Social recruiting is employment-focused, not a listed industry."
+crunchbase,Social Shopping,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail shopping commerce social,0.5802,NV12 NV04 NV11 NV10 NV03,Social shopping relates to retail and e-commerce.
+crunchbase,Software,NONE,,1.0,gpt-4o,software application programming development,0.3697,NV09 NV10 NV11 NV08 NV13,General software development not specific to any vertical.
+crunchbase,Software Engineering,NONE,,1.0,gpt-4o,engineering software programming development,0.4451,NV09 NV01 NV08 NV10 NV14,"Software engineering is general-purpose tech, not specific to any vertical."
+crunchbase,Solar,NV03,Energy,1.0,mini,energy solar renewable photovoltaic,0.5482,NV03 NV02 NV14 NV08 NV07,Solar energy is a renewable energy source.
+crunchbase,Space Travel,NONE,,0.9,gpt-4o,transportation space exploration rocketry,0.3811,NV03 NV02 NV13 NV09 NV07,Space travel not covered by listed industries.
+crunchbase,Spam Filtering,NONE,,1.0,gpt-4o,technology filtering spam email,0.2538,NV03 NV04 NV08 NV10 NV09,"Spam filtering is general-purpose tech, not industry-specific."
+crunchbase,Special Education,NV07,Higher Education and Research,0.9,mini,education special learning disability,0.3322,NV07 NV06 NV14 NV01 NV13,Special education is part of the education sector.
+crunchbase,Speech Recognition,NONE,,0.9,gpt-4o,software speech recognition language,0.2676,NV11 NV13 NV09 NV04 NV15,"Speech recognition is general-purpose tech, not specific to any vertical."
+crunchbase,Sponsorship,NONE,,0.9,gpt-4o,marketing sponsorship advertising promotion,0.4498,NV10 NV12 NV07 NV09 NV06,"Sponsorship is a marketing concept, not specific to any vertical."
+crunchbase,Sporting Goods,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail sports equipment accessories,0.3678,NV12 NV03 NV10 NV02 NV06,Retail sports equipment fits under consumer goods.
+crunchbase,Sports,NONE,,1.0,gpt-4o,sports athletics competition fitness,0.2606,NV06 NV03 NV10 NV04 NV02,Sports not covered by any candidate industry.
+crunchbase,Sports Leagues and Teams,NONE,,1.0,gpt-4o,sports leagues teams athletics,0.2982,NV10 NV07 NV06 NV04 NV05,Sports not covered by any NVIDIA vertical.
+crunchbase,Staffing Agency,NV05,Government,0.8,mini,government employment recruitment staffing,0.5053,NV05 NV03 NV07 NV10 NV12,Staffing agency relates to government employment recruitment.
+crunchbase,Stock Exchanges,NV04,Financial Services,0.9,mini,finance investments stocks exchanges,0.4904,NV04 NV03 NV10 NV12 NV07,Stock exchanges are integral to financial services.
+crunchbase,Subscription Service,NONE,,0.9,gpt-4o,service subscription business commerce,0.3726,NV12 NV04 NV10 NV11 NV05,"Subscription service is general business, not specific to any vertical."
+crunchbase,Supply Chain Management,NV12,Retail and Consumer Packaged Goods,0.9,mini,transportation logistics distribution inventory,0.4496,NV12 NV03 NV11 NV08 NV09,Supply chain management directly relates to retail and inventory.
+crunchbase,Surfing,NONE,,1.0,gpt-4o,sports surfing ocean waves,0.2646,NV10 NV03 NV07 NV02 NV12,"Surfing is a sport, not in any listed industry."
+crunchbase,Sustainability,NONE,,0.9,gpt-4o,ecology environment conservation renewables,0.5438,NV03 NV07 NV06 NV08 NV01,"Sustainability spans multiple fields, not one core industry."
+crunchbase,Swimming,NONE,,1.0,gpt-4o,sports swimming competition training,0.2292,NV07 NV10 NV01 NV03 NV04,"Swimming is a sport, not in any listed industry."
+crunchbase,TV,NV10,Media and Entertainment,1.0,mini,media television broadcasting streaming,0.715,NV10 NV15 NV04 NV12 NV03,Directly relates to media and broadcasting.
+crunchbase,TV Production,NV10,Media and Entertainment,1.0,mini,media production broadcasting filmmaking,0.7351,NV10 NV09 NV06 NV07 NV08,Directly related to media production and broadcasting.
+crunchbase,Table Tennis,NONE,,1.0,gpt-4o,sports table tennis athletics,0.2237,NV10 NV01 NV07 NV04 NV13,"Table tennis is a sport, not in shortlist."
+crunchbase,Task Management,NONE,,0.9,gpt-4o,software productivity collaboration organization,0.418,NV09 NV12 NV10 NV11 NV07,Task management software is general-purpose tech.
+crunchbase,Tax Consulting,NV04,Financial Services,0.9,mini,finance tax consulting accounting,0.4019,NV04 NV01 NV05 NV10 NV03,Tax consulting is part of financial services.
+crunchbase,Tax Preparation,NV04,Financial Services,0.9,mini,finance tax preparation accounting,0.3556,NV04 NV05 NV10 NV11 NV01,Tax preparation is a financial service.
+crunchbase,Taxi Service,NONE,,0.9,gpt-4o,transportation taxi mobility ridesharing,0.357,NV02 NV03 NV11 NV04 NV15,"Taxi service is transportation, not listed industry"
+crunchbase,Tea,NV12,Retail and Consumer Packaged Goods,0.9,mini,food beverage tea herbal,0.316,NV11 NV06 NV10 NV12 NV04,Tea is a consumer packaged good.
+crunchbase,Technical Support,NONE,,0.9,gpt-4o,technology support service helpdesk,0.3238,NV11 NV07 NV06 NV10 NV05,"Technical support is general IT, not industry-specific."
+crunchbase,Teenagers,NONE,,0.9,gpt-4o,sociology youth culture behavior,0.2217,NV07 NV05 NV11 NV04 NV15,"Topic is sociology, not a listed industry"
+crunchbase,Telecommunications,NV15,Telecommunications,1.0,mini,telecom hardware networking infrastructure,0.5627,NV15 NV08 NV14 NV01 NV03,Telecommunications directly relates to telecom hardware and infrastructure.
+crunchbase,Telehealth,NV06,Healthcare and Life Sciences,0.9,mini,healthcare telemedicine consultation remote,0.4174,NV06 NV15 NV04 NV10 NV08,Telehealth is a healthcare service delivery method.
+crunchbase,Tennis,NONE,,1.0,gpt-4o,sports tennis athletics competition,0.2426,NV07 NV06 NV10 NV03 NV01,"Tennis is a sport, not in any listed industry."
+crunchbase,Test and Measurement,NONE,,0.9,gpt-4o,data measurement testing analytics,0.3435,NV12 NV04 NV10 NV08 NV02,General data measurement/testing not tied to a vertical.
+crunchbase,Text Analytics,NONE,,0.9,gpt-4o,software analytics text data,0.3131,NV04 NV02 NV08 NV06 NV12,"Text analytics is general-purpose tech, not specific to any vertical."
+crunchbase,Textbook,NV07,Higher Education and Research,0.9,mini,education textbook learning curriculum,0.5248,NV07 NV12 NV10 NV03 NV06,Textbooks are integral to education and curricula.
+crunchbase,Textiles,NV09,Manufacturing,0.9,mini,manufacturing textiles fabric weaving,0.429,NV09 NV01 NV14 NV10 NV08,Textiles relate directly to manufacturing processes.
+crunchbase,Theatre,NV10,Media and Entertainment,0.9,mini,media theatre performance drama,0.3422,NV10 NV07 NV06 NV09 NV01,Theatre is a form of media and entertainment.
+crunchbase,Therapeutics,NV06,Healthcare and Life Sciences,1.0,mini,healthcare therapeutics pharmaceuticals biologics,0.7061,NV06 NV03 NV04 NV09 NV12,Directly relates to pharmaceuticals and healthcare.
+crunchbase,Ticketing,NV10,Media and Entertainment,0.9,mini,media events entertainment tickets,0.4068,NV10 NV12 NV02 NV04 NV06,Ticketing is integral to media and entertainment events.
+crunchbase,Timber,NONE,,0.9,gpt-4o,energy wood forestry sustainability,0.5404,NV03 NV02 NV01 NV07 NV12,"Timber relates to forestry, not listed industries."
+crunchbase,Timeshare,NONE,,1.0,gpt-4o,realestate vacation ownership resort,0.2793,NV03 NV12 NV11 NV01 NV07,"Timeshare is real estate, not listed industries."
+crunchbase,Tobacco,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail tobacco cigarettes smoking,0.344,NV12 NV04 NV11 NV06 NV03,Tobacco is a consumer packaged good in retail.
+crunchbase,Tour Operator,NONE,,1.0,gpt-4o,travel tourism operator vacation,0.2794,NV12 NV10 NV03 NV11 NV01,Tourism not covered by any NV industry.
+crunchbase,Tourism,NONE,,1.0,gpt-4o,travel tourism hospitality leisure,0.3738,NV06 NV11 NV10 NV03 NV12,Tourism is not covered by any NVIDIA vertical.
+crunchbase,Toys,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail toys games play,0.3908,NV12 NV07 NV13 NV11 NV09,Toys are retail consumer goods.
+crunchbase,Trade Shows,NV05,Government,0.8,mini,government exhibition marketing networking,0.388,NV10 NV05 NV12 NV09 NV07,Trade shows relate to government exhibition and networking.
+crunchbase,Trading Platform,NV04,Financial Services,0.9,mini,finance trading investments platform,0.5606,NV04 NV12 NV03 NV02 NV10,Trading platforms are part of financial services.
+crunchbase,Training,NV07,Higher Education and Research,0.9,mini,education learning curriculum instruction,0.5569,NV07 NV06 NV12 NV01 NV03,Focus on education and curriculum aligns with NV07.
+crunchbase,Transaction Processing,NV04,Financial Services,0.9,mini,finance payments software transactions,0.5557,NV04 NV11 NV10 NV09 NV02,Directly relates to financial transactions and payments.
+crunchbase,Translation Service,NONE,,1.0,gpt-4o,services translation linguistics communication,0.339,NV10 NV07 NV01 NV03 NV06,"Translation is a linguistic service, not a listed industry."
+crunchbase,Transportation,NONE,,0.9,gpt-4o,transportation logistics mobility infrastructure,0.4198,NV03 NV01 NV15 NV02 NV08,Transportation logistics not core to any candidate.
+crunchbase,Travel,NONE,,1.0,gpt-4o,travel tourism hospitality adventure,0.3527,NV10 NV06 NV11 NV03 NV12,Travel/tourism not covered by any NV industry.
+crunchbase,Travel Accommodations,NONE,,1.0,gpt-4o,travel accommodations hospitality tourism,0.352,NV11 NV06 NV10 NV03 NV12,"Travel accommodations relate to tourism, not listed industries."
+crunchbase,Travel Agency,NONE,,1.0,gpt-4o,travel tourism agency vacation,0.2889,NV10 NV12 NV03 NV01 NV05,Travel/tourism not covered by any NVIDIA vertical
+crunchbase,Tutoring,NV07,Higher Education and Research,0.9,mini,education tutoring learning students,0.5156,NV07 NV10 NV03 NV01 NV04,Tutoring directly relates to education and learning.
+crunchbase,Twitter,NV10,Media and Entertainment,0.9,mini,media social platforms communication,0.4098,NV10 NV12 NV15 NV04 NV08,Social media platforms are part of media and entertainment.
+crunchbase,UX Design,NONE,,0.9,gpt-4o,media design interface experience,0.5088,NV10 NV12 NV09 NV02 NV11,"UX Design is general-purpose, not specific to any vertical."
+crunchbase,Ultimate Frisbee,NONE,,1.0,gpt-4o,sports frisbee athletics competition,0.2097,NV10 NV02 NV15 NV03 NV01,"Ultimate Frisbee is a sports topic, not listed."
+crunchbase,Underserved Children,NONE,,0.9,gpt-4o,sociology education children impact,0.3419,NV07 NV13 NV05 NV06 NV15,"Focus on social impact, not specific industry"
+crunchbase,Unified Communications,NV15,Telecommunications,0.9,mini,telecom messaging communication networking,0.5076,NV15 NV10 NV04 NV08 NV03,Unified communications directly relates to telecom networking.
+crunchbase,Universities,NV07,Higher Education and Research,1.0,mini,education research scholarship curriculum,0.7833,NV07 NV06 NV13 NV12 NV01,Directly relates to higher education and research.
+crunchbase,Usability Testing,NONE,,0.9,gpt-4o,media design testing usability,0.4482,NV10 NV09 NV12 NV07 NV08,"Usability testing is general-purpose tech, not industry-specific."
+crunchbase,Vacation Rental,NONE,,1.0,gpt-4o,realestate rental vacation tourism,0.3944,NV10 NV03 NV04 NV12 NV01,"Vacation rental is primarily tourism, not listed."
+crunchbase,Vending and Concessions,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail vending concessions snacks,0.3557,NV11 NV12 NV04 NV15 NV14,Vending relates to retail and consumer goods.
+crunchbase,Venture Capital,NV04,Financial Services,0.9,mini,finance capital investment venture,0.3501,NV04 NV09 NV02 NV03 NV10,Venture capital is a financial services activity.
+crunchbase,Vertical Search,NONE,,0.9,gpt-4o,media search internet services,0.4741,NV10 NV12 NV05 NV07 NV02,"Vertical search is general internet service, not specific industry."
+crunchbase,Veterinary,NV06,Healthcare and Life Sciences,1.0,mini,healthcare veterinary animals medicine,0.5336,NV06 NV07 NV10 NV04 NV03,Veterinary is part of healthcare and life sciences.
+crunchbase,Video,NV10,Media and Entertainment,1.0,mini,media video film broadcast,0.6732,NV10 NV09 NV06 NV08 NV01,Directly relates to media and video production.
+crunchbase,Video Advertising,NV10,Media and Entertainment,1.0,mini,media advertising video marketing,0.5733,NV10 NV12 NV09 NV04 NV08,Video advertising clearly fits within media and entertainment.
+crunchbase,Video Chat,NV15,Telecommunications,0.9,mini,telecom video chat messaging,0.3912,NV15 NV10 NV04 NV11 NV08,Video chat is a telecom service.
+crunchbase,Video Conferencing,NV15,Telecommunications,0.9,mini,telecom video conferencing communication,0.4321,NV15 NV10 NV08 NV01 NV11,Video conferencing is a telecom communication service.
+crunchbase,Video Editing,NV10,Media and Entertainment,1.0,mini,media video editing production,0.7045,NV10 NV09 NV08 NV01 NV14,Video editing is part of media and entertainment.
+crunchbase,Video Games,NV10,Media and Entertainment,0.9,mini,media games entertainment development,0.4801,NV10 NV09 NV02 NV12 NV07,Video games are a form of media and entertainment.
+crunchbase,Video Streaming,NV10,Media and Entertainment,1.0,mini,media video streaming content,0.612,NV10 NV12 NV04 NV15 NV02,Video streaming clearly fits within media and entertainment.
+crunchbase,Video on Demand,NV10,Media and Entertainment,1.0,mini,media video streaming content,0.612,NV10 NV12 NV04 NV15 NV02,Directly relates to media streaming and content.
+crunchbase,Virtual Assistant,NONE,,0.9,gpt-4o,software automation interface support,0.4476,NV08 NV09 NV11 NV13 NV02,"Virtual Assistant is general software, not specific to any vertical."
+crunchbase,Virtual Currency,NV04,Financial Services,0.9,mini,finance currency payments software,0.471,NV04 NV11 NV12 NV09 NV10,Virtual currency relates directly to financial services and payments.
+crunchbase,Virtual Desktop,NONE,,0.9,gpt-4o,software desktop virtualization cloud,0.3905,NV10 NV09 NV11 NV15 NV12,"Virtual desktop is general-purpose tech, not industry-specific."
+crunchbase,Virtual Goods,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail commerce software goods,0.5687,NV12 NV11 NV04 NV10 NV06,Virtual goods relate to retail and e-commerce.
+crunchbase,Virtual Reality,NV10,Media and Entertainment,0.9,mini,media virtual reality simulation,0.432,NV10 NV13 NV09 NV02 NV11,Virtual reality is closely related to media and entertainment.
+crunchbase,Virtual Workforce,NONE,,0.9,gpt-4o,administrative services virtual workforce,0.3838,NV05 NV11 NV10 NV12 NV09,Virtual workforce not specific to any listed industry.
+crunchbase,Virtual World,NV10,Media and Entertainment,0.9,mini,media virtual community lifestyle,0.4246,NV10 NV12 NV02 NV11 NV06,Virtual worlds relate to media and entertainment.
+crunchbase,Virtualization,NONE,,0.9,gpt-4o,software virtualization cloud infrastructure,0.3801,NV15 NV09 NV10 NV11 NV14,"Virtualization is general IT, not specific to any vertical."
+crunchbase,Visual Search,NV10,Media and Entertainment,0.8,mini,media search visual internet,0.466,NV10 NV12 NV02 NV08 NV07,Visual search relates to media and content creation.
+crunchbase,VoIP,NV15,Telecommunications,1.0,mini,telecom voip messaging services,0.3789,NV15 NV10 NV04 NV11 NV12,VoIP is a telecommunications service.
+crunchbase,Vocational Education,NV07,Higher Education and Research,0.9,mini,education vocational training skills,0.3426,NV07 NV10 NV09 NV01 NV03,Vocational education fits within higher education and training.
+crunchbase,Volley Ball,NONE,,1.0,gpt-4o,sports volleyball athletics competition,0.2329,NV07 NV10 NV06 NV13 NV03,"Volleyball is a sport, not an industry vertical."
+crunchbase,Warehouse Automation,NV08,Industrial,0.8,mini,robotics automation logistics warehousing,0.5598,NV09 NV13 NV08 NV11 NV12,Warehouse automation aligns with industrial automation processes.
+crunchbase,Warehousing,NONE,,0.9,gpt-4o,transportation logistics storage inventory,0.4149,NV12 NV03 NV08 NV11 NV09,"Warehousing is logistics, not a listed industry."
+crunchbase,Waste Management,NONE,,0.9,gpt-4o,environment waste recycling sustainability,0.4482,NV03 NV08 NV07 NV01 NV12,Waste management not core to any candidate industry.
+crunchbase,Water,NONE,,0.9,gpt-4o,energy hydrology resources sustainability,0.5574,NV03 NV07 NV01 NV02 NV08,Water resources don't fit listed industries.
+crunchbase,Water Purification,NONE,,0.9,gpt-4o,energy filtration treatment pollution,0.4492,NV03 NV08 NV02 NV06 NV15,Water purification not core to any listed industry
+crunchbase,Water Transportation,NONE,,1.0,gpt-4o,transportation maritime shipping logistics,0.3996,NV03 NV08 NV12 NV01 NV09,Water transportation is not covered by any candidate.
+crunchbase,Wealth Management,NV04,Financial Services,1.0,mini,finance wealth investment portfolio,0.4223,NV04 NV03 NV12 NV06 NV02,Wealth management is a financial services activity.
+crunchbase,Wearables,NV12,Retail and Consumer Packaged Goods,0.8,mini,retail electronics gadgets devices,0.4419,NV12 NV14 NV02 NV10 NV11,Wearables are consumer electronics in retail.
+crunchbase,Web Apps,NONE,,1.0,gpt-4o,software application development interface,0.3323,NV11 NV09 NV08 NV13 NV10,"Web apps are general-purpose tech, not industry-specific."
+crunchbase,Web Browsers,NONE,,0.9,gpt-4o,media internet software browsers,0.413,NV10 NV12 NV11 NV02 NV04,"Web browsers are general-purpose software, not industry-specific."
+crunchbase,Web Design,NONE,,0.9,gpt-4o,media design interface user,0.4795,NV10 NV12 NV08 NV11 NV02,"Web design is general tech, not specific to any vertical."
+crunchbase,Web Development,NONE,,1.0,gpt-4o,software coding design web,0.3737,NV10 NV09 NV04 NV12 NV01,"Web development is general-purpose tech, not industry-specific."
+crunchbase,Web Hosting,NONE,,0.9,gpt-4o,media internet services hosting,0.4814,NV10 NV12 NV04 NV11 NV05,"Web hosting is general tech, not specific to any vertical."
+crunchbase,Web3,NONE,,0.9,gpt-4o,media blockchain cryptocurrency internet,0.4329,NV10 NV04 NV12 NV15 NV08,"Web3 is general tech, not specific to any vertical."
+crunchbase,WebOS,NV10,Media and Entertainment,0.9,mini,media platforms software applications,0.4653,NV10 NV09 NV12 NV11 NV08,Media platforms software aligns with media and entertainment.
+crunchbase,Wedding,NONE,,1.0,gpt-4o,lifestyle wedding ceremony celebration,0.2338,NV10 NV12 NV11 NV01 NV06,"Wedding is a lifestyle event, not a listed industry."
+crunchbase,Wellness,NV06,Healthcare and Life Sciences,0.9,mini,health wellness fitness nutrition,0.3733,NV06 NV03 NV12 NV11 NV04,Wellness relates to health and fitness in healthcare.
+crunchbase,Wholesale,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail wholesale commerce shopping,0.5707,NV12 NV04 NV11 NV10 NV03,Wholesale relates to retail and consumer goods.
+crunchbase,Wildlife Conservation,NONE,,1.0,gpt-4o,ecology biodiversity habitat endangered,0.2462,NV07 NV06 NV03 NV13 NV12,"Wildlife conservation is ecology, not a listed industry."
+crunchbase,Wind Energy,NV03,Energy,1.0,mini,energy wind renewable sustainability,0.6072,NV03 NV02 NV07 NV08 NV01,Wind energy is a renewable energy source.
+crunchbase,Windows,NV10,Media and Entertainment,0.9,gpt-4o,media software platforms applications,0.5284,NV10 NV11 NV09 NV12 NV08,Media software aligns with NV10 Media and Entertainment
+crunchbase,Windows Phone,NONE,,0.9,gpt-4o,consumer electronics mobile hardware,0.3686,NV14 NV02 NV15 NV09 NV12,Consumer electronics/mobile hardware not specific to any vertical.
+crunchbase,Wine And Spirits,NV12,Retail and Consumer Packaged Goods,0.9,mini,retail wine spirits beverage,0.4278,NV12 NV11 NV03 NV10 NV04,Wine and spirits retail fits consumer packaged goods.
+crunchbase,Winery,NONE,,1.0,gpt-4o,food beverage winery vineyard,0.3816,NV11 NV10 NV09 NV08 NV06,"Winery is agriculture/food, not listed industries."
+crunchbase,Wired Telecommunications,NV15,Telecommunications,1.0,mini,telecom messaging networking infrastructure,0.5539,NV15 NV10 NV01 NV04 NV08,Directly relates to telecommunications infrastructure and networking.
+crunchbase,Wireless,NV15,Telecommunications,1.0,mini,telecom wireless network signal,0.4827,NV15 NV03 NV10 NV08 NV14,Directly relates to wireless telecom networks.
+crunchbase,Women's,NONE,,0.9,gpt-4o,community lifestyle women support,0.2415,NV07 NV06 NV10 NV12 NV01,Community lifestyle not specific to any vertical.
+crunchbase,Wood Processing,NV09,Manufacturing,0.9,mini,manufacturing wood lumber sawmill,0.3755,NV09 NV14 NV03 NV01 NV12,Wood processing is a manufacturing process.
+crunchbase,Xbox,NONE,,1.0,gpt-4o,retail electronics gaming hardware,0.4015,NV12 NV10 NV14 NV02 NV11,"Xbox is primarily gaming, not a listed industry."
+crunchbase,Young Adults,NONE,,0.9,gpt-4o,sociology demographics lifestyle community,0.301,NV05 NV07 NV12 NV06 NV04,"Topic is sociology/demographics, not a specific industry."
+crunchbase,eSports,NONE,,1.0,gpt-4o,sports gaming competition tournaments,0.3147,NV10 NV04 NV09 NV11 NV15,eSports is not covered by any listed industry
+crunchbase,iOS,NONE,,0.9,gpt-4o,software mobile platforms applications,0.3463,NV11 NV09 NV04 NV10 NV13,"iOS is a general-purpose mobile platform, not specific to any vertical."
+crunchbase,mHealth,NV06,Healthcare and Life Sciences,0.9,mini,healthcare mobile apps monitoring,0.4076,NV06 NV04 NV08 NV11 NV12,mHealth directly relates to healthcare mobile applications.
+crunchbase,macOS,NONE,,1.0,gpt-4o,software platforms applications interfaces,0.3751,NV09 NV10 NV11 NV04 NV13,macOS is a general-purpose software platform.

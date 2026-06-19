@@ -63,25 +63,34 @@ LLM__MAX_CONCURRENCY=32      # push higher on A100; the sync loop will saturate 
 
 ## Pipeline
 
+This is the **keyword-cosine + verification-gate** method that won the research study
+(see [`best/REPORT.md`](best/REPORT.md)). Approach: distil each tag into a few clean
+keywords, embed those, shortlist the closest industries by cosine, then let an LLM gate
+make the final single-pick-or-NONE decision.
+
 ```
-sectors.csv ── embed ───────────┐
-                                v
-raw/<source>/ ── load ── extract tags ── describe (LLM, cached) ── embed tags ── cosine top-N
+sectors.csv ── enrich (8 keywords/industry) ── embed ──┐
+                                                       v
+raw/<source>/ ─ load ─ extract tags ─ describe (4 keywords, LLM+context) ─ embed keywords ─ cosine top-5
                                                                                       │
                                                                                       v
-                                                                              LLM classify (JSON)
+                                                                LLM verification gate → 1 pick or NONE
                                                                                       │
                                                                                       v
-                                                                 postprocess → outputs/<source>__<ts>.csv
+                                              postprocess → outputs/<source>__<ts>.csv (tag-centric top-1)
 ```
 
-- **Step 0** `embed-sectors` — embed the 88 NACE divisions once.
-- **Step 1** Per source, the `SourceAdapter` loads raw files and emits `(tag_id, tag_name, key)` rows.
-- **Step 2** `describe-tags` generates a 1–2 sentence description per unique tag (cached to disk).
-- **Step 3** `embed-tags` embeds `tag_name + description` (cached).
-- **Step 4** `ranking.top_candidates` takes top-N by cosine similarity with a minimum floor.
-- **Step 5** `classify` asks the LLM to pick the best subset and return JSON (cached).
-- **Step 6** `postprocess` joins picks back to keys and writes the output CSV.
+- **Step 0** `embed-sectors` — enrich each industry with **8 broad single-word keywords** and embed that string (once).
+- **Step 1** Per source, the `SourceAdapter` loads raw files and emits `(tag_id, tag_name, key, description)` rows (`description` = dataset context: OpenAlex keywords, Regpat IPC text, Crunchbase parent).
+- **Step 2** `describe-tags` generates **4 anchored, anti-leak single-word keywords** per tag via gpt-4o-mini, using the dataset context (cached).
+- **Step 3** `embed-tags` embeds the **keyword string** (cached).
+- **Step 4** `ranking.top_candidates` takes the **top-5** industries by cosine similarity.
+- **Step 5** `classify` runs the **verification gate**: the LLM picks the single best industry, or `NONE` when none fits (cached).
+- **Step 6** `postprocess` writes the **tag-centric top-1** CSV: `source, id, tag, division_code, division_name, cos, rank`.
+
+Default gate model is `gpt-4o-mini` (cheap; ~0.73 top-1 on the eval set). For the highest
+accuracy (~0.86), set `LLM__OPENAI_MODEL=gpt-4o`. Validate against the 180-example gold
+set with `python nvidia/eval/evaluate.py`.
 
 ## CLI
 

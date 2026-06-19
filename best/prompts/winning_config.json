@@ -1,0 +1,43 @@
+{
+  "study_question": "Compare (i) keyword-string cosine vs (ii) keyword-centroid for mapping topics to NVIDIA industries.",
+  "verdict": "Approach (i) keyword-string cosine wins in every round and against both gold versions.",
+  "embedding_winner": {
+    "id": "r2_string",
+    "approach": "string (i)",
+    "embedding_model": "text-embedding-3-large",
+    "keyword_model": "gpt-4o-mini",
+    "n_keywords_industry": 8,
+    "n_keywords_topic": 4,
+    "per_source_threshold": {
+      "crunchbase": 0.47,
+      "openalex": 0.38,
+      "regpat": 0.48
+    },
+    "accuracy_gold_v1": 0.767,
+    "cv_accuracy_gold_v1": 0.748,
+    "accuracy_gold_v2": 0.728
+  },
+  "recommended_classifier": {
+    "name": "hybrid = r2_string keyword-cosine top-5 shortlist + LLM verification gate (prompt v5, aligned to rubric v2)",
+    "gpt-4o-mini_gate": {
+      "accuracy_gold_v2": 0.844,
+      "cost_full_14k": "~$2",
+      "note": "recommended for production: near-ceiling at low cost"
+    },
+    "gpt-4o_gate": {
+      "accuracy_gold_v1": 0.906,
+      "accuracy_gold_v2": 0.861,
+      "cost_full_14k": "~$18-20",
+      "note": "max accuracy; marginal over mini given gold noise"
+    },
+    "shortlist_recall_top5": 0.987
+  },
+  "ceiling": {
+    "gold_v1_v2_agreement": 0.889,
+    "interpretation": "Two independent expert gold sets agree 88.9%. Best classifier ~0.86-0.91 sits AT this gold self-consistency bound. >95% vs a single gold is not meaningfully attainable (irreducible label ambiguity), only via overfitting."
+  },
+  "full_dataset_run": {
+    "pipeline": "r2_string shortlist + gpt-4o-mini gate (v5); crunchbase used cascade (mini+gpt-4o), openalex/regpat mini-only (cost decision)",
+    "outputs": "data/outputs/nvidia/<source>__keyword_cascade.csv"
+  }
+}

@@ -1,0 +1,4 @@
+source,unique_tags,assigned,none,pct_assigned,method
+crunchbase,798,450,348,0.564,cascade(mini+gpt4o)
+openalex,4516,2646,1870,0.586,mini-only
+regpat,8528,7760,768,0.91,mini-only

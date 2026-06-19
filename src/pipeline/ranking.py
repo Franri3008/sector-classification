@@ -35,6 +35,8 @@ def top_candidates(
                 "division_name": meta["division_name"],
                 "similarity": score,
             }
+            if "description" in sector_meta.columns and isinstance(meta.get("description"), str):
+                cand["description"] = meta["description"]
             if has_sections:
                 cand["section_code"] = meta["section_code"]
                 cand["section_name"] = meta["section_name"]

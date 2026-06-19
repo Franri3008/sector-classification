@@ -54,7 +54,11 @@ def embed_tags(
         len(missing),
     )
     if len(missing):
-        texts = (missing["tag_name"] + ". " + missing["description"].fillna("")).tolist()
+        # embed the generated keyword string only (the winning representation); fall
+        # back to the tag name when a description is somehow empty.
+        texts = missing["description"].fillna("").where(
+            missing["description"].fillna("").str.strip() != "", missing["tag_name"]
+        ).tolist()
         new_emb = throttled_map(
             provider.embed_normalized,
             texts,

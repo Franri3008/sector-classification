@@ -24,25 +24,19 @@ def test_end_to_end_produces_csv(tmp_project, fake_embedder, fake_llm):
     assert summary.elapsed_s >= 0
     assert summary.output_rows > 0
     df = pd.read_csv(summary.output_path)
-    assert list(df.columns) == ["source", "key", "score"]
+    # tag-centric top-1 output (one row per tag)
+    assert list(df.columns) == [
+        "source", "id", "tag", "division_code", "division_name", "cos", "rank"
+    ]
     assert len(df) == summary.output_rows
+    assert set(df["tag"]) == {"Machine learning", "Agriculture", "Education"}
+    assert (df["source"] == "openalex").all()
+    assert (df["rank"] == 1).all()
 
-    populated = df.dropna(subset=["key"])
-    assert len(populated) > 0
-    assert set(populated["key"]) <= {"Machine learning", "Agriculture", "Education"}
-    assert ((populated["score"] >= 0) & (populated["score"] <= 1)).all()
-
-    # Every unique sector from sectors.csv should appear at least once,
-    # even those without any tag picks.
-    sectors_csv = pd.read_csv(tmp_project / "sectors.csv")
-    expected_sectors = set(sectors_csv["division_name"].unique())
-    assert set(df["source"]) == expected_sectors
-
-    # Within each sector, rows are sorted by score descending (NaN last).
-    for _, group in df.groupby("source", sort=False):
-        scores = group["score"].tolist()
-        non_na = [s for s in scores if pd.notna(s)]
-        assert non_na == sorted(non_na, reverse=True)
+    # assigned rows carry a division name + a cosine in [-1, 1]; NONE rows are allowed
+    assigned = df[df["division_code"] != "NONE"]
+    assert assigned["division_name"].notna().all()
+    assert ((assigned["cos"] >= -1) & (assigned["cos"] <= 1)).all()
 
 
 def test_cache_reuse_on_second_run(tmp_project, fake_embedder, fake_llm):
@@ -74,7 +68,9 @@ def test_deleting_sector_cache_reembeds_only_sectors(tmp_project, fake_embedder,
     assert fake_llm.classify_calls == classify_before
 
 
-def test_regpat_seed_description_skips_llm_describe(tmp_project, fake_embedder, fake_llm):
+def test_regpat_provided_description_is_used_as_keyword_context(tmp_project, fake_embedder, fake_llm):
+    # The shipped method always distils keywords via the LLM, passing any dataset
+    # description (here the IPC text) as *context* — it is no longer used verbatim.
     regpat_dir = tmp_project / "data" / "raw" / "regpat"
     regpat_dir.mkdir(parents=True, exist_ok=True)
     pd.DataFrame(
@@ -86,4 +82,4 @@ def test_regpat_seed_description_skips_llm_describe(tmp_project, fake_embedder, 
 
     summary = run_source("regpat", embedder=fake_embedder, llm=fake_llm)
     assert summary.output_path.exists()
-    assert fake_llm.describe_calls == 0
+    assert fake_llm.describe_calls == 2  # keyword generation runs for every tag

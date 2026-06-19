@@ -91,9 +91,14 @@ def enrich_sectors(llm: LLMClient, force: bool = False) -> pd.DataFrame:
     with ThreadPoolExecutor(max_workers=concurrency) as pool:
         futures = {}
         for section_code, group in groups:
+            has_desc = "description" in group.columns
             divisions = [
-                {"division_code": d, "division_name": n}
-                for d, n in zip(group["division_code"], group["division_name"], strict=True)
+                {"division_code": d, "division_name": n,
+                 "description": (str(desc) if has_desc and isinstance(desc, str) else "")}
+                for d, n, desc in zip(
+                    group["division_code"], group["division_name"],
+                    group["description"] if has_desc else [None] * len(group), strict=True,
+                )
             ]
             section_name = (
                 str(group["section_name"].iloc[0]) if has_sections else settings.tax.label
@@ -140,26 +145,16 @@ def enrich_sectors(llm: LLMClient, force: bool = False) -> pd.DataFrame:
 
 
 def _build_embed_text(row: pd.Series) -> str:
+    # The shipped industry vector is the 8 broad single-word keywords only (matches
+    # the topic-keyword representation). Fall back to name + sectors.csv description
+    # when enrichment is unavailable (e.g. tests).
+    broad = (row.get("broad_keywords") or "").strip()
+    if broad:
+        return broad
     parts = [str(row["division_name"])]
-    section_code = row.get("section_code")
-    section_name = row.get("section_name")
-    if (
-        section_code is not None
-        and section_name is not None
-        and not pd.isna(section_code)
-        and not pd.isna(section_name)
-    ):
-        parts.append(f"(section {section_code}: {section_name})")
     description = row.get("description")
     if isinstance(description, str) and description.strip():
-        desc = description.strip()
-        parts.append(desc if desc.endswith(".") else f"{desc}.")
-    broad = row.get("broad_keywords") or ""
-    distinctive = row.get("distinctive_keywords") or ""
-    if broad:
-        parts.append(f"Covers: {broad}.")
-    if distinctive:
-        parts.append(f"Specifically: {distinctive}.")
+        parts.append(description.strip())
     return " ".join(parts)
 
 

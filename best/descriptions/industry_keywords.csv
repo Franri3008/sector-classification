@@ -1,0 +1,16 @@
+code,name,keywords
+NV01,"Architecture, Engineering, Construction, and Operations",architecture engineering construction bim surveying infrastructure sequencing twin
+NV02,Automotive,automotive autonomous infotainment electric powertrain sensors fusion dynamics
+NV03,Energy,energy renewables transmission storage utilities refining turbines optimization
+NV04,Financial Services,financial banking insurance payments fintech trading risk scoring
+NV05,Government,government administration policy security regulation census agencies services
+NV06,Healthcare and Life Sciences,healthcare biotechnology genomics imaging diagnostics pharmaceuticals proteomics clinical
+NV07,Higher Education and Research,education research scholarship publishing curricula laboratories grants teaching
+NV08,Industrial,industrial automation digital maintenance inspection control refinery pipeline
+NV09,Manufacturing,manufacturing automation machining inspection molding simulation fabrication production
+NV10,Media and Entertainment,media broadcasting streaming animation rendering production editing advertising
+NV11,Restaurants and Quick-Service,restaurants quickservice automation ordering preparation dining management drive-thru
+NV12,Retail and Consumer Packaged Goods,retail ecommerce merchandising forecasting planogram personalization inventory omnichannel
+NV13,Robotics,robotics manipulation perception simulation humanoid planning autonomy end-effectors
+NV14,Semiconductor,semiconductor lithography transistor vlsi foundry eda fabrication tapeout
+NV15,Telecommunications,telecommunications 5g ran infrastructure spectrum fiber edge slicing

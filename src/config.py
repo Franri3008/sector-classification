@@ -98,7 +98,7 @@ class LLMCfg(BaseModel):
 
 
 class RankingCfg(BaseModel):
-    top_n: int = 10
+    top_n: int = 5  # embedding shortlist size handed to the verification gate
     min_similarity: float = 0.0
 
 

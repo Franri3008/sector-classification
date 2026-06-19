@@ -62,9 +62,11 @@ class OpenAIClient(LLMClient):
             )
         return parsed
 
-    def describe(self, tag_name: str, source: str) -> DescriptionResult:
+    def describe(self, tag_name: str, source: str, context: str = "") -> DescriptionResult:
         try:
-            return self._parse(DESCRIBE_SYSTEM, describe_user(tag_name, source), DescriptionResult)
+            return self._parse(
+                DESCRIBE_SYSTEM, describe_user(tag_name, source, context), DescriptionResult
+            )
         except ValidationError as e:
             logger.warning("describe schema failed for %r (skipping): %s", tag_name, e)
             return DescriptionResult(tag_name=tag_name, description="")

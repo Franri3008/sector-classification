@@ -9,7 +9,7 @@ class LLMClient(ABC):
     model_id: str
 
     @abstractmethod
-    def describe(self, tag_name: str, source: str) -> DescriptionResult: ...
+    def describe(self, tag_name: str, source: str, context: str = "") -> DescriptionResult: ...
 
     @abstractmethod
     def classify(

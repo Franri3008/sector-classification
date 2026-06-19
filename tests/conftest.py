@@ -45,10 +45,10 @@ class FakeLLM(LLMClient):
         self.classify_calls = 0
         self.enrich_calls = 0
 
-    def describe(self, tag_name: str, source: str) -> DescriptionResult:
+    def describe(self, tag_name: str, source: str, context: str = "") -> DescriptionResult:
         self.describe_calls += 1
         return DescriptionResult(
-            tag_name=tag_name, description=f"A synthetic description of {tag_name} from {source}."
+            tag_name=tag_name, description=f"{source} {tag_name.lower().split()[0]} keyword field"
         )
 
     def classify(

@@ -2,53 +2,155 @@ from __future__ import annotations
 
 from src.config import settings
 
+# The shipped method (see best/REPORT.md): for each tag we generate 4 anchored,
+# anti-leak single-word keywords (the "description"), embed that keyword string,
+# take the top-5 NVIDIA industries by cosine, then an LLM verification gate picks
+# the single best industry or NONE. Industries are described by 8 broad single-word
+# keywords. These prompts are tuned for the NVIDIA taxonomy.
+
 _SOURCE_KIND: dict[str, str] = {
     "crunchbase": "business category",
     "regpat": "patent class",
     "openalex": "research concept",
 }
 
+# The target industries a tag is mapped into (NVIDIA verticals), worded for prompts.
+_INDUSTRY_LIST = (
+    "architecture/engineering/construction, automotive, energy, financial services, "
+    "government, healthcare/life-sciences, higher-education/research, industrial, "
+    "manufacturing, media/entertainment, restaurants/food-service, "
+    "retail/consumer-goods, robotics, semiconductor, telecommunications"
+)
+
 
 def _source_kind(source: str) -> str:
     return _SOURCE_KIND.get(source, "tag")
 
 
-DESCRIBE_SYSTEM = "You are a taxonomy expert. Given a single tag, produce a comma-separated list of 4-8 concrete, distinctive keywords that narrow down the tag's industry, activity, or sub-domain. AVOID generic words that could apply to many sectors (e.g. 'research', 'analysis', 'development', 'activity', 'service', 'application', 'study', 'system', 'technology', 'innovation', 'process'). PREFER specific materials, technologies, processes, deliverables, sub-fields, or canonical examples that would help a reader place the tag into one narrow industry rather than a broad one. Return the keywords in the JSON field `description` as a single comma-separated string (no numbering, no leading text)."
+# --------------------------------------------------------------------------- #
+# Step: describe — 4 anchored, anti-leak single-word keywords per tag.
+# --------------------------------------------------------------------------- #
+DESCRIBE_SYSTEM = (
+    "You describe a topic/tag for a semantic-similarity classifier that maps it to "
+    "AT MOST ONE of these industries: " + _INDUSTRY_LIST + ". "
+    "Output EXACTLY 4 single-word keywords, ALL faithful to the topic's true "
+    "subject. Keyword 1 is the broad domain. If the topic clearly belongs to one of "
+    "the industries above, keyword 1 is that industry's field word (medicine, "
+    "automotive, semiconductor, telecom, energy, finance, retail, construction, "
+    "robotics, manufacturing, media, government) and the rest are its specific "
+    "sub-terms. If the topic does NOT belong to any of those industries, ALL 4 "
+    "keywords must name its real, non-industry field (e.g. sociology, agriculture, "
+    "law, ecology, linguistics, geology, mathematics, sports, history, dentistry, "
+    "veterinary) — and you MUST NOT emit vague crossover words such as 'management', "
+    "'policy', 'security', 'analysis', 'systems', 'development', 'optimization', "
+    "'monitoring', 'data', 'technology' that could spuriously match an industry. "
+    "Each keyword: ONE lowercase token (no spaces, no hyphens), concrete. Return the "
+    "4 keywords as a single space-separated string in the JSON field `description`."
+)
 
 
-def describe_user(tag_name: str, source: str) -> str:
+def describe_user(tag_name: str, source: str, context: str = "") -> str:
     kind = _source_kind(source)
-    return f"Source: {source}\n{kind.capitalize()}: {tag_name}\n\nReturn 4-8 comma-separated distinctive keywords for this {kind}."
+    lines = [f"Source: {source}", f"{kind.capitalize()}: {tag_name}"]
+    if context and context.strip():
+        lines.append(f"Context / dataset description: {context.strip()}")
+    lines.append("")
+    lines.append(f"Return EXACTLY 4 single-word keywords for this {kind}.")
+    return "\n".join(lines)
 
 
-def classify_system() -> str:
-    """System prompt for tag -> sector classification, worded for the active taxonomy."""
+# --------------------------------------------------------------------------- #
+# Step: enrich-sectors — 8 broad single-word keywords per industry.
+# --------------------------------------------------------------------------- #
+def enrich_sectors_system() -> str:
     tax = settings.tax
     return (
-        f"You are an expert classifier mapping tags to {tax.label}. "
-        f"You will receive one input tag (with distinctive keywords) and a shortlist of candidate "
-        f"{tax.unit_plural}.\n"
-        f"Your job is to identify EVERY {tax.unit} whose industry or activity genuinely fits the "
-        "tag. A tag can match zero, one, or several sectors. Typical output is 1-3 picks; up to "
-        "5 is fine when the tag legitimately spans them. Don't pad — if only one sector fits, "
-        "pick only one. Tags cover a wide range — research topics, skills, technologies, patent "
-        "classes, business categories — and topical/methodological matches count "
-        "(a tag naming a method, sub-topic or enabling technology still belongs to the broader "
-        "industry it serves).\n"
-        "For EACH pick, include a `confidence` score from 0.0 to 1.0 (score each pick "
-        "independently — scores do NOT need to sum to 1):\n"
-        "  - 1.0  canonical, unambiguous fit (this tag clearly belongs here)\n"
-        "  - 0.8  strong fit, very likely correct\n"
-        "  - 0.6  plausible fit but the tag is ambiguous or the match is partial\n"
-        "  - 0.4  weak — strongly consider omitting this pick instead\n"
-        "  - <0.4 do not emit this pick\n"
-        "Also give a one-sentence `reason` for each pick.\n"
-        "Return an EMPTY picks list whenever ANY of these hold: (a) the tag is gibberish, a "
-        "random-looking identifier, a UUID/hash, or placeholder text (e.g. 'lorem ipsum', "
-        "'asdf123', 'placeholder-xyz'); (b) the keywords indicate the tag is nonsense or cannot "
-        "be described; (c) no candidate has real industry overlap with the tag; (d) every "
-        "candidate you'd consider would fall below 0.4 confidence.\n"
-        "Respond with JSON matching the schema provided."
+        f"You enrich {tax.label} with keywords for a semantic-similarity classifier "
+        "that matches free-form tags (research topics, business categories, patent "
+        f"classes) to {tax.unit_plural}.\n"
+        f"You will receive a set of {tax.unit_plural}. For EACH one, return its keywords "
+        "in two lists:\n"
+        "1. `broad_keywords` (EXACTLY 8): spanning the FULL breadth of the industry. "
+        "Keyword 1 is the broad field name; the rest are the major sub-domains, core "
+        "technologies, and canonical activities a specific topic in this industry would "
+        "mention. Include both classical and modern terms.\n"
+        "2. `distinctive_keywords`: leave EMPTY (return []).\n"
+        "Rules:\n"
+        "- SINGLE-WORD terms only (one whitespace-separated lowercase token, no hyphens). "
+        "Concrete nouns characteristic of THIS industry, not generic business words.\n"
+        "- POSITIVE phrasing only — never emit 'non-X', 'not Y', 'without Z'.\n"
+        "Respond with JSON matching the schema."
+    )
+
+
+def enrich_sectors_user(section_code: str, section_name: str, divisions: list[dict]) -> str:
+    tax = settings.tax
+    units_title = tax.unit_plural[:1].upper() + tax.unit_plural[1:]
+    lines = [f"Taxonomy: {section_name}", f"{units_title} ({len(divisions)}):"]
+    for d in divisions:
+        line = f"- {d['division_code']}: {d['division_name']}"
+        if d.get("description"):
+            line += f" — {d['description']}"
+        lines.append(line)
+    lines.append("")
+    lines.append(f"For every {tax.unit} above, return EXACTLY 8 broad single-word keywords "
+                 "(distinctive_keywords empty).")
+    return "\n".join(lines)
+
+
+# --------------------------------------------------------------------------- #
+# Step: classify — the verification gate. Pick the single best candidate or NONE.
+# --------------------------------------------------------------------------- #
+def classify_system() -> str:
+    tax = settings.tax
+    return (
+        f"You decide whether a tag genuinely belongs to ONE {tax.label} vertical, or to "
+        "NONE. You get the tag (name, context, distinctive keywords) and a SHORTLIST of "
+        "the closest candidate industries by embedding similarity. The shortlist almost "
+        "always lists plausible options even when the answer is NONE — do not assume the "
+        "answer is in the list. Name the tag's TRUE field, then pick a candidate ONLY if "
+        "a domain expert would unambiguously file the tag under it; else NONE.\n"
+        "Apply these rules (decide on the tag's core subject):\n"
+        "- Healthcare & Life Sciences is BROAD: clinical medicine, biomedical/life-science "
+        "research, pharmacology, genomics, diagnostics, medical devices, mental-health "
+        "care, dentistry/oral health, and veterinary medicine. But basic chemistry/physics/"
+        "biology with no health framing, and plant/agriculture science = NONE.\n"
+        "- Energy INCLUDES energy-storage materials/devices (batteries, supercapacitors) "
+        "and oil & gas drilling/boreholes/wells, plus grid/generation/renewables. "
+        "Consumer-appliance energy efficiency (a fridge/HVAC unit) = NONE.\n"
+        "- Manufacturing = AI for factory PROCESSES and tooling (automation, machining, "
+        "CNC, cutting tools, metalworking, casting/molding, welding, additive "
+        "manufacturing, assembly, defect/quality inspection, PLM). It does NOT mean "
+        "'anything that can be manufactured': a patent for a specific everyday product or "
+        "material — refrigerator, washing machine, valve, lock, cable, fabric/weaving/"
+        "loom, laminate, paper/pulp, polymer/elastomer, metal powder, fastener, fire "
+        "extinguisher, packaging — is that product's own field and is NONE, not "
+        "Manufacturing. Industrial = process-plant operations (refineries, pipelines, "
+        "SCADA, predictive maintenance), not any object used in industry.\n"
+        "- Telecom INCLUDES wireless/RAN/5G-6G/networks/fiber/spectrum and 'mobile' "
+        "connectivity. Generic network security/authentication/encryption = NONE.\n"
+        "- Media INCLUDES film/broadcast/streaming/animation/VFX/advertising AND social/"
+        "online-content platforms.\n"
+        "- Government = running the public sector (administration, agencies, defense, "
+        "national security, regulatory compliance, census, public services incl. "
+        "corrections). The academic STUDY of law/politics/history/policy = NONE.\n"
+        "- Higher Education & Research = the education/research enterprise itself "
+        "(universities, scholarship, research management, scholarly publishing). A "
+        "research topic that uses academic methods on another subject maps to that "
+        "subject's industry, not here.\n"
+        "- General-purpose technology (plain ML/AI methods, IoT, blockchain/crypto, "
+        "cybersecurity, generic computer vision/biometrics, signal processing, "
+        "optimization, data management) = NONE unless specifically about one vertical's "
+        "product/operations.\n"
+        "- NONE fields: pure social science, humanities, law, arts, linguistics, history, "
+        "pure math, geology/earth science, ecology, primary agriculture/forestry, sports, "
+        "tourism, apparel/textiles, cosmetics/personal-care, generic chemistry/materials, "
+        "generic consumer goods/food; anything fitting only Gaming, Supercomputing or "
+        "Smart Cities (dropped from this taxonomy).\n"
+        "Default to NONE when no candidate is clearly the tag's core industry — this is "
+        "common and correct. Return EXACTLY ONE pick: set its `division_code` to the single "
+        "best candidate code, or to the literal string \"NONE\" when no candidate is the "
+        "tag's core industry. Respond with JSON matching the schema."
     )
 
 
@@ -58,81 +160,15 @@ def classify_user(tag_name: str, tag_description: str, candidates: list[dict]) -
         f"Tag: {tag_name}",
         f"Keywords: {tag_description}",
         "",
-        f"Candidate {tax.unit_plural} (ordered by semantic similarity, best first):",
+        f"Candidate {tax.unit_plural} (closest by semantic similarity, best first):",
     ]
     for c in candidates:
         line = f"- {c['division_code']}: {c['division_name']}"
-        if c.get("section_code") and c.get("section_name"):
-            line += f" [section {c['section_code']} — {c['section_name']}]"
+        if c.get("description"):
+            line += f" — {c['description']}"
         lines.append(line)
     lines.append("")
-    lines.append(f"Return the codes of the {tax.unit_plural} that genuinely fit this tag.")
-    return "\n".join(lines)
-
-
-def enrich_sectors_system() -> str:
-    """System prompt for sector keyword enrichment, worded for the active taxonomy."""
-    tax = settings.tax
-    if tax.hierarchical:
-        intro = (
-            f"You will receive ALL {tax.unit_plural} in a {tax.label} {tax.group_noun}.\n"
-        )
-        distinctive = (
-            f"2. `distinctive_keywords` (4-6): activities or processes UNIQUE to this {tax.unit} "
-            f"within the {tax.group_noun} — terms a sibling {tax.unit} would not pick.\n"
-        )
-    else:
-        intro = f"You will receive a set of {tax.unit_plural}.\n"
-        distinctive = (
-            f"2. `distinctive_keywords` (4-6): activities or processes UNIQUE to this {tax.unit} "
-            f"relative to the others in the set — terms a sibling {tax.unit} would not pick.\n"
-        )
-    return (
-        f"You enrich {tax.label} with keywords used to match free-form tags "
-        "(research topics, business categories, patent classes, skills) against sectors via "
-        "semantic similarity.\n"
-        f"{intro}"
-        f"For EACH {tax.unit} return two lists:\n"
-        "1. `broad_keywords` (8-12): what this sector encompasses. Cover the FULL scope of the "
-        "sector. (a) Include a keyword for EVERY activity that appears in the sector NAME "
-        "(e.g. a sector named 'Crop and animal production, hunting and related service "
-        "activities' must carry keywords for crops AND livestock AND hunting). (b) Include "
-        "keywords across every sub-domain — for broad families like 'Scientific research and "
-        "development', cover natural sciences AND social sciences AND humanities AND theoretical "
-        "research, not just industrial / applied R&D.\n"
-        f"{distinctive}"
-        "Rules:\n"
-        "- SINGLE-WORD terms only (one whitespace-separated token). 'philosophy', 'cosmology', "
-        "'robotics', 'sociology', 'astrophysics' YES; 'social sciences', 'pure mathematics', "
-        "'academic research' NO.\n"
-        "- Lowercase. Concrete nouns or verbs. Avoid vague filler ('activity', 'service', "
-        "'innovation', 'technology', 'system').\n"
-        "- POSITIVE phrasing only — embedding models do not process negation. Never emit 'non-X', "
-        "'not Y', 'without Z' or any term that names what the sector excludes.\n"
-        "- No overlap between broad and distinctive for the same sector.\n"
-        "Include at least one modern/contemporary example per sector where one applies (post-2010 "
-        "technologies, processes, products: additive manufacturing, IoT sensors, cloud computing, "
-        "synthetic biology, electric vehicles, ...) alongside classical activities. Respond with "
-        "JSON matching the schema."
-    )
-
-
-def enrich_sectors_user(section_code: str, section_name: str, divisions: list[dict]) -> str:
-    tax = settings.tax
-    # Uppercase only the first char so acronyms (NACE, NVIDIA) keep their casing.
-    units_title = tax.unit_plural[:1].upper() + tax.unit_plural[1:]
-    if tax.hierarchical:
-        header = f"{tax.group_noun.capitalize()}: {section_code} — {section_name}"
-        intro = f"{units_title} in this {tax.group_noun} ({len(divisions)}):"
-    else:
-        header = f"Taxonomy: {section_name}"
-        intro = f"{units_title} ({len(divisions)}):"
-    lines = [header, intro]
-    for d in divisions:
-        lines.append(f"- {d['division_code']}: {d['division_name']}")
-    lines.append("")
-    lines.append(
-        f"For every {tax.unit} above, return broad + distinctive keywords. "
-        "Distinctive lists must not overlap across them."
-    )
+    lines.append("Name the tag's true field, then return EXACTLY ONE pick whose "
+                 f"division_code is the single best {tax.unit} code above, or the literal "
+                 "\"NONE\" if none is the tag's core industry.")
     return "\n".join(lines)
